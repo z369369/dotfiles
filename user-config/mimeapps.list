@@ -343,6 +343,7 @@ image/avif=org.xfce.ristretto.desktop;
 application/x-spss-sav=net.werwolv.ImHex.desktop;
 text/vnd.trolltech.linguist=org.xfce.mousepad.desktop;
 image/webp=org.gnome.gThumb.desktop;org.kde.kolourpaint.desktop;eom.desktop;org.xfce.ristretto.desktop;
+image/gif=com.google.Chrome.desktop;
 
 [Removed Associations]
 application/vnd.appimage=apturl.desktop;

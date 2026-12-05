@@ -105,6 +105,7 @@ inotify-tools
 installation-report
 iproute2
 iputils-ping
+isenkram-cli
 jpegoptim
 jq
 keyboard-configuration
@@ -276,6 +277,7 @@ qemu-system-x86
 qemu-utils
 readline-common
 reportbug
+rfkill
 ripgrep
 seahorse
 sed

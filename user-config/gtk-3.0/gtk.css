@@ -20,3 +20,46 @@ wnck-pager:hover {
     background-image: none;
     background-color: #3584e4;
 }
+
+/* ========[S] 달력======== */
+calendar {
+    font-size: 13pt;
+    padding: 8px;
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border-radius: 6px;
+}
+
+/* Header bar (Month and Year) */
+calendar.header {
+    background-color: #181825;
+    color: #89b4fa;
+    font-weight: bold;
+}
+
+/* Month/Year navigation arrows */
+calendar.button {
+    color: #89b4fa;
+}
+calendar.button:hover {
+    background-color: #313244;
+}
+
+/* Day names (Mon, Tue, Wed) and week numbers */
+calendar.highlight {
+    color: #f38ba8;
+    font-weight: bold;
+}
+
+/* Selected date */
+calendar:selected {
+    background-color: #89b4fa;
+    color: #11111b;
+    border-radius: 4px;
+}
+
+/* Dates belonging to previous/next months */
+calendar:indeterminate {
+    color: #6c7086;
+}
+/* ========[E] 달력======== */
