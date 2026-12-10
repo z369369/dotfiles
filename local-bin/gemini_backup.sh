@@ -88,8 +88,8 @@ for c_src in "${CONFIG_PATHS[@]}"; do
     rsync -a "$HOME/.config/$c_src" "$BACKUP_DIR/user-config/"
 done
 
-find "$HOME/.config" -maxdepth 1 -type f -exec cp {} "$BACKUP_DIR/user-config/" \;
-sudo rm -rf "$BACKUP_DIR/user-config/syncthing/index-v0.14.0.db"
+#find "$HOME/.config" -maxdepth 1 -type f -exec cp {} "$BACKUP_DIR/user-config/" \;
+#sudo rm -rf "$BACKUP_DIR/user-config/syncthing/index-v0.14.0.db"
 
 
 echo "[7/7] 시스템 설정(/etc) 백업 중..."
