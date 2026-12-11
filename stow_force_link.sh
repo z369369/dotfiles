@@ -30,6 +30,8 @@ stow_force_link() {
   stow -R -v -d "$stow_dir" -t "$target" "$pkg"
 }
 
+sudo apt install xfce4-docklike-plugin xfce4-mount-plugin
+
 xfce4-panel --quit
 pkill xfconfd
 
