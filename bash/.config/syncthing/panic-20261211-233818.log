@@ -1,0 +1,1170 @@
+[start] INFO: syncthing v1.29.5 "Gold Grasshopper" (go1.24.2 linux-amd64) debian@debian 2025-04-20 21:21:27 UTC
+[XRARL] INFO: My ID: XRARL7M-MC3PZDX-K7BL57R-WUIBPH4-PPRCD6Y-XRGOCCG-ZW246NW-NANBUQL
+[XRARL] INFO: Hashing performance is 237.90 MB/s
+[XRARL] INFO: Overall send rate is unlimited, receive rate is unlimited
+[XRARL] INFO: Using discovery mechanism: IPv4 local broadcast discovery on port 21027
+[XRARL] INFO: Using discovery mechanism: IPv6 local multicast discovery on address [ff12::8384]:21027
+[XRARL] INFO: QUIC listener ([::]:22000) starting
+[XRARL] INFO: TCP listener ([::]:22000) starting
+[XRARL] INFO: Detected 0 NAT services
+[XRARL] INFO: GUI and API listening on 127.0.0.1:8384
+...
+[XRARL] INFO: Access the GUI via the following URL: http://127.0.0.1:8384/
+[XRARL] INFO: My name is "lwh-main"
+[XRARL] INFO: Device KGMUVN6-CX6MB4G-NDXAG2U-PTYJTOH-T7XANRC-EWHLM5Z-TNSFB53-NLZK2AJ is "lwh-phone" at [dynamic]
+[XRARL] INFO: Ready to synchronize "Music" (3judy-scrcv) (sendreceive)
+[XRARL] INFO: Ready to synchronize "Recordings" (ac3bw-w5uvn) (sendreceive)
+[XRARL] INFO: Ready to synchronize "Movies" (i6esl-mtehu) (sendreceive)
+[XRARL] INFO: Ready to synchronize "Documents" (nezxu-pnkqk) (sendreceive)
+[XRARL] INFO: Ready to synchronize "Pictures" (rmy5q-mv65e) (sendreceive)
+[XRARL] INFO: Ready to synchronize "DCIM" (wnwar-svnv7) (sendreceive)
+[XRARL] INFO: Ready to synchronize "Books" (xqyhk-rgtgq) (sendreceive)
+[XRARL] INFO: Ready to synchronize "Download" (zp3rk-xligm) (sendreceive)
+[XRARL] INFO: Completed initial scan of sendreceive folder "Movies" (i6esl-mtehu)
+[XRARL] INFO: Completed initial scan of sendreceive folder "DCIM" (wnwar-svnv7)
+[XRARL] INFO: Completed initial scan of sendreceive folder "Music" (3judy-scrcv)
+[XRARL] INFO: Completed initial scan of sendreceive folder "Books" (xqyhk-rgtgq)
+[XRARL] INFO: Completed initial scan of sendreceive folder "Download" (zp3rk-xligm)
+[XRARL] INFO: Completed initial scan of sendreceive folder "Recordings" (ac3bw-w5uvn)
+[XRARL] INFO: Completed initial scan of sendreceive folder "Pictures" (rmy5q-mv65e)
+[XRARL] INFO: Completed initial scan of sendreceive folder "Documents" (nezxu-pnkqk)
+[XRARL] INFO: Established secure connection to KGMUVN6 at 192.168.31.222:22000-192.168.31.124:22000/quic-server/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P20-67G6PRF22Q4FCTTRAIB2TT2B5O
+[XRARL] INFO: Device KGMUVN6 client is "syncthing v1.27.3" named "lwh-phone" at 192.168.31.222:22000-192.168.31.124:22000/quic-server/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P20-67G6PRF22Q4FCTTRAIB2TT2B5O
+[XRARL] INFO: Established secure connection to KGMUVN6 at 192.168.31.222:22000-192.168.31.124:22000/tcp-client/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P10-67G6Q17UV2BS4D8VCELB4BBNUI
+[XRARL] INFO: Additional connection (+1) for device KGMUVN6 at 192.168.31.222:22000-192.168.31.124:22000/tcp-client/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P10-67G6Q17UV2BS4D8VCELB4BBNUI
+[XRARL] INFO: Lost primary connection to KGMUVN6 at 192.168.31.222:22000-192.168.31.124:22000/quic-server/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P20-67G6PRF22Q4FCTTRAIB2TT2B5O: replacing connection (1 remain)
+[XRARL] INFO: Failed to acquire [::]:22000/TCP open port on NAT-PMP@192.168.31.1: getting new lease on NAT-PMP@192.168.31.1 (external port 47305 -> internal port 22000): read udp 192.168.31.222:43707->192.168.31.1:5351: recvfrom: connection refused
+[XRARL] INFO: Lost primary connection to KGMUVN6 at 192.168.31.222:22000-192.168.31.124:22000/tcp-client/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P10-67G6Q17UV2BS4D8VCELB4BBNUI: read timeout (0 remain)
+[XRARL] INFO: Connection to KGMUVN6 at 192.168.31.222:22000-192.168.31.124:22000/tcp-client/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P10-67G6Q17UV2BS4D8VCELB4BBNUI closed: read timeout
+[XRARL] INFO: Established secure connection to KGMUVN6 at 192.168.31.222:22000-192.168.31.124:22000/tcp-client/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P10-67G73RN0M4CBEVI7O740KNNHDS
+[XRARL] INFO: Device KGMUVN6 client is "syncthing v1.27.3" named "lwh-phone" at 192.168.31.222:22000-192.168.31.124:22000/tcp-client/TLS1.3-TLS_AES_128_GCM_SHA256/LAN-P10-67G73RN0M4CBEVI7O740KNNHDS
+[XRARL] INFO: Failed to acquire [::]:22000/TCP open port on NAT-PMP@192.168.31.1: getting new lease on NAT-PMP@192.168.31.1 (external port 47305 -> internal port 22000): read udp 192.168.31.222:59962->192.168.31.1:5351: recvfrom: connection refused
+[XRARL] WARNING: Fatal error: xqyhk-rgtgq Get(.MoonReader): open /home/lwh/.config/syncthing/index-v0.14.0.db/039203.sst: no such file or directory
+Panic at 2026-12-11T23:38:18+09:00
+panic: open x: no such file or directory
+
+goroutine 625 [running]:
+github.com/syncthing/syncthing/lib/db.fatalError({0x131ded8, 0xc00144e0f0}, {0xc00311e440, 0x1c}, 0x19b3bc0?)
+	github.com/syncthing/syncthing/lib/db/set.go:515 +0x114
+github.com/syncthing/syncthing/lib/db.(*FileSet).Snapshot.func1({0x131ded8?, 0xc00144e0f0?}, {0xc00311e440?, 0x19b3bc0?})
+	github.com/syncthing/syncthing/lib/db/set.go:187 +0x2a
+github.com/syncthing/syncthing/lib/db.(*Snapshot).Get(_, {0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, ...}, ...)
+	github.com/syncthing/syncthing/lib/db/set.go:279 +0x34e
+github.com/syncthing/syncthing/lib/model.cFiler.CurrentFile({_}, {_, _})
+	github.com/syncthing/syncthing/lib/model/folder.go:1378 +0x8f
+github.com/syncthing/syncthing/lib/scanner.(*walker).walkDir(0xc0003b8160, {0x1327410, 0xc0031031d0}, {0xc00310e750, 0xb}, {0x1331dc0, 0xc003108640}, 0xc000ddea80)
+	github.com/syncthing/syncthing/lib/scanner/walk.go:496 +0x93
+github.com/syncthing/syncthing/lib/scanner.(*walker).handleItem(0xc0003b8160, {0x1327410, 0xc0031031d0}, {0xc00310e750, 0xb}, {0x1331dc0, 0xc003108640}, 0xc000ddea10, 0xc000ddea80)
+	github.com/syncthing/syncthing/lib/scanner/walk.go:419 +0x25e
+github.com/syncthing/syncthing/lib/scanner.(*walker).walkAndHashFiles.func1({0xc00310e750, 0xb}, {0x1331dc0, 0xc003108640}, {0x0, 0x0})
+	github.com/syncthing/syncthing/lib/scanner/walk.go:360 +0x751
+github.com/syncthing/syncthing/lib/fs.(*walkFilesystem).walk(0xc000db0240, {0xc00310e750, 0xb}, {0x1331dc0, 0xc003108640}, 0xc003103220, 0x0)
+	github.com/syncthing/syncthing/lib/fs/walkfs.go:90 +0x13e
+github.com/syncthing/syncthing/lib/fs.(*walkFilesystem).walk(0xc000db0240, {0x1314998, 0x1}, {0x1331dc0, 0xc003108580}, 0xc003103220, 0x0)
+	github.com/syncthing/syncthing/lib/fs/walkfs.go:124 +0x547
+github.com/syncthing/syncthing/lib/fs.(*walkFilesystem).Walk(0xc000db0240, {0x1314998, 0x1}, 0xc003103220)
+	github.com/syncthing/syncthing/lib/fs/walkfs.go:150 +0x9b
+github.com/syncthing/syncthing/lib/fs.(*caseFilesystem).Walk(0xc000da0a80, {0x1314998, 0x1}, 0xc003103220)
+	github.com/syncthing/syncthing/lib/fs/casefs.go:332 +0x74
+github.com/syncthing/syncthing/lib/scanner.(*walker).scan(0xc0003b8160, {0x1327410?, 0xc0031031d0?}, 0xc000ddea10, 0xc003790180?)
+	github.com/syncthing/syncthing/lib/scanner/walk.go:246 +0x7e
+created by github.com/syncthing/syncthing/lib/scanner.(*walker).walk in goroutine 201
+	github.com/syncthing/syncthing/lib/scanner/walk.go:132 +0x1c7
+
+goroutine 1 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/syncthing.(*App).Wait(...)
+	github.com/syncthing/syncthing/lib/syncthing/syncthing.go:367
+main.syncthingMain({{{0x0}, {0x0, 0x0}, {0x0, 0x0}, 0x0, 0x0}, 0x0, 0x0, {0x0, ...}, ...})
+	github.com/syncthing/syncthing/cmd/syncthing/main.go:687 +0xe7f
+main.serveOptions.Run({{{0x0}, {0x0, 0x0}, {0x0, 0x0}, 0x0, 0x0}, 0x0, 0x0, {0x0, ...}, ...})
+	github.com/syncthing/syncthing/cmd/syncthing/main.go:410 +0x9df
+reflect.Value.call({0xf882c0?, 0x1a409a0?, 0xc0001e7ab0?}, {0xf996b2, 0x4}, {0xc0001e7b50, 0x0, 0xd57550?})
+	reflect/value.go:584 +0xca6
+reflect.Value.Call({0xf882c0?, 0x1a409a0?, 0xe44ae0?}, {0xc0001e7b50?, 0xddd540?, 0x0?})
+	reflect/value.go:368 +0xb9
+github.com/alecthomas/kong.callFunction({0xf882c0?, 0x1a409a0?, 0xc0001e7d20?}, 0xc000433bf0)
+	github.com/alecthomas/kong/callbacks.go:98 +0x45a
+github.com/alecthomas/kong.(*Context).RunNode(0xc00031a500, 0xc00034c0f0, {0x0, 0x0, 0x133bbc0?})
+	github.com/alecthomas/kong/context.go:774 +0x7ee
+github.com/alecthomas/kong.(*Context).Run(0xc0003ea330?, {0x0?, 0xc00030c1c8?, 0xdb46e0?})
+	github.com/alecthomas/kong/context.go:799 +0x132
+main.main()
+	github.com/syncthing/syncthing/cmd/syncthing/main.go:251 +0x3bd
+
+goroutine 6 [chan receive, 65 minutes]:
+github.com/syncthing/notify.(*nonrecursiveTree).dispatch(0xc0000b0300, 0xc0000fa0e0)
+	github.com/syncthing/notify/tree_nonrecursive.go:36 +0x5a
+created by github.com/syncthing/notify.newNonrecursiveTree in goroutine 1
+	github.com/syncthing/notify/tree_nonrecursive.go:29 +0x12a
+
+goroutine 7 [chan receive, 65 minutes]:
+github.com/syncthing/notify.(*nonrecursiveTree).internal(0xc0000b0300, 0xc0000fa150)
+	github.com/syncthing/notify/tree_nonrecursive.go:81 +0x4d
+created by github.com/syncthing/notify.newNonrecursiveTree in goroutine 1
+	github.com/syncthing/notify/tree_nonrecursive.go:30 +0x178
+
+goroutine 98 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/db.(*Lowlevel).gcRunner(0xc0001522d0, {0x1327410, 0xc000320050})
+	github.com/syncthing/syncthing/lib/db/lowlevel.go:724 +0x13a
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc0002e2300, {0x1327410, 0xc000320050})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 85
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 39 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc0004399e0, {0x1327410?, 0xc0003210e0?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).ServeBackground.func1()
+	github.com/thejerf/suture/v4/supervisor.go:297 +0x28
+created by github.com/thejerf/suture/v4.(*Supervisor).ServeBackground in goroutine 1
+	github.com/thejerf/suture/v4/supervisor.go:296 +0xa5
+
+goroutine 40 [select]:
+github.com/syncthing/syncthing/lib/events.(*logger).Serve(0xc000337aa0, {0x1327410, 0xc000321180})
+	github.com/syncthing/syncthing/lib/events/events.go:296 +0x165
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 39
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 14 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/config.(*wrapper).Serve(0xc000101008, {0x1327410, 0xc000156730})
+	github.com/syncthing/syncthing/lib/config/wrapper.go:247 +0x165
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 39
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 15 [select]:
+github.com/syndtr/goleveldb/leveldb/util.(*BufferPool).drain(0xc00011c000)
+	github.com/syndtr/goleveldb/leveldb/util/buffer_pool.go:209 +0xc8
+created by github.com/syndtr/goleveldb/leveldb/util.NewBufferPool in goroutine 1
+	github.com/syndtr/goleveldb/leveldb/util/buffer_pool.go:240 +0x17b
+
+goroutine 16 [select]:
+github.com/syndtr/goleveldb/leveldb.(*session).refLoop(0xc0001ba1e0)
+	github.com/syndtr/goleveldb/leveldb/session_util.go:189 +0x51c
+created by github.com/syndtr/goleveldb/leveldb.newSession in goroutine 1
+	github.com/syndtr/goleveldb/leveldb/session.go:93 +0x296
+
+goroutine 66 [select, 65 minutes]:
+github.com/syndtr/goleveldb/leveldb.(*DB).compactionError(0xc000102fc0)
+	github.com/syndtr/goleveldb/leveldb/db_compaction.go:91 +0x149
+created by github.com/syndtr/goleveldb/leveldb.openDB in goroutine 1
+	github.com/syndtr/goleveldb/leveldb/db.go:148 +0x447
+
+goroutine 67 [select]:
+github.com/syndtr/goleveldb/leveldb.(*DB).mpoolDrain(0xc000102fc0)
+	github.com/syndtr/goleveldb/leveldb/db_state.go:101 +0x9c
+created by github.com/syndtr/goleveldb/leveldb.openDB in goroutine 1
+	github.com/syndtr/goleveldb/leveldb/db.go:149 +0x485
+
+goroutine 68 [select, 65 minutes]:
+github.com/syndtr/goleveldb/leveldb.(*DB).tCompaction(0xc000102fc0)
+	github.com/syndtr/goleveldb/leveldb/db_compaction.go:836 +0x6b7
+created by github.com/syndtr/goleveldb/leveldb.openDB in goroutine 1
+	github.com/syndtr/goleveldb/leveldb/db.go:155 +0x4ee
+
+goroutine 69 [select, 65 minutes]:
+github.com/syndtr/goleveldb/leveldb.(*DB).mCompaction(0xc000102fc0)
+	github.com/syndtr/goleveldb/leveldb/db_compaction.go:773 +0xf3
+created by github.com/syndtr/goleveldb/leveldb.openDB in goroutine 1
+	github.com/syndtr/goleveldb/leveldb/db.go:156 +0x52a
+
+goroutine 31 [syscall, 65 minutes]:
+os/signal.signal_recv()
+	runtime/sigqueue.go:152 +0x29
+os/signal.loop()
+	os/signal/signal_unix.go:23 +0x13
+created by os/signal.Notify.func1.1 in goroutine 1
+	os/signal/signal.go:152 +0x1f
+
+goroutine 32 [chan receive, 65 minutes]:
+main.setupSignalHandling.func1()
+	github.com/syncthing/syncthing/cmd/syncthing/main.go:711 +0x25
+created by main.setupSignalHandling in goroutine 1
+	github.com/syncthing/syncthing/cmd/syncthing/main.go:710 +0xb3
+
+goroutine 33 [chan receive, 65 minutes]:
+main.setupSignalHandling.func2()
+	github.com/syncthing/syncthing/cmd/syncthing/main.go:720 +0x25
+created by main.setupSignalHandling in goroutine 1
+	github.com/syncthing/syncthing/cmd/syncthing/main.go:719 +0x167
+
+goroutine 82 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000438000, {0x1327410?, 0xc000034140?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).ServeBackground.func1()
+	github.com/thejerf/suture/v4/supervisor.go:297 +0x28
+created by github.com/thejerf/suture/v4.(*Supervisor).ServeBackground in goroutine 1
+	github.com/thejerf/suture/v4/supervisor.go:296 +0xa5
+
+goroutine 83 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/syncthing.(*App).wait(0xc0003b09a0, 0x0?)
+	github.com/syncthing/syncthing/lib/syncthing/syncthing.go:331 +0x2d
+created by github.com/syncthing/syncthing/lib/syncthing.(*App).Start in goroutine 1
+	github.com/syncthing/syncthing/lib/syncthing/syncthing.go:114 +0x229
+
+goroutine 84 [select]:
+github.com/syncthing/syncthing/lib/ur.(*failureHandler).Serve(0xc0001f31a0, {0x1327410, 0xc0000341e0})
+	github.com/syncthing/syncthing/lib/ur/failurereporting.go:98 +0x35f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 85 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000128360, {0x1327410?, 0xc000034280?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 86 [chan receive]:
+github.com/syncthing/syncthing/lib/events.(*bufferedSubscription).pollingLoop(0xc000034320)
+	github.com/syncthing/syncthing/lib/events/events.go:497 +0x74
+created by github.com/syncthing/syncthing/lib/events.NewBufferedSubscription in goroutine 1
+	github.com/syncthing/syncthing/lib/events/events.go:492 +0x1f8
+
+goroutine 87 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/events.(*bufferedSubscription).pollingLoop(0xc000034370)
+	github.com/syncthing/syncthing/lib/events/events.go:497 +0x74
+created by github.com/syncthing/syncthing/lib/events.NewBufferedSubscription in goroutine 1
+	github.com/syncthing/syncthing/lib/events/events.go:492 +0x1f8
+
+goroutine 88 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000438480, {0x1327410?, 0xc0000343c0?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 71 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc0004385a0, {0x1327410?, 0xc000156370?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/syncthing/syncthing/lib/model.(*serviceMap[...]).Serve(...)
+	github.com/syncthing/syncthing/lib/model/service_map.go:135
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 88
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 72 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*ProgressEmitter).Serve(0xc0002c88c0, {0x1327410, 0xc000156460})
+	github.com/syncthing/syncthing/lib/model/progressemitter.go:73 +0x185
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 88
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 73 [select, 17 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc0004386c0, {0x1327410?, 0xc000156500?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/syncthing/syncthing/lib/model.(*serviceMap[...]).Serve(...)
+	github.com/syncthing/syncthing/lib/model/service_map.go:135
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 88
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 74 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*model).serve(0xc0001b8480, {0x1327410, 0xc0001565a0})
+	github.com/syncthing/syncthing/lib/model/model.go:274 +0x36b
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e200, {0x1327410, 0xc0001565a0})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 88
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 89 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000438a20, {0x1327410?, 0xc0000345a0?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 90 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000438b40, {0x1327410?, 0xc000034640?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 99 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/discover.(*manager).serve(0xc0003b72c0, {0x1327410, 0xc000320140})
+	github.com/syncthing/syncthing/lib/discover/manager.go:74 +0xfb
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e240, {0x1327410, 0xc000320140})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 89
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 114 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000438fc0, {0x1327410?, 0xc0001600a0?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 90
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 115 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000439200, {0x1327410?, 0xc000160140?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 90
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 116 [select]:
+github.com/syncthing/syncthing/lib/connections.(*service).connect(0xc00015e3c0, {0x1327410, 0xc0001601e0})
+	github.com/syncthing/syncthing/lib/connections/service.go:514 +0x41b
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e440, {0x1327410, 0xc0001601e0})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 90
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 117 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/connections.(*service).handleConns(0xc00015e3c0, {0x1327410, 0xc000160280})
+	github.com/syncthing/syncthing/lib/connections/service.go:248 +0xe9
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e480, {0x1327410, 0xc000160280})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 90
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 118 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/connections.(*service).handleHellos(0xc00015e3c0, {0x1327410, 0xc000160320})
+	github.com/syncthing/syncthing/lib/connections/service.go:373 +0x125
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e4c0, {0x1327410, 0xc000160320})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 90
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 119 [select, 4 minutes]:
+github.com/syncthing/syncthing/lib/nat.(*Service).Serve(0xc0002c8b60, {0x1327410, 0xc0001603c0})
+	github.com/syncthing/syncthing/lib/nat/service.go:72 +0x197
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 90
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 120 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/svcutil.doneService.Serve(0xc0000429d0, {0x1327410?, 0xc000160460?})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:152 +0x2d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 90
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 121 [IO wait]:
+internal/poll.runtime_pollWait(0x7f23adfc6938, 0x72)
+	runtime/netpoll.go:351 +0x85
+internal/poll.(*pollDesc).wait(0xc000b0a000?, 0x465c99?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Accept(0xc000b0a000)
+	internal/poll/fd_unix.go:620 +0x295
+net.(*netFD).accept(0xc000b0a000)
+	net/fd_unix.go:172 +0x29
+net.(*TCPListener).accept(0xc000b2a000)
+	net/tcpsock_posix.go:159 +0x1b
+net.(*TCPListener).Accept(0xc000b2a000)
+	net/tcpsock.go:380 +0x30
+github.com/syncthing/syncthing/lib/connections.(*tcpListener).serve(0xc0003b8000, {0x1327410, 0xc000160550})
+	github.com/syncthing/syncthing/lib/connections/tcp_listen.go:114 +0x858
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e3c0, {0x1327410, 0xc000160550})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 114
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 92 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000439320, {0x1327410?, 0xc000034730?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 89
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 100 [select, 63 minutes]:
+github.com/quic-go/quic-go.(*baseServer).accept(0xc0002c2000, {0x1327410, 0xc000320280})
+	github.com/quic-go/quic-go/server.go:343 +0xa5
+github.com/quic-go/quic-go.(*baseServer).Accept(...)
+	github.com/quic-go/quic-go/server.go:339
+github.com/quic-go/quic-go.(*Listener).Accept(0x1330750?, {0x1327410?, 0xc000320280?})
+	github.com/quic-go/quic-go/server.go:145 +0x25
+github.com/syncthing/syncthing/lib/connections.(*quicListener).serve(0xc000323a40, {0x1327410, 0xc000320280})
+	github.com/syncthing/syncthing/lib/connections/quic_listen.go:148 +0xb8b
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e400, {0x1327410, 0xc000320280})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 115
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 93 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000439b00, {0x1327410?, 0xc000034820?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 89
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 130 [select, 37 minutes]:
+github.com/syncthing/syncthing/lib/ur.(*Service).Serve(0xc0002da000, {0x1327410, 0xc00057c000})
+	github.com/syncthing/syncthing/lib/ur/usage_report.go:405 +0x1b3
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 94 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000439440, {0x1327410?, 0xc000034960?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 92
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 95 [select]:
+github.com/syncthing/syncthing/lib/beacon.(*cast).Recv(0xc0001464f8?)
+	github.com/syncthing/syncthing/lib/beacon/beacon.go:91 +0x7e
+github.com/syncthing/syncthing/lib/discover.(*localClient).recvAnnouncements(0xc000494500, {0x1327410, 0xc000034a00})
+	github.com/syncthing/syncthing/lib/discover/local.go:174 +0x103
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e580, {0x1327410, 0xc000034a00})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 92
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 96 [select]:
+github.com/syncthing/syncthing/lib/discover.(*localClient).sendLocalAnnouncements(0xc000494500, {0x1327410, 0xc000034aa0})
+	github.com/syncthing/syncthing/lib/discover/local.go:155 +0x12c
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e640, {0x1327410, 0xc000034aa0})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 92
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 131 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/svcutil.doneService.Serve(0xc000042b20, {0x1327410?, 0xc00057c0f0?})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:152 +0x2d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 94
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 132 [IO wait]:
+internal/poll.runtime_pollWait(0x7f23adfc6a50, 0x72)
+	runtime/netpoll.go:351 +0x85
+internal/poll.(*pollDesc).wait(0xc00088c080?, 0xc000a15e10?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).ReadFromInet4(0xc00088c080, {0xc000a15e10, 0x10000, 0x10000}, 0xc000a15cc0)
+	internal/poll/fd_unix.go:248 +0x21c
+net.(*netFD).readFromInet4(0xc00088c080, {0xc000a15e10?, 0xc000a25ea0?, 0xc000502fc0?}, 0x4134e0?)
+	net/fd_posix.go:66 +0x25
+net.(*UDPConn).readFrom(0x30?, {0xc000a15e10?, 0xc000590380?, 0xf9c5f6?}, 0xc0013fb0b0)
+	net/udpsock_posix.go:52 +0x1b2
+net.(*UDPConn).readFromUDP(0xc00088e008, {0xc000a15e10?, 0xc000a25e14?, 0x2?}, 0x2?)
+	net/udpsock.go:149 +0x30
+net.(*UDPConn).ReadFrom(0xc00088e008, {0xc000a15e10, 0x10000, 0x10000})
+	net/udpsock.go:158 +0x4a
+github.com/syncthing/syncthing/lib/beacon.readBroadcasts({0x1327410, 0xc00057c190}, 0xc0002c8d20, 0x5223)
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:130 +0x208
+github.com/syncthing/syncthing/lib/beacon.NewBroadcast.func1({0x1327410?, 0xc00057c190?})
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:18 +0x29
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e500, {0x1327410, 0xc00057c190})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 94
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 97 [select]:
+github.com/syncthing/syncthing/lib/beacon.writeBroadcasts({0x1327410, 0xc000034fa0}, 0xc0003ca5b0, 0x5223)
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:41 +0x245
+github.com/syncthing/syncthing/lib/beacon.NewBroadcast.func2({0x1327410?, 0xc000034fa0?})
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:21 +0x29
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e540, {0x1327410, 0xc000034fa0})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 94
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 57 [select]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000439c20, {0x1327410?, 0xc0003480a0?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 93
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 58 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/beacon.(*cast).Recv(0xc000348140?)
+	github.com/syncthing/syncthing/lib/beacon/beacon.go:91 +0x7e
+github.com/syncthing/syncthing/lib/discover.(*localClient).recvAnnouncements(0xc0004945a0, {0x1327410, 0xc000348140})
+	github.com/syncthing/syncthing/lib/discover/local.go:174 +0x103
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e8c0, {0x1327410, 0xc000348140})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 93
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 59 [select]:
+github.com/syncthing/syncthing/lib/beacon.(*cast).Send(0xc0004945a0?, {0xc0003e21e0?, 0xc0003e21e0?, 0x0?})
+	github.com/syncthing/syncthing/lib/beacon/beacon.go:84 +0x6c
+github.com/syncthing/syncthing/lib/discover.(*localClient).sendLocalAnnouncements(0xc0004945a0, {0x1327410, 0xc0003481e0})
+	github.com/syncthing/syncthing/lib/discover/local.go:152 +0xa7
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e900, {0x1327410, 0xc0003481e0})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 93
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 122 [select, 65 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000314120, {0x1327410?, 0xc0001605f0?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 101 [select]:
+github.com/syncthing/syncthing/lib/stun.(*Service).Serve(0xc000111980, {0x1327410, 0xc000320320})
+	github.com/syncthing/syncthing/lib/stun/stun.go:99 +0x18c
+created by github.com/syncthing/syncthing/lib/connections.(*quicListener).serve in goroutine 100
+	github.com/syncthing/syncthing/lib/connections/quic_listen.go:111 +0x578
+
+goroutine 146 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/svcutil.doneService.Serve(0xc000042c40, {0x1327410?, 0xc000988050?})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:152 +0x2d
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 57
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 147 [IO wait, 65 minutes]:
+internal/poll.runtime_pollWait(0x7f23adfc6c80, 0x72)
+	runtime/netpoll.go:351 +0x85
+internal/poll.(*pollDesc).wait(0xc000922000?, 0x7f23ac5c2878?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).RawRead(0xc000922000, 0xc000928140)
+	internal/poll/fd_unix.go:717 +0x125
+net.(*rawConn).Read(0xc000926008, 0xdf9dc0?)
+	net/rawconn.go:44 +0x36
+golang.org/x/net/internal/socket.(*Conn).recvMsg(0xc00093e060, 0xc00091a1e0, 0x0)
+	golang.org/x/net/internal/socket/rawconn_msg.go:27 +0x13c
+golang.org/x/net/internal/socket.(*Conn).RecvMsg(...)
+	golang.org/x/net/internal/socket/socket.go:247
+golang.org/x/net/ipv6.(*payloadHandler).ReadFrom(0xc000928100, {0xc000948000, 0x10000, 0x10000})
+	golang.org/x/net/ipv6/payload_cmsg.go:31 +0x38d
+github.com/syncthing/syncthing/lib/beacon.readMulticasts({0x1327410, 0xc0009880f0}, 0xc0002c8e70, {0xc000144f00, 0x12})
+	github.com/syncthing/syncthing/lib/beacon/multicast.go:150 +0x78b
+github.com/syncthing/syncthing/lib/beacon.NewMulticast.func1({0x1327410?, 0xc0009880f0?})
+	github.com/syncthing/syncthing/lib/beacon/multicast.go:21 +0x2d
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc00031e680, {0x1327410, 0xc0009880f0})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 57
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 75 [chan receive]:
+github.com/syncthing/syncthing/lib/fs.(*caseFilesystemRegistry).cleaner(0x1a3e960)
+	github.com/syncthing/syncthing/lib/fs/casefs.go:110 +0x65
+created by github.com/syncthing/syncthing/lib/fs.(*caseFilesystemRegistry).get.func1 in goroutine 74
+	github.com/syncthing/syncthing/lib/fs/casefs.go:90 +0x56
+
+goroutine 162 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/beacon.readMulticasts.func1()
+	github.com/syncthing/syncthing/lib/beacon/multicast.go:116 +0x35
+created by github.com/syncthing/syncthing/lib/beacon.readMulticasts in goroutine 147
+	github.com/syncthing/syncthing/lib/beacon/multicast.go:115 +0x299
+
+goroutine 150 [select]:
+github.com/syncthing/syncthing/lib/model.(*folderSummaryService).listenForUpdates(0xc0003a2000, {0x1327410, 0xc000988320})
+	github.com/syncthing/syncthing/lib/model/folder_summary.go:219 +0x199
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc0003cc000, {0x1327410, 0xc000988320})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 122
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 151 [select]:
+github.com/syncthing/syncthing/lib/model.(*folderSummaryService).calculateSummaries(0xc0003a2000, {0x1327410, 0xc0009883c0})
+	github.com/syncthing/syncthing/lib/model/folder_summary.go:319 +0xfa
+github.com/syncthing/syncthing/lib/svcutil.(*service).Serve(0xc0003cc040, {0x1327410, 0xc0009883c0})
+	github.com/syncthing/syncthing/lib/svcutil/svcutil.go:130 +0x7f
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 122
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 102 [IO wait, 63 minutes]:
+internal/poll.runtime_pollWait(0x7f23adfc6d98, 0x72)
+	runtime/netpoll.go:351 +0x85
+internal/poll.(*pollDesc).wait(0xc0001d6000?, 0x0?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).RawRead(0xc0001d6000, 0xc00057e0e0)
+	internal/poll/fd_unix.go:717 +0x125
+net.(*rawConn).Read(0xc00007c1c0, 0xc000898000?)
+	net/rawconn.go:44 +0x36
+golang.org/x/net/internal/socket.(*syscaller).recvmmsg(0xc00088a0d8, {0x1326220?, 0xc00007c1c0?}, {0xc000898000?, 0x11fb0f8?, 0x0?}, 0x4000000014af8f0?)
+	golang.org/x/net/internal/socket/mmsghdr_unix.go:120 +0x70
+golang.org/x/net/internal/socket.(*Conn).recvMsgs(0xc0000a02e0, {0xc000426008, 0x8, 0x8}, 0x0)
+	golang.org/x/net/internal/socket/rawconn_mmsg.go:24 +0x165
+golang.org/x/net/internal/socket.(*Conn).RecvMsgs(...)
+	golang.org/x/net/internal/socket/socket.go:267
+golang.org/x/net/ipv4.(*payloadHandler).ReadBatch(0xc000320380, {0xc000426008?, 0x5ac?, 0x1?}, 0x0?)
+	golang.org/x/net/ipv4/batch.go:80 +0x57
+github.com/quic-go/quic-go.(*oobConn).ReadPacket(0xc000304360)
+	github.com/quic-go/quic-go/sys_conn_oob.go:174 +0x702
+github.com/quic-go/quic-go.(*Transport).listen(0xc0003e0000, {0x132ed80, 0xc000304360})
+	github.com/quic-go/quic-go/transport.go:520 +0xbc
+created by github.com/quic-go/quic-go.(*Transport).init.func1 in goroutine 100
+	github.com/quic-go/quic-go/transport.go:417 +0x430
+
+goroutine 103 [select, 63 minutes]:
+github.com/quic-go/quic-go.(*Transport).runSendQueue(0xc0003e0000)
+	github.com/quic-go/quic-go/transport.go:442 +0x107
+created by github.com/quic-go/quic-go.(*Transport).init.func1 in goroutine 100
+	github.com/quic-go/quic-go/transport.go:418 +0x46c
+
+goroutine 135 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/beacon.readBroadcasts.func1()
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:124 +0x2c
+created by github.com/syncthing/syncthing/lib/beacon.readBroadcasts in goroutine 132
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:123 +0x1df
+
+goroutine 104 [select, 63 minutes]:
+github.com/quic-go/quic-go.(*baseServer).run(0xc0002c2000)
+	github.com/quic-go/quic-go/server.go:308 +0x110
+created by github.com/quic-go/quic-go.newServer in goroutine 100
+	github.com/quic-go/quic-go/server.go:294 +0x511
+
+goroutine 105 [select, 65 minutes]:
+github.com/quic-go/quic-go.(*baseServer).runSendQueue(0xc0002c2000)
+	github.com/quic-go/quic-go/server.go:321 +0x1bf
+created by github.com/quic-go/quic-go.newServer in goroutine 100
+	github.com/quic-go/quic-go/server.go:295 +0x553
+
+goroutine 123 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/api.(*service).Serve(0xc0003b2140, {0x1327410, 0xc000160b40})
+	github.com/syncthing/syncthing/lib/api/api.go:442 +0x2ef6
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 82
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 187 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc001624680, {0x1327410, 0xc0009880a0})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 63 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc000cac008, {0x1327410, 0xc000348a00})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 77
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 188 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc001624780, {0x1327410, 0xc000988190})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 274 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000cd0040, {0x1327410, 0xc0000350e0}, {0x1314998, 0x1}, {0xc000d14320, 0x1, 0x1}, 0xc0002b84d0, 0xc000d20310, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 195
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 194 [chan receive, 65 minutes]:
+github.com/syncthing/syncthing/lib/beacon.writeBroadcasts.func1()
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:35 +0x2c
+created by github.com/syncthing/syncthing/lib/beacon.writeBroadcasts in goroutine 97
+	github.com/syncthing/syncthing/lib/beacon/broadcast.go:34 +0x1bf
+
+goroutine 127 [IO wait, 65 minutes]:
+internal/poll.runtime_pollWait(0x7f23adfc6b68, 0x72)
+	runtime/netpoll.go:351 +0x85
+internal/poll.(*pollDesc).wait(0xc0003a2200?, 0xc0003a8f70?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Accept(0xc0003a2200)
+	internal/poll/fd_unix.go:620 +0x295
+net.(*netFD).accept(0xc0003a2200)
+	net/fd_unix.go:172 +0x29
+net.(*TCPListener).accept(0xc0003e8740)
+	net/tcpsock_posix.go:159 +0x1b
+net.(*TCPListener).Accept(0xc0003e8740)
+	net/tcpsock.go:380 +0x30
+github.com/syncthing/syncthing/lib/tlsutil.(*DowngradingListener).AcceptNoWrapTLS(0x479ba5?)
+	github.com/syncthing/syncthing/lib/tlsutil/tlsutil.go:200 +0x1f
+github.com/syncthing/syncthing/lib/tlsutil.(*DowngradingListener).Accept(0xc0002582d0)
+	github.com/syncthing/syncthing/lib/tlsutil/tlsutil.go:181 +0x1c
+net/http.(*Server).Serve(0xc000b94100, {0x1326820, 0xc0002582d0})
+	net/http/server.go:3424 +0x30c
+github.com/syncthing/syncthing/lib/api.(*service).Serve.func1()
+	github.com/syncthing/syncthing/lib/api/api.go:434 +0x45
+created by github.com/syncthing/syncthing/lib/api.(*service).Serve in goroutine 123
+	github.com/syncthing/syncthing/lib/api/api.go:432 +0x2e25
+
+goroutine 76 [select, 6 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc00013b408, {0x1327410?, 0xc000444960?})
+	github.com/syncthing/syncthing/lib/model/folder.go:179 +0x42c
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 128 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc00013b408, {0x1327410, 0xc000b97ae0})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 76
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 186 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc000166908, 0xc000d20230, 0xc000d20070, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 242
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 211 [syscall, 65 minutes]:
+syscall.Syscall6(0xe8, 0x13, 0xc000083f7c, 0x1, 0xffffffffffffffff, 0x0, 0x0)
+	syscall/syscall_linux.go:95 +0x39
+golang.org/x/sys/unix.EpollWait(0xc00013b408?, {0xc000083f7c?, 0xc000444960?, 0x1000000?}, 0x0?)
+	golang.org/x/sys/unix/zsyscall_linux_amd64.go:55 +0x4f
+github.com/syncthing/notify.(*inotify).loop(0xc000200000, 0xc0003810a0)
+	github.com/syncthing/notify/watcher_inotify.go:188 +0x51
+created by github.com/syncthing/notify.(*inotify).lazyinit in goroutine 128
+	github.com/syncthing/notify/watcher_inotify.go:128 +0x10a
+
+goroutine 212 [chan receive, 65 minutes]:
+github.com/syncthing/notify.(*inotify).send(0xc000200000, 0xc0003810a0)
+	github.com/syncthing/notify/watcher_inotify.go:248 +0x3f
+created by github.com/syncthing/notify.(*inotify).lazyinit in goroutine 128
+	github.com/syncthing/notify/watcher_inotify.go:131 +0x1ba
+
+goroutine 213 [chan receive, 65 minutes]:
+github.com/syncthing/notify.(*inotify).send(0xc000200000, 0xc0003810a0)
+	github.com/syncthing/notify/watcher_inotify.go:248 +0x3f
+created by github.com/syncthing/notify.(*inotify).lazyinit in goroutine 128
+	github.com/syncthing/notify/watcher_inotify.go:131 +0x1ba
+
+goroutine 77 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc000cac008, {0x1327410?, 0xc000ca6190?})
+	github.com/syncthing/syncthing/lib/model/folder.go:179 +0x42c
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 80 [select, 8 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc000cac408, {0x1327410?, 0xc000ca78b0?})
+	github.com/syncthing/syncthing/lib/model/folder.go:179 +0x42c
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 107 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc000390248, 0xc00057a7e0, 0xc00057a620, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 136
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 242 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc000cac408, {0x1327410, 0xc000d1e000})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 80
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 290 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000da4200, {0x1327410, 0xc00057c550}, {0x1314998, 0x1}, {0xc00057e690, 0x1, 0x1}, 0xc0000fa620, 0xc00057aa80, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 139
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 227 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc000cac808, {0x1327410?, 0xc000cc73b0?})
+	github.com/syncthing/syncthing/lib/model/folder.go:179 +0x42c
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 195 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc000cac808, {0x1327410, 0xc0000350e0})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 227
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 230 [select]:
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc000cacc08, {0x1327410?, 0xc000ce0b90?})
+	github.com/syncthing/syncthing/lib/model/folder.go:179 +0x42c
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 660 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 648
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
+
+goroutine 136 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc000cacc08, {0x1327410, 0xc00057c370})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 230
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 198 [select, 15 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc000da6008, {0x1327410?, 0xc000d9e9b0?})
+	github.com/syncthing/syncthing/lib/model/folder.go:179 +0x42c
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 139 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc000da6008, {0x1327410, 0xc00057c550})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 198
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 214 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000c80f00, {0x1327410, 0xc000b97ae0}, {0x1314998, 0x1}, {0xc000bb0280, 0x1, 0x1}, 0xc0001de8c0, 0xc000381030, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 128
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 215 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc0003906c8, 0xc000381030, 0xc000380e70, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 128
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 201 [chan receive]:
+github.com/syncthing/syncthing/lib/model.(*folder).scanSubdirsChangedAndNew(0xc000da6408, {0x0, 0x0, 0x0}, 0xc000735e90)
+	github.com/syncthing/syncthing/lib/model/folder.go:671 +0x48f
+github.com/syncthing/syncthing/lib/model.(*folder).scanSubdirs(0xc000da6408, {0x0, 0x0, 0x0})
+	github.com/syncthing/syncthing/lib/model/folder.go:512 +0x745
+github.com/syncthing/syncthing/lib/model.(*folder).scanTimerFired(0xc000da6408)
+	github.com/syncthing/syncthing/lib/model/folder.go:916 +0x31
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc000da6408, {0x1327410?, 0xc000d9ec30?})
+	github.com/syncthing/syncthing/lib/model/folder.go:205 +0x667
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 152 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc000da6408, {0x1327410, 0xc0009884b0})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 201
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 185 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000cbe9c0, {0x1327410, 0xc000d1e000}, {0x1314998, 0x1}, {0xc000d142d0, 0x1, 0x1}, 0xc0002b8230, 0xc000d20230, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 242
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 204 [select, 2 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).Serve(0xc000da6808, {0x1327410?, 0xc000dea410?})
+	github.com/syncthing/syncthing/lib/model/folder.go:179 +0x42c
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 71
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 258 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/model.(*folder).monitorWatch(0xc000da6808, {0x1327410, 0xc000f1a050})
+	github.com/syncthing/syncthing/lib/model/folder.go:1022 +0x23c
+created by github.com/syncthing/syncthing/lib/model.(*folder).startWatch in goroutine 204
+	github.com/syncthing/syncthing/lib/model/folder.go:994 +0x11f
+
+goroutine 143 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000da5d80, {0x1327410, 0xc0009884b0}, {0x1314998, 0x1}, {0xc00098e3d0, 0x1, 0x1}, 0xc0001ee690, 0xc00098a930, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 152
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 106 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000ce6dc0, {0x1327410, 0xc00057c370}, {0x1314998, 0x1}, {0xc00057e3c0, 0x1, 0x1}, 0xc0000fa3f0, 0xc00057a7e0, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 136
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 207 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000ca5c40, {0x1327410, 0xc000348a00}, {0x1314998, 0x1}, {0xc000396ba0, 0x1, 0x1}, 0xc0001f02a0, 0xc0003607e0, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 63
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 208 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc0001a8248, 0xc0003607e0, 0xc000360620, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 63
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 275 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc000366488, 0xc000d20310, 0xc0003cb1f0, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 195
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 291 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc000308008, 0xc00057aa80, 0xc00057a8c0, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 139
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 144 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc000d578c8, 0xc00098a930, 0xc00098a770, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 152
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 292 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).watchLoop(0xc000decb40, {0x1327410, 0xc000f1a050}, {0x1314998, 0x1}, {0xc00098e420, 0x1, 0x1}, 0xc0001ee850, 0xc00098aa10, ...)
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:85 +0x107
+created by github.com/syncthing/syncthing/lib/fs.(*BasicFilesystem).Watch in goroutine 258
+	github.com/syncthing/syncthing/lib/fs/basicfs_watch.go:63 +0x378
+
+goroutine 293 [select, 65 minutes]:
+github.com/syncthing/syncthing/lib/watchaggregator.(*aggregator).mainLoop(0xc000308d88, 0xc00098aa10, 0xc000f380e0, {0x1337df0, 0xc000101008}, {0x13260a0, 0xc000337aa0})
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:162 +0x3ef
+created by github.com/syncthing/syncthing/lib/watchaggregator.Aggregate in goroutine 258
+	github.com/syncthing/syncthing/lib/watchaggregator/aggregator.go:146 +0x147
+
+goroutine 224 [IO wait, 4 minutes]:
+internal/poll.runtime_pollWait(0x7f23adfc6820, 0x72)
+	runtime/netpoll.go:351 +0x85
+internal/poll.(*pollDesc).wait(0xc00088c000?, 0xc0001b3080?, 0x0)
+	internal/poll/fd_poll_runtime.go:84 +0x27
+internal/poll.(*pollDesc).waitRead(...)
+	internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Read(0xc00088c000, {0xc0001b3080, 0x580, 0x580})
+	internal/poll/fd_unix.go:165 +0x27a
+net.(*netFD).Read(0xc00088c000, {0xc0001b3080?, 0xc0001b3080?, 0x5?})
+	net/fd_posix.go:55 +0x25
+net.(*conn).Read(0xc0035be000, {0xc0001b3080?, 0x7f23ac2d2030?, 0x7f23f5241108?})
+	net/net.go:194 +0x45
+crypto/tls.(*atLeastReader).Read(0xc00378a258, {0xc0001b3080?, 0xc0001d1340?, 0xc0001d1340?})
+	crypto/tls/conn.go:809 +0x3b
+bytes.(*Buffer).ReadFrom(0xc000150d38, {0x131ec80, 0xc00378a258})
+	bytes/buffer.go:211 +0x98
+crypto/tls.(*Conn).readFromUntil(0xc000150a88, {0x131f920, 0xc0035be000}, 0x442b34?)
+	crypto/tls/conn.go:831 +0xde
+crypto/tls.(*Conn).readRecordOrCCS(0xc000150a88, 0x0)
+	crypto/tls/conn.go:629 +0x3cf
+crypto/tls.(*Conn).readRecord(...)
+	crypto/tls/conn.go:591
+crypto/tls.(*Conn).Read(0xc000150a88, {0xc0011c4a38, 0x2, 0x18?})
+	crypto/tls/conn.go:1385 +0x145
+github.com/syncthing/syncthing/lib/connections.(*limitedReader).Read(0xc0004328d0, {0xc0011c4a38?, 0xc000092de0?, 0x413465?})
+	github.com/syncthing/syncthing/lib/connections/limiter.go:235 +0x29
+github.com/syncthing/syncthing/lib/protocol.(*countingReader).Read(0xc000432990, {0xc0011c4a38?, 0xc000242ae0?, 0x0?})
+	github.com/syncthing/syncthing/lib/protocol/counting.go:28 +0x29
+io.ReadAtLeast({0x131f500, 0xc000432990}, {0xc0011c4a38, 0x2, 0x4}, 0x2)
+	io/io.go:335 +0x91
+io.ReadFull(...)
+	io/io.go:354
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).readHeader(0xc0003147e0, {0xc0011c4a38, 0x4, 0x2?})
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:559 +0x66
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).readMessage(0xc0003147e0, {0xc0011c4a38, 0x4, 0x4})
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:491 +0x27
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).readerLoop(0xc0003147e0)
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:395 +0x5d
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start.func1()
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:274 +0x1c
+created by github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start in goroutine 74
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:273 +0xc5
+
+goroutine 658 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 645
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
+
+goroutine 225 [select, 4 minutes]:
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).dispatcherLoop(0xc0003147e0)
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:422 +0x10e
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start.func2()
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:278 +0x1c
+created by github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start in goroutine 74
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:277 +0x105
+
+goroutine 659 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 647
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
+
+goroutine 661 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 187
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
+
+goroutine 406 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 188
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
+
+goroutine 577 [select, 17 minutes]:
+github.com/thejerf/suture/v4.(*Supervisor).Serve(0xc000d24b40, {0x1327410?, 0xc000a52910?})
+	github.com/thejerf/suture/v4/supervisor.go:354 +0x45d
+github.com/syncthing/syncthing/lib/model.(*serviceMap[...]).Serve(...)
+	github.com/syncthing/syncthing/lib/model/service_map.go:135
+github.com/syncthing/syncthing/lib/model.(*indexHandlerRegistry).Serve(0x0?, {0x1327410?, 0xc000a52910?})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:544 +0x25
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 73
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 223 [chan receive, 17 minutes]:
+github.com/syncthing/syncthing/lib/connections.(*service).handleHellos.func1()
+	github.com/syncthing/syncthing/lib/connections/service.go:451 +0x45
+created by github.com/syncthing/syncthing/lib/connections.(*service).handleHellos in goroutine 118
+	github.com/syncthing/syncthing/lib/connections/service.go:450 +0x1049
+
+goroutine 405 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 646
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
+
+goroutine 637 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 190
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
+
+goroutine 770 [chan receive]:
+github.com/syncthing/syncthing/lib/scanner.(*walker).walk.func1()
+	github.com/syncthing/syncthing/lib/scanner/walk.go:157 +0xf9
+created by github.com/syncthing/syncthing/lib/scanner.(*walker).walk in goroutine 201
+	github.com/syncthing/syncthing/lib/scanner/walk.go:153 +0x271
+
+goroutine 624 [select]:
+github.com/syncthing/syncthing/lib/model.addTimeUntilCancelled({0x1327410, 0xc0031030e0}, {0x132b660, 0xc000dda2a0})
+	github.com/syncthing/syncthing/lib/model/util.go:82 +0x19a
+created by github.com/syncthing/syncthing/lib/model.(*folder).scanSubdirs in goroutine 201
+	github.com/syncthing/syncthing/lib/model/folder.go:469 +0x386
+
+goroutine 642 [select]:
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).writerLoop(0xc0003147e0)
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:730 +0x2d6
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start.func3()
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:283 +0x1c
+created by github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start in goroutine 74
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:282 +0x145
+
+goroutine 643 [select]:
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).pingSender(0xc0003147e0)
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:991 +0xbd
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start.func4()
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:287 +0x1c
+created by github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start in goroutine 74
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:286 +0x185
+
+goroutine 644 [select, 2 minutes]:
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).pingReceiver(0xc0003147e0)
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:1016 +0xdd
+github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start.func5()
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:291 +0x1c
+created by github.com/syncthing/syncthing/lib/protocol.(*rawConnection).Start in goroutine 74
+	github.com/syncthing/syncthing/lib/protocol/protocol.go:290 +0x1c5
+
+goroutine 645 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc000922880, {0x1327410, 0xc000348a50})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 646 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc000922900, {0x1327410, 0xc000348af0})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 647 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc000922980, {0x1327410, 0xc000348be0})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 648 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc000922a00, {0x1327410, 0xc000348c80})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 189 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc001624800, {0x1327410, 0xc000988230})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 190 [select]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve(0xc001624880, {0x1327410, 0xc000988370})
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:192 +0x509
+github.com/thejerf/suture/v4.(*Supervisor).runService.func2()
+	github.com/thejerf/suture/v4/supervisor.go:551 +0x90
+created by github.com/thejerf/suture/v4.(*Supervisor).runService in goroutine 577
+	github.com/thejerf/suture/v4/supervisor.go:539 +0x18b
+
+goroutine 378 [select, 17 minutes]:
+github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve.func2()
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:157 +0x67
+created by github.com/syncthing/syncthing/lib/model.(*indexHandler).Serve in goroutine 189
+	github.com/syncthing/syncthing/lib/model/indexhandler.go:156 +0x2b9
