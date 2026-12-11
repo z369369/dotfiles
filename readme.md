@@ -15,6 +15,6 @@ git clone https://github.com/z369369/dotfiles.git .dotfiles
 cd ~/.dotfiles
 ./stow_force_link.sh bash
 
-cd ~/
+source ~/.bashrc
 ./gemini_restore.sh
 ```
