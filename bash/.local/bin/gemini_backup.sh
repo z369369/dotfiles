@@ -22,7 +22,7 @@ SYSTEM_PATHS=(
 
 
 
-BACKUP_DIR="/home/lwh/git/dotfiles"
+BACKUP_DIR="/home/lwh/.dotfiles"
 echo "=========================================="
 echo " 고도화된 시스템 구성 백업을 시작합니다."
 echo "=========================================="
