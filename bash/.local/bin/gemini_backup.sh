@@ -41,7 +41,7 @@ if command -v flatpak &> /dev/null; then
 fi
 
 echo "[6/6] config (~/.config) 정리 중..."
-sudo rm -rf "$BACKUP_DIR/user-config/syncthing/index-v0.14.0.db"
+sudo rm -rf "$BACKUP_DIR/bash/syncthing/index-v0.14.0.db"
 
 
 echo "[7/7] 시스템 설정(/etc) 백업 중..."
