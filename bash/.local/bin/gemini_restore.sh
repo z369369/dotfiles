@@ -181,23 +181,23 @@ fi
 # ------------------------------------------------------------------
 # [3/6] Restore shell environment settings
 # ------------------------------------------------------------------
-echo "[3/6] Restoring terminal and shell environment settings..."
-sync_user_dir "shell-env" "$HOME"
+#echo "[3/6] Restoring terminal and shell environment settings..."
+#sync_user_dir "shell-env" "$HOME"
  
 # ------------------------------------------------------------------
 # [4/6] Restore user local binaries/scripts
 # ------------------------------------------------------------------
-echo "[4/6] Restoring user local binaries and shell scripts ($HOME/.local/bin)..."
-if sync_user_dir "local-bin" "$HOME/.local/bin"; then
+#echo "[4/6] Restoring user local binaries and shell scripts ($HOME/.local/bin)..."
+#if sync_user_dir "local-bin" "$HOME/.local/bin"; then
     # git only stores the executable bit, so explicitly make scripts executable to be safe
-    find "$HOME/.local/bin" -maxdepth 1 -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} +
-fi
+#    find "$HOME/.local/bin" -maxdepth 1 -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} +
+#fi
  
 # ------------------------------------------------------------------
 # [5/6] Restore ~/.config
 # ------------------------------------------------------------------
-echo "[5/6] Restoring ~/.config..."
-sync_user_dir "user-config" "$HOME/.config"
+#echo "[5/6] Restoring ~/.config..."
+#sync_user_dir "user-config" "$HOME/.config"
  
 # ------------------------------------------------------------------
 # [6/6] Restore system settings (/etc)
