@@ -1004,3 +1004,4 @@ gemini_backup.sh
 fe
 df
 sudo vi /etc/apt/sources.list
+gemini_backup.sh 

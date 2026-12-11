@@ -30,6 +30,11 @@ stow_force_link() {
   stow -R -v -d "$stow_dir" -t "$target" "$pkg"
 }
 
+xfce4-panel --quit
+pkill xfconfd
+
+sleep 3
+pgrep -a -f "xfce4-panel|xfconfd"
 
 cd /home/lwh/.dotfiles
 pwd 
