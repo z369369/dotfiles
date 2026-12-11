@@ -1,11 +1,11 @@
 ---
-date: 2023-06-20
-status: Complete 
+date: 2026-06-20
+status:  
 alias: 
-tags: Linux
+tags: debian
 ---
 
-# linux custom installation
+# custom restore
 
 ```
 cd ~/
