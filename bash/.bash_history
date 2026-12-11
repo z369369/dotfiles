@@ -1005,3 +1005,14 @@ fe
 df
 sudo vi /etc/apt/sources.list
 gemini_backup.sh 
+pgrep -a -f "xfce4-panel|xfconfd"
+gemini_backup.sh 
+sudo apt list xfce4*
+sudo apt list xfce4* 
+sudo apt list xfce4* | grep installed
+gemini_backup.sh 
+sudo apt list xfce4-panel-profiles
+sudo apt list xfce4*
+cd .dotfiles
+ls
+mousepad stow_force_link.sh 
