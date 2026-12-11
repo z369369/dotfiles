@@ -1,20 +1,20 @@
 #!/usr/bin/env bash
-# @DESC: 시스템 초기화시 stow로 강제 복원
+# @DESC: stow force
 # @TAGS: 
 # @USAGE: stow_force_link.sh
 
 stow_force_link() {
-  local pkg="${1:?사용법: stow_force_link <패키지> [타깃]}"
+  local pkg="${1:?usage: stow_force_link <package> [target]}"
   local target="${2:-$HOME}"
   local stow_dir="${STOW_DIR:-$HOME/.dotfiles}"
   local backup_dir="$HOME/.stow_backup/$(date +%Y%m%d_%H%M%S)"
   local out relpath
   local -a conflicts
 
-  # 충돌이 있으면 종료코드가 0이 아니므로 || true
+  # if crash || true
   out=$(stow -n -R -d "$stow_dir" -t "$target" "$pkg" 2>&1) || true
 
-  # 2.3.x, 2.4.x 메시지 모두 처리
+  # 2.3.x, 2.4.x ver all
   mapfile -t conflicts < <(sed -nE \
     -e 's/ since neither a link nor a directory.*$//' \
     -e 's/^ *\* cannot stow .* over existing (directory |non-directory )?target (.*)$/\2/p' \
