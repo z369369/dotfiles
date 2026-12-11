@@ -920,3 +920,44 @@ cd ~/.local
 lks
 ls
 du
+rm -rf .dotfiles/bash/.local/share/recently-used.xbel
+rm -rf ~/.dotfiles/bash/.local/share/recently-used.xbel
+stow -t ~ bash
+gemini_backup.sh 
+du
+gemini_backup.sh 
+du
+gemini_backup.sh 
+du
+gemini_backup.sh 
+cd ~/.dotfiles
+git add .
+git commit -m "backup"
+git push
+git add .
+git commit -m "backup"
+git push
+ls
+git init
+ls
+git pull
+git branch backup-local 
+git fetch
+git reset --hard origin/main
+ls
+git add .
+git commit -m "backup333"
+git push
+cd ..
+ls
+ls -al
+du
+cd .dotfiles
+stow -t ~ bash
+git add .
+git commit -m "backup444"
+git push
+cd ~/
+gemini_backup.sh 
+cd .dotfiles
+stow -t ~ bash

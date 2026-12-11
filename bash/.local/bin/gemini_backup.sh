@@ -38,7 +38,7 @@ if command -v flatpak &> /dev/null; then
     flatpak list --app --columns=application > "$BACKUP_DIR/flatpak-packages.list"
 fi
 
-echo "[6/6] config (~/.config) 정리 중..."
+#echo "[6/6] config (~/.config) 정리 중..."
 sudo rm -rf "$BACKUP_DIR/bash/.config/syncthing/index-v0.14.0.db"
 
 
