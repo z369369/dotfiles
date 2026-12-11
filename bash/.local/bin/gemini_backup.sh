@@ -20,30 +20,7 @@ SYSTEM_PATHS=(
     "/etc/xdg"
 )
 
-CONFIG_PATHS=(
-    "autostart"
-    "catfish"
-    "libreoffice"
-    "gtk-2.0"
-    "gtk-3.0"
-    "gtk-4.0"
-    "systemd"
-    "syncthing"
-    "Thunar"
-    "xfce4"
-)
 
-SHELL_PATHS=(
-    ".bash_aliases"
-    ".bash_logout"
-    ".bashrc"
-    ".conkyrc"
-    ".fdignore"
-    ".gitconfig"
-    ".profile"
-    ".rgignore"
-    ".xprofile"
-)
 
 BACKUP_DIR="/home/lwh/git/dotfiles"
 echo "=========================================="
@@ -63,32 +40,7 @@ if command -v flatpak &> /dev/null; then
     flatpak list --app --columns=application > "$BACKUP_DIR/flatpak-packages.list"
 fi
 
-
-# 3. 쉘 환경 설정 파일 백업 (.bashrc, .bash_aliases 등)
-echo "[3/7] 터미널 및 쉘 환경 설정 백업 중..."
-mkdir -p "$BACKUP_DIR/shell-env"
-for file in "${SHELL_PATHS[@]}"; do
-    if [ -f "$HOME/$file" ]; then
-        cp "$HOME/$file" "$BACKUP_DIR/shell-env/$file"
-    fi
-done
-
-
-# 4. 사용자 커스텀 스크립트 및 바이너리 백업 ($HOME/.local/bin)
-if [ -d "$HOME/.local/bin" ]; then
-    echo "[4/7] 사용자 로컬 바이너리 및 쉘 스크립트($HOME/.local/bin) 백업 중..."
-    mkdir -p "$BACKUP_DIR/local-bin"
-    rsync -av --delete "$HOME/.local/bin/" "$BACKUP_DIR/local-bin/"
-else
-    echo "[4/7] $HOME/.local/bin 디렉토리가 없어 건너뜁니다."
-fi
-
-echo "[6/6] config 설정(~/.config) 백업 중..."
-for c_src in "${CONFIG_PATHS[@]}"; do
-    rsync -a "$HOME/.config/$c_src" "$BACKUP_DIR/user-config/"
-done
-
-find "$HOME/.config" -maxdepth 1 -type f -exec cp {} "$BACKUP_DIR/user-config/" \;
+echo "[6/6] config (~/.config) 정리 중..."
 sudo rm -rf "$BACKUP_DIR/user-config/syncthing/index-v0.14.0.db"
 
 
@@ -119,7 +71,7 @@ sudo chown -R "$(whoami):$(whoami)" "$BACKUP_DIR/etc"
 echo ""
 
 #dont delete under command 
-cd ~/git/dotfiles
+cd ~/.dotfiles
 git add .
 git commit -m "backup"
 git push
