@@ -1,0 +1,4 @@
+<?xml version="1.0" ?>
+<apport>
+  <ignore program="/usr/bin/gjs-console" mtime="1660148760"/>
+</apport>

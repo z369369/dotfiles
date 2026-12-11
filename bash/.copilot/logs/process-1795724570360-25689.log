@@ -1,0 +1,7 @@
+2026-11-26T20:22:50.364Z [INFO] Native runtime logging initialized
+2026-11-26T20:22:50.377Z [WARNING] [rust:standalone_host::standalone::transport] Unable to locate runtime-bundled skills beside the native runtime
+2026-11-26T20:22:52.647Z [WARNING] [rust:model_engine::model::http] Model HTTP request failed {"stage":"model_http","http_status":403,"request_id":"AD56:300885:1765237:18EBC06:6B08951C"}
+2026-11-26T20:22:53.645Z [WARNING] [rust:model_engine::model::http] Model HTTP request failed {"stage":"model_http","http_status":403,"request_id":"AD56:300885:1765A05:18EC454:6B08951C"}
+2026-11-26T20:22:55.735Z [WARNING] [rust:model_engine::model::http] Model HTTP request failed {"stage":"model_http","http_status":403,"request_id":"AD56:300885:17666FC:18ED240:6B08951D"}
+2026-11-26T20:22:59.864Z [WARNING] [rust:standalone_host::standalone] Standalone JSON-RPC one-way host call failed {"error":"Standalone server does not support host call 'lifecycle_server_shutdown_finalize'"}
+2026-11-26T20:22:59.949Z [WARNING] [rust:model_engine::model::http] Model HTTP request failed {"stage":"model_http","http_status":403,"request_id":"AD56:300885:176840E:18EF195:6B08951F"}

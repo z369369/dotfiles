@@ -1,0 +1,14 @@
+# 세션 유형을 x11로 강제 지정
+export XDG_SESSION_TYPE=x11
+
+# 입력기(Fcitx5) 관련 환경 변수 설정
+export GTK_IM_MODULE=fcitx
+export QT_IM_MODULE=fcitx
+export XMODIFIERS=@im=fcitx
+export SDL_IM_MODULE=fcitx
+export GLFW_IM_MODULE=ibus
+
+# Fcitx5 데몬을 백그라운드에서 실행
+fcitx5 -d &
+
+#exec startxfce4

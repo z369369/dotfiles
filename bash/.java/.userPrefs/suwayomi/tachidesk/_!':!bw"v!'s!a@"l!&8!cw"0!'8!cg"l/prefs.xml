@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE map SYSTEM "http://java.sun.com/dtd/preferences.dtd">
+<map MAP_XML_VERSION="1.0">
+  <entry key="kr16.jmana.one.size" value="0"/>
+  <entry key="kr37.jmana.one.size" value="0"/>
+  <entry key="manatoki220.net.0" value="e1192aefb64683cc97abb83c71057733=Y29taWM%3D; expires=Tue, 07 Mar 2023 15:39:21 GMT; domain=manatoki220.net; path=/"/>
+  <entry key="manatoki220.net.size" value="1"/>
+  <entry key="manatoki222.net.0" value="e1192aefb64683cc97abb83c71057733=Y29taWM%3D; expires=Sat, 18 Mar 2023 18:34:13 GMT; domain=manatoki222.net; path=/"/>
+  <entry key="manatoki222.net.size" value="1"/>
+  <entry key="manatoki307.net.0" value="e1192aefb64683cc97abb83c71057733=Y29taWM%3D; expires=Mon, 11 Sep 2023 15:29:55 GMT; domain=manatoki307.net; path=/"/>
+  <entry key="manatoki307.net.size" value="1"/>
+  <entry key="newtoki220.com.0" value="e1192aefb64683cc97abb83c71057733=d2VidG9vbg%3D%3D; expires=Sun, 05 Mar 2023 16:05:35 GMT; domain=newtoki220.com; path=/"/>
+  <entry key="newtoki220.com.size" value="1"/>
+  <entry key="t.me.0" value="stel_ssid=bf80be91b3e2a6823d_16060697357221537112; expires=Sat, 18 Mar 2023 18:10:01 GMT; path=/; secure; httponly"/>
+  <entry key="t.me.size" value="1"/>
+</map>

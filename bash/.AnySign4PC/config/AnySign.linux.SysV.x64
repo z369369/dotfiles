@@ -1,0 +1,50 @@
+#!/bin/bash
+
+# chkconfig: 235 90 90
+# description: Saves and restores system entropy pool for higher quality random number generation.
+
+RETVAL=0
+
+export LD_LIBRARY_PATH=/opt/anysign4pc/amd64/:$LD_LIBRARY_PATH
+
+start() {
+	AnyCNT=`ps -ef | grep AnySign.ex | egrep -v "grep|start" | wc -l | awk '{print $1}'`
+	if [ "$AnyCNT" = "0" ]
+	then
+		exec /opt/anysign4pc/amd64/AnySign.ex
+		retVal=$?
+		return $retVal
+	else
+		echo ""
+	fi
+}
+
+stop() {
+	exec /opt/anysign4pc/amd64/AnySign.ex -q
+	retVal=$?
+	return $retVal
+}
+
+restart() {
+	exec /opt/anysign4pc/amd64/AnySign.ex -q
+	exec /opt/anysign4pc/amd64/AnySign.ex
+	retVal=$?
+	return $retVal
+}
+
+case "$1" in
+	start)
+		$1
+	;;
+	stop)
+		$1
+	;;
+	restart)
+		$1
+	;;
+    *)
+      echo $"Usage: $0 {start|stop|restart}"
+      exit 1
+  ;;
+esac
+exit $?

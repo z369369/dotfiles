@@ -1,0 +1,11 @@
+[Unit]
+Description=AnySign4PC
+
+[Service]
+ExecStart=/etc/init.d/AnySign.linux.SysV.x64 start
+ExecStop=/etc/init.d/AnySign.linux.SysV.x64 stop
+ExecReload=/etc/init.d/AnySign.linux.SysV.x64 restart
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+{
+  "lastSelectedProfileForWorkspace": {
+    "file:///home/lwh/git": "local"
+  },
+  "selectedModelsByProfileId": {
+    "local": {
+      "chat": "Qwen 9B",
+      "edit": "Qwen 9B",
+      "apply": "Qwen 9B",
+      "embed": "Transformers.js (Built-In)",
+      "autocomplete": "Qwen 9B",
+      "rerank": null,
+      "summarize": null,
+      "subagent": null
+    }
+  }
+}
