@@ -24,7 +24,7 @@ stow_force_link() {
   for relpath in "${conflicts[@]}"; do
     mkdir -p "$backup_dir/$(dirname "$relpath")" || return
     mv -- "$target/$relpath" "$backup_dir/$relpath" || return
-    echo "백업: $target/$relpath -> $backup_dir/$relpath"
+    echo "backup: $target/$relpath -> $backup_dir/$relpath"
   done
 
   stow -R -v -d "$stow_dir" -t "$target" "$pkg"
