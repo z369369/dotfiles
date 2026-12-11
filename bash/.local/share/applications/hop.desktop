@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=HOP
+Comment=Open desktop editor for HWP and HWPX documents
+Icon=/home/lwh/Downloads/program_linux/.icons/hop
+TryExec=/home/lwh/Downloads/program_linux/hop.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/hop.appimage
+Terminal=false
+MimeType=application/x-hwp;application/vnd.hancom.hwpx;
+Categories=Office;
+StartupWMClass=hop-desktop
+X-AppImage-Name=HOP

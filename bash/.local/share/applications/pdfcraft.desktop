@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=PdfCraft
+GenericName=PDF Editor
+Comment=Read, organize, combine, split and secure PDFs
+Icon=/home/lwh/Downloads/program_linux/.icons/pdfcraft
+TryExec=/home/lwh/Downloads/program_linux/pdfcraft.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/pdfcraft.appimage %U
+Terminal=false
+MimeType=application/pdf;
+Categories=Office;Viewer;
+Keywords=pdf;viewer;editor;annotate;sign;forms;merge;split;
+StartupNotify=true
+StartupWMClass=ai.storyteller.pdfcraft
+X-AppImage-Version=0.23.2
+X-AppImage-Name=PdfCraft

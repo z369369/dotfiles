@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Stacer
+Exec=/home/lwh/Downloads/program_linux/Stacer-1.1.0-x64.AppImage
+Terminal=false
+#X-MultipleArgs=false
+Icon=/home/lwh/.local/share/icons/candy-icons/apps/scalable/Stacer.svg
+Type=Application
+Categories=X-AppImages;
+StartupNotify=false

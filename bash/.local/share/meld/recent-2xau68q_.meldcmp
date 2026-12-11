@@ -1,0 +1,4 @@
+[Comparison]
+type = File
+uris = file:///home/lwh/my_packages.txt;file:///home/lwh/gnome_base_packages.txt
+

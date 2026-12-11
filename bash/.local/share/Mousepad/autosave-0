@@ -1,0 +1,47 @@
+@echo off
+setlocal EnableExtensions
+
+set "PATCH_DIR=%~dp0"
+
+set "IS_64BIT_OS=0"
+if /I "%PROCESSOR_ARCHITECTURE%"=="AMD64" set "IS_64BIT_OS=1"
+if /I "%PROCESSOR_ARCHITECTURE%"=="ARM64" set "IS_64BIT_OS=1"
+if defined PROCESSOR_ARCHITEW6432 set "IS_64BIT_OS=1"
+
+if not "%IS_64BIT_OS%"=="1" (
+  echo [Magical Princess KO] Unsupported system.
+  echo Magical Princess is a 64-bit Windows game, so this patch cannot support 32-bit Windows.
+  echo Please use 64-bit Windows.
+  pause
+  exit /b 1
+)
+
+pushd "%PATCH_DIR%" >nul
+
+if exist "%PATCH_DIR%patch\runtime\python38_x64\python.exe" (
+  "%PATCH_DIR%patch\runtime\python38_x64\python.exe" "%PATCH_DIR%patch\ko_patch_installer.py" %*
+  goto :end
+)
+
+where py >nul 2>nul
+if %ERRORLEVEL%==0 (
+  py -3 "%PATCH_DIR%patch\ko_patch_installer.py" %*
+  goto :end
+)
+
+where python >nul 2>nul
+if %ERRORLEVEL%==0 (
+  python "%PATCH_DIR%patch\ko_patch_installer.py" %*
+  goto :end
+)
+
+echo Python 3 could not be found.
+echo This package is missing the bundled Python 3.8 runtime.
+echo Please download the complete Korean patch package again.
+pause
+
+:end
+set "EXITCODE=%ERRORLEVEL%"
+popd >nul
+pause
+exit /b %EXITCODE%

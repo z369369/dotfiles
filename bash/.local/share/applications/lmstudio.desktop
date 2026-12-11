@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=LM-Studio (0.4.18+1)
+Comment=Use the chat UI or local server to experiment and develop with local LLMs.
+Icon=/home/lwh/Downloads/program_linux/.icons/lmstudio
+TryExec=/home/lwh/Downloads/program_linux/lmstudio.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/lmstudio.appimage --no-sandbox %U
+Terminal=false
+MimeType=x-scheme-handler/lmstudio;
+Categories=Development;
+Keywords=developer;llm;
+StartupWMClass=LM-Studio
+X-AppImage-Version=0.4.18+1
+X-AppImage-Name=LM-Studio

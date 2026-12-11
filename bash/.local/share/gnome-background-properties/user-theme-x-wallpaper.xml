@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+    <wallpaper deleted="false">
+        <name>user-theme-x</name>
+        <filename>file:///home/lwh/.local/share/BingWallpaper/20230405-BlackGrouseLekking_ROW7639439076_UHD.jpg</filename>
+        <filename-dark>file:///home/lwh/.local/share/BingWallpaper/20230405-BlackGrouseLekking_ROW7639439076_UHD.jpg</filename-dark>
+        <options>zoom</options>
+        <pcolor>#ffffff</pcolor>
+        <scolor>#000000</scolor>
+    </wallpaper>
+</wallpapers>

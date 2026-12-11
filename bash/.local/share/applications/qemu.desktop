@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=QEMU
+Icon=/home/lwh/.local/share/icons/candy-icons/apps/scalable/virt-manager.svg
+Exec=/home/lwh/.local/bin/vm.sh %F
+Terminal=false
+Categories=;
+MimeType= application/x-qemu-disk;
+StartupWMClass=QEMU
+Keywords=QEMU;vm;

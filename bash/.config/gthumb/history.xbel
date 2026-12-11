@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/lwh/Documents/101_lwh_data/%EC%A6%9D%EB%AA%85%EC%84%9C/%EC%9D%B4%EB%A0%A5%EC%84%9C" added="2026-11-16T21:55:07.702793Z" modified="2026-11-16T21:55:07.702796Z" visited="2026-11-16T21:55:07.702794Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702795Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh" added="2026-11-16T21:55:07.702796Z" modified="2026-11-16T21:55:07.702797Z" visited="2026-11-16T21:55:07.702796Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702796Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh" added="2026-11-16T21:55:07.702798Z" modified="2026-11-16T21:55:07.702799Z" visited="2026-11-16T21:55:07.702798Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702798Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/phone/Pictures/KakaoTalk" added="2026-11-16T21:55:07.702799Z" modified="2026-11-16T21:55:07.702800Z" visited="2026-11-16T21:55:07.702799Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702799Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_year/2022" added="2026-11-16T21:55:07.702800Z" modified="2026-11-16T21:55:07.702801Z" visited="2026-11-16T21:55:07.702800Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702801Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_year/2023" added="2026-11-16T21:55:07.702802Z" modified="2026-11-16T21:55:07.702804Z" visited="2026-11-16T21:55:07.702802Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702803Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_year/2012" added="2026-11-16T21:55:07.702804Z" modified="2026-11-16T21:55:07.702805Z" visited="2026-11-16T21:55:07.702804Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702805Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_year" added="2026-11-16T21:55:07.702806Z" modified="2026-11-16T21:55:07.702807Z" visited="2026-11-16T21:55:07.702806Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702806Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_category/%EB%8F%99%EB%8C%80%EC%A0%84_%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90" added="2026-11-16T21:55:07.702807Z" modified="2026-11-16T21:55:07.702808Z" visited="2026-11-16T21:55:07.702807Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702808Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_category/%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C" added="2026-11-16T21:55:07.702809Z" modified="2026-11-16T21:55:07.702810Z" visited="2026-11-16T21:55:07.702809Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702809Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_category/%EA%B0%80%EC%A1%B1" added="2026-11-16T21:55:07.702810Z" modified="2026-11-16T21:55:07.702811Z" visited="2026-11-16T21:55:07.702810Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702810Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_category/%EA%B0%80%EC%A0%84%EC%A0%9C%ED%92%88" added="2026-11-16T21:55:07.702811Z" modified="2026-11-16T21:55:07.702812Z" visited="2026-11-16T21:55:07.702811Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702812Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/009_category" added="2026-11-16T21:55:07.702813Z" modified="2026-11-16T21:55:07.702813Z" visited="2026-11-16T21:55:07.702813Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702813Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures" added="2026-11-16T21:55:07.702814Z" modified="2026-11-16T21:55:07.702814Z" visited="2026-11-16T21:55:07.702814Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702814Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Videos" added="2026-11-16T21:55:07.702815Z" modified="2026-11-16T21:55:07.702817Z" visited="2026-11-16T21:55:07.702815Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gThumb" exec="&apos;org.gnome.gThumb %u&apos;" modified="2026-11-16T21:55:07.702815Z" count="1"/>
+        </bookmark:applications>
+        <bookmark:private/>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

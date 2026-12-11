@@ -1,0 +1,9 @@
+---
+direction: down
+style: seconds
+sound: 2pop
+background: clock
+drop: 1
+out: 249
+in: 0
+...

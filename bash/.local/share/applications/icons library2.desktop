@@ -1,0 +1,19 @@
+[Desktop Entry]
+Encoding=UTF-8
+Type=Application
+NoDisplay=false
+Terminal=false
+Exec=gthumb /home/lwh/.local/share/icons/candy-icons/apps/scalable
+Icon=/home/lwh/.local/share/icons/candy-icons/apps/scalable/org.gnome.books.svg
+Name=Icon Library2
+Comment=Icon Library2
+Categories=
+Name[ko]=Icon Library2
+Name[ko_KR]=Icon Library2
+Name[ko_KR.UTF-8]=Icon Library2
+Comment[ko]=Icon Library2
+Comment[ko_KR]=Icon Library2
+Comment[ko_KR.UTF-8]=Icon Library2
+Hidden=false
+StartupNotify=false
+

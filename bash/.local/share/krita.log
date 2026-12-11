@@ -1,0 +1,57 @@
+================================================================================
+SESSION: 07 Nov 2026 18:01:36 +0900. Executing /tmp/.mount_krita.fHHLEL/usr/bin/krita
+
+Krita Version: 5.3.4.1 (git bd6e8d0), Qt version compiled: 5.15.7, loaded: 5.15.7. Process ID: 10379
+-- -- -- -- -- -- -- --
+07 Nov 2026 18:01:36 +0900: Style: fusion. Available styles: Windows, Fusion
+07 Nov 2026 18:01:37 +0900: Creating database from scratch (database didn't exist, new schema version: 0.0.18).
+07 Nov 2026 18:01:37 +0900: INFO: detected unstable build of Krita, foreign_keys constraint will be enabled
+07 Nov 2026 18:01:37 +0900: INFO: switch foreign_keys state: 0 -> 1
+07 Nov 2026 18:02:04 +0900: Audio Playback Engine: KisPlaybackEngineQT
+07 Nov 2026 18:02:08 +0900: CLOSING SESSION
+================================================================================
+SESSION: 07 Nov 2026 18:02:26 +0900. Executing /tmp/.mount_krita.IHfhdA/usr/bin/krita
+
+Krita Version: 5.3.4.1 (git bd6e8d0), Qt version compiled: 5.15.7, loaded: 5.15.7. Process ID: 10783
+-- -- -- -- -- -- -- --
+07 Nov 2026 18:02:26 +0900: Style: fusion. Available styles: Windows, Fusion
+07 Nov 2026 18:02:26 +0900: Database is up to date. Version: 0.0.18, created by Krita 5.3.4.1, at 토 11월 7 18:01:37 2026
+07 Nov 2026 18:02:26 +0900: INFO: detected unstable build of Krita, foreign_keys constraint will be enabled
+07 Nov 2026 18:02:26 +0900: INFO: switch foreign_keys state: 0 -> 1
+07 Nov 2026 18:02:27 +0900: Audio Playback Engine: KisPlaybackEngineQT
+07 Nov 2026 18:02:42 +0900: CLOSING SESSION
+================================================================================
+SESSION: 07 Nov 2026 18:05:15 +0900. Executing /tmp/.mount_krita.lBKCNd/usr/bin/krita
+
+Krita Version: 5.3.4.1 (git bd6e8d0), Qt version compiled: 5.15.7, loaded: 5.15.7. Process ID: 12032
+-- -- -- -- -- -- -- --
+07 Nov 2026 18:05:15 +0900: Style: fusion. Available styles: Windows, Fusion
+07 Nov 2026 18:05:16 +0900: Database is up to date. Version: 0.0.18, created by Krita 5.3.4.1, at 토 11월 7 18:01:37 2026
+07 Nov 2026 18:05:16 +0900: INFO: detected unstable build of Krita, foreign_keys constraint will be enabled
+07 Nov 2026 18:05:16 +0900: INFO: switch foreign_keys state: 0 -> 1
+07 Nov 2026 18:05:16 +0900: Audio Playback Engine: KisPlaybackEngineQT
+07 Nov 2026 18:05:21 +0900: Importing image/png to application/x-krita. Location: /home/lwh/Pictures/힣079_story/aging_learning_261106(4).png. Real location: /home/lwh/Pictures/힣079_story/aging_learning_261106(4).png. Batchmode: 0
+07 Nov 2026 18:05:21 +0900: Loaded image from image/png. Size: 1024 * 1024 pixels, 1 dpi. Color model: 8비트 정수/채널 RGB/알파 (sRGB-elle-V2-srgbtrc.icc). Layers: 2
+07 Nov 2026 18:05:32 +0900: CLOSING SESSION
+================================================================================
+SESSION: 07 Nov 2026 18:12:35 +0900. Executing /tmp/.mount_krita.dmMJdo/usr/bin/krita
+
+Krita Version: 5.3.4.1 (git bd6e8d0), Qt version compiled: 5.15.7, loaded: 5.15.7. Process ID: 15562
+-- -- -- -- -- -- -- --
+07 Nov 2026 18:12:35 +0900: Style: fusion. Available styles: Windows, Fusion
+07 Nov 2026 18:12:36 +0900: Database is up to date. Version: 0.0.18, created by Krita 5.3.4.1, at 토 11월 7 18:01:37 2026
+07 Nov 2026 18:12:36 +0900: INFO: detected unstable build of Krita, foreign_keys constraint will be enabled
+07 Nov 2026 18:12:36 +0900: INFO: switch foreign_keys state: 0 -> 1
+07 Nov 2026 18:12:36 +0900: Audio Playback Engine: KisPlaybackEngineQT
+07 Nov 2026 18:13:11 +0900: CLOSING SESSION
+================================================================================
+SESSION: 13 Nov 2026 18:23:39 +0900. Executing /tmp/.mount_krita.kfejiM/usr/bin/krita
+
+Krita Version: 5.3.4.1 (git bd6e8d0), Qt version compiled: 5.15.7, loaded: 5.15.7. Process ID: 8733
+-- -- -- -- -- -- -- --
+13 Nov 2026 18:23:39 +0900: Style: fusion. Available styles: Windows, Fusion
+13 Nov 2026 18:23:40 +0900: Database is up to date. Version: 0.0.18, created by Krita 5.3.4.1, at 토 11월 7 18:01:37 2026
+13 Nov 2026 18:23:40 +0900: INFO: detected unstable build of Krita, foreign_keys constraint will be enabled
+13 Nov 2026 18:23:40 +0900: INFO: switch foreign_keys state: 0 -> 1
+13 Nov 2026 18:23:40 +0900: Audio Playback Engine: KisPlaybackEngineQT
+13 Nov 2026 18:23:45 +0900: CLOSING SESSION

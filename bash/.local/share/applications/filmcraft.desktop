@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=FilmCraft
+GenericName=Video Editor
+Comment=Edit video, color and sound
+Icon=/home/lwh/Downloads/program_linux/.icons/filmcraft
+TryExec=/home/lwh/Downloads/program_linux/filmcraft.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/filmcraft.appimage %F
+Terminal=false
+MimeType=application/x-filmcraft;video/mp4;video/x-m4v;video/quicktime;video/x-matroska;video/webm;video/vnd.avi;video/x-msvideo;application/mxf;video/mp2t;video/mpeg;video/3gpp;
+Categories=AudioVideo;Video;AudioVideoEditing;
+Keywords=video;editor;film;timeline;color;grading;nle;
+StartupNotify=true
+StartupWMClass=ai.storyteller.filmcraft
+X-AppImage-Version=0.21.1
+X-AppImage-Name=FilmCraft

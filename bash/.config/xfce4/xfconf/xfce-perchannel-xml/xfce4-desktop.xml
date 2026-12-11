@@ -1,0 +1,99 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-desktop" version="1.0">
+  <property name="backdrop" type="empty">
+    <property name="screen0" type="empty">
+      <property name="monitor0" type="empty">
+        <property name="brightness" type="empty"/>
+        <property name="color1" type="empty"/>
+        <property name="color2" type="empty"/>
+        <property name="color-style" type="empty"/>
+        <property name="image-path" type="empty"/>
+        <property name="image-show" type="empty"/>
+        <property name="last-image" type="empty"/>
+        <property name="last-single-image" type="empty"/>
+      </property>
+      <property name="monitor1" type="empty">
+        <property name="brightness" type="empty"/>
+        <property name="color1" type="empty"/>
+        <property name="color2" type="empty"/>
+        <property name="color-style" type="empty"/>
+        <property name="image-path" type="empty"/>
+        <property name="image-show" type="empty"/>
+        <property name="last-image" type="empty"/>
+        <property name="last-single-image" type="empty"/>
+      </property>
+      <property name="monitoreDP-1" type="empty">
+        <property name="workspace0" type="empty">
+          <property name="color-style" type="int" value="0"/>
+          <property name="image-style" type="int" value="5"/>
+          <property name="last-image" type="string" value="/home/lwh/Pictures/bing_wallpaper.jpg"/>
+        </property>
+        <property name="workspace1" type="empty">
+          <property name="color-style" type="int" value="0"/>
+          <property name="image-style" type="int" value="5"/>
+          <property name="last-image" type="string" value="/home/lwh/Pictures/bing_wallpaper.jpg"/>
+        </property>
+        <property name="workspace2" type="empty">
+          <property name="color-style" type="int" value="0"/>
+          <property name="image-style" type="int" value="5"/>
+          <property name="last-image" type="string" value="/home/lwh/Pictures/bing_wallpaper.jpg"/>
+        </property>
+        <property name="workspace3" type="empty">
+          <property name="color-style" type="int" value="0"/>
+          <property name="image-style" type="int" value="5"/>
+          <property name="last-image" type="string" value="/home/lwh/Pictures/bing_wallpaper.jpg"/>
+        </property>
+        <property name="workspace4" type="empty">
+          <property name="color-style" type="int" value="0"/>
+          <property name="image-style" type="int" value="5"/>
+          <property name="last-image" type="string" value="/home/lwh/Pictures/bing_wallpaper.jpg"/>
+        </property>
+      </property>
+      <property name="monitorDisplayPort-1" type="empty">
+        <property name="workspace0" type="empty">
+          <property name="last-image" type="string" value="/home/lwh/Pictures/bing_wallpaper.jpg"/>
+        </property>
+      </property>
+      <property name="monitorHDMI-A-0" type="empty">
+        <property name="workspace0" type="empty">
+          <property name="last-image" type="string" value="/media/lwh/lwh_backup/Backup/Wallpaper/OHR.EggDad_EN-US6390221455_1920x1080.jpg"/>
+          <property name="backdrop-cycle-enable" type="bool" value="true"/>
+          <property name="backdrop-cycle-random-order" type="bool" value="true"/>
+          <property name="color-style" type="int" value="3"/>
+          <property name="image-style" type="int" value="4"/>
+        </property>
+      </property>
+    </property>
+  </property>
+  <property name="desktop-menu" type="empty">
+    <property name="show" type="bool" value="true"/>
+  </property>
+  <property name="last" type="empty">
+    <property name="window-width" type="int" value="910"/>
+    <property name="window-height" type="int" value="783"/>
+  </property>
+  <property name="last-settings-migration-version" type="uint" value="1"/>
+  <property name="desktop-icons" type="empty">
+    <property name="file-icons" type="empty">
+      <property name="migrated-4.19" type="array">
+        <value type="string" value="fd3c1133440ced483609a2473028cf6c798341d2"/>
+      </property>
+      <property name="show-filesystem" type="bool" value="false"/>
+      <property name="show-home" type="bool" value="false"/>
+      <property name="show-trash" type="bool" value="false"/>
+      <property name="show-device-fixed" type="bool" value="false"/>
+      <property name="show-device-removable" type="bool" value="true"/>
+      <property name="show-unknown-removable" type="bool" value="true"/>
+      <property name="show-network-removable" type="bool" value="false"/>
+    </property>
+    <property name="style" type="int" value="2"/>
+    <property name="icon-size" type="uint" value="42"/>
+    <property name="use-custom-font-size" type="bool" value="false"/>
+    <property name="primary" type="bool" value="false"/>
+    <property name="single-click" type="bool" value="false"/>
+    <property name="show-hidden-files" type="bool" value="false"/>
+    <property name="show-thumbnails" type="bool" value="true"/>
+    <property name="confirm-sorting" type="bool" value="false"/>
+  </property>
+</channel>

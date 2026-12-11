@@ -1,0 +1,4 @@
+[Comparison]
+type = File
+uris = file:///home/lwh/basic_package.txt;file:///home/lwh/my_packages.txt
+

@@ -1,0 +1,822 @@
+[    91.828] _XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+[    91.828] _XSERVTransMakeAllCOTSServerListeners: server already running
+[    91.828] (--) Log file renamed from "/home/lwh/.local/share/xorg/Xorg.pid-2746.log" to "/home/lwh/.local/share/xorg/Xorg.1.log"
+[    91.829] 
+X.Org X Server 1.21.1.7
+X Protocol Version 11, Revision 0
+[    91.829] Current Operating System: Linux lwh-laptop 6.1.0-37-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.140-1 (2025-05-22) x86_64
+[    91.829] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-6.1.0-37-amd64 root=UUID=6a3dfef0-ff2a-421e-bf10-d939606d7646 ro quiet usbcore.autosuspend=-1 nmi_watchdog=0 nowatchdog fsck.mode=force fsck.repair=yes loglevel=0 console=tty3
+[    91.829] xorg-server 2:21.1.7-3+deb12u9 (https://www.debian.org/support) 
+[    91.829] Current version of pixman: 0.42.2
+[    91.829] 	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+[    91.829] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[    91.829] (==) Log file: "/home/lwh/.local/share/xorg/Xorg.1.log", Time: Sat Jun 21 22:00:10 2025
+[    91.829] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[    91.829] (==) No Layout section.  Using the first Screen section.
+[    91.829] (==) No screen section available. Using defaults.
+[    91.829] (**) |-->Screen "Default Screen Section" (0)
+[    91.829] (**) |   |-->Monitor "<default monitor>"
+[    91.829] (==) No monitor specified for screen "Default Screen Section".
+	Using a default monitor configuration.
+[    91.829] (==) Automatically adding devices
+[    91.829] (==) Automatically enabling devices
+[    91.829] (==) Automatically adding GPU devices
+[    91.829] (==) Automatically binding GPU devices
+[    91.829] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[    91.829] (WW) The directory "/usr/share/fonts/X11/cyrillic" does not exist.
+[    91.829] 	Entry deleted from font path.
+[    91.829] (==) FontPath set to:
+	/usr/share/fonts/X11/misc,
+	/usr/share/fonts/X11/100dpi/:unscaled,
+	/usr/share/fonts/X11/75dpi/:unscaled,
+	/usr/share/fonts/X11/Type1,
+	/usr/share/fonts/X11/100dpi,
+	/usr/share/fonts/X11/75dpi,
+	built-ins
+[    91.829] (==) ModulePath set to "/usr/lib/xorg/modules"
+[    91.829] (II) The server relies on udev to provide the list of input devices.
+	If no devices become available, reconfigure udev or disable AutoAddDevices.
+[    91.829] (II) Loader magic: 0x55be88697f00
+[    91.829] (II) Module ABI versions:
+[    91.829] 	X.Org ANSI C Emulation: 0.4
+[    91.829] 	X.Org Video Driver: 25.2
+[    91.829] 	X.Org XInput driver : 24.4
+[    91.829] 	X.Org Server Extension : 10.0
+[    91.830] (++) using VT number 2
+
+[    91.831] (II) systemd-logind: took control of session /org/freedesktop/login1/session/_34
+[    91.832] (II) xfree86: Adding drm device (/dev/dri/card0)
+[    91.832] (II) Platform probe for /sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.0/drm/card0
+[    91.832] (II) systemd-logind: got fd for /dev/dri/card0 226:0 fd 15 paused 0
+[    91.837] (--) PCI:*(230@0:0:0) 1002:1681:1002:0124 rev 10, Mem @ 0x7fe0000000/268435456, 0x7ff0000000/2097152, 0xdc400000/524288, I/O @ 0x0000f000/256
+[    91.837] (II) LoadModule: "glx"
+[    91.837] (II) Loading /usr/lib/xorg/modules/extensions/libglx.so
+[    91.838] (II) Module glx: vendor="X.Org Foundation"
+[    91.838] 	compiled for 1.21.1.7, module version = 1.0.0
+[    91.838] 	ABI class: X.Org Server Extension, version 10.0
+[    91.838] (II) Applying OutputClass "AMDgpu" to /dev/dri/card0
+[    91.838] 	loading driver: amdgpu
+[    91.838] (==) Matched amdgpu as autoconfigured driver 0
+[    91.838] (==) Matched ati as autoconfigured driver 1
+[    91.838] (==) Matched modesetting as autoconfigured driver 2
+[    91.838] (==) Matched fbdev as autoconfigured driver 3
+[    91.838] (==) Matched vesa as autoconfigured driver 4
+[    91.838] (==) Assigned the driver to the xf86ConfigLayout
+[    91.838] (II) LoadModule: "amdgpu"
+[    91.838] (II) Loading /usr/lib/xorg/modules/drivers/amdgpu_drv.so
+[    91.838] (II) Module amdgpu: vendor="X.Org Foundation"
+[    91.838] 	compiled for 1.21.1.7, module version = 23.0.0
+[    91.838] 	Module class: X.Org Video Driver
+[    91.838] 	ABI class: X.Org Video Driver, version 25.2
+[    91.838] (II) LoadModule: "ati"
+[    91.838] (II) Loading /usr/lib/xorg/modules/drivers/ati_drv.so
+[    91.838] (II) Module ati: vendor="X.Org Foundation"
+[    91.838] 	compiled for 1.21.1.3, module version = 19.1.0
+[    91.838] 	Module class: X.Org Video Driver
+[    91.838] 	ABI class: X.Org Video Driver, version 25.2
+[    91.899] (II) LoadModule: "radeon"
+[    91.899] (II) Loading /usr/lib/xorg/modules/drivers/radeon_drv.so
+[    91.900] (II) Module radeon: vendor="X.Org Foundation"
+[    91.900] 	compiled for 1.21.1.3, module version = 19.1.0
+[    91.900] 	Module class: X.Org Video Driver
+[    91.900] 	ABI class: X.Org Video Driver, version 25.2
+[    91.900] (II) LoadModule: "modesetting"
+[    91.900] (II) Loading /usr/lib/xorg/modules/drivers/modesetting_drv.so
+[    91.900] (II) Module modesetting: vendor="X.Org Foundation"
+[    91.900] 	compiled for 1.21.1.7, module version = 1.21.1
+[    91.900] 	Module class: X.Org Video Driver
+[    91.900] 	ABI class: X.Org Video Driver, version 25.2
+[    91.900] (II) LoadModule: "fbdev"
+[    91.900] (II) Loading /usr/lib/xorg/modules/drivers/fbdev_drv.so
+[    91.900] (II) Module fbdev: vendor="X.Org Foundation"
+[    91.900] 	compiled for 1.21.1.3, module version = 0.5.0
+[    91.900] 	Module class: X.Org Video Driver
+[    91.900] 	ABI class: X.Org Video Driver, version 25.2
+[    91.900] (II) LoadModule: "vesa"
+[    91.900] (II) Loading /usr/lib/xorg/modules/drivers/vesa_drv.so
+[    91.900] (II) Module vesa: vendor="X.Org Foundation"
+[    91.900] 	compiled for 1.21.1.3, module version = 2.5.0
+[    91.900] 	Module class: X.Org Video Driver
+[    91.900] 	ABI class: X.Org Video Driver, version 25.2
+[    91.900] (II) AMDGPU: Driver for AMD Radeon:
+	All GPUs supported by the amdgpu kernel driver
+[    91.900] (II) RADEON: Driver for ATI/AMD Radeon chipsets:
+	ATI Radeon Mobility X600 (M24), ATI FireMV 2400,
+	ATI Radeon Mobility X300 (M24), ATI FireGL M24 GL,
+	ATI Radeon X600 (RV380), ATI FireGL V3200 (RV380),
+	ATI Radeon IGP320 (A3), ATI Radeon IGP330/340/350 (A4),
+	ATI Radeon 9500, ATI Radeon 9600TX, ATI FireGL Z1, ATI Radeon 9800SE,
+	ATI Radeon 9800, ATI FireGL X2, ATI Radeon 9600, ATI Radeon 9600SE,
+	ATI Radeon 9600XT, ATI FireGL T2, ATI Radeon 9650, ATI FireGL RV360,
+	ATI Radeon 7000 IGP (A4+), ATI Radeon 8500 AIW,
+	ATI Radeon IGP320M (U1), ATI Radeon IGP330M/340M/350M (U2),
+	ATI Radeon Mobility 7000 IGP, ATI Radeon 9000/PRO, ATI Radeon 9000,
+	ATI Radeon X800 (R420), ATI Radeon X800PRO (R420),
+	ATI Radeon X800SE (R420), ATI FireGL X3 (R420),
+	ATI Radeon Mobility 9800 (M18), ATI Radeon X800 SE (R420),
+	ATI Radeon X800XT (R420), ATI Radeon X800 VE (R420),
+	ATI Radeon X850 (R480), ATI Radeon X850 XT (R480),
+	ATI Radeon X850 SE (R480), ATI Radeon X850 PRO (R480),
+	ATI Radeon X850 XT PE (R480), ATI Radeon Mobility M7,
+	ATI Mobility FireGL 7800 M7, ATI Radeon Mobility M6,
+	ATI FireGL Mobility 9000 (M9), ATI Radeon Mobility 9000 (M9),
+	ATI Radeon 9700 Pro, ATI Radeon 9700/9500Pro, ATI FireGL X1,
+	ATI Radeon 9800PRO, ATI Radeon 9800XT,
+	ATI Radeon Mobility 9600/9700 (M10/M11),
+	ATI Radeon Mobility 9600 (M10), ATI Radeon Mobility 9600 (M11),
+	ATI FireGL Mobility T2 (M10), ATI FireGL Mobility T2e (M11),
+	ATI Radeon, ATI FireGL 8700/8800, ATI Radeon 8500, ATI Radeon 9100,
+	ATI Radeon 7500, ATI Radeon VE/7000, ATI ES1000,
+	ATI Radeon Mobility X300 (M22), ATI Radeon Mobility X600 SE (M24C),
+	ATI FireGL M22 GL, ATI Radeon X800 (R423), ATI Radeon X800PRO (R423),
+	ATI Radeon X800LE (R423), ATI Radeon X800SE (R423),
+	ATI Radeon X800 XTP (R430), ATI Radeon X800 XL (R430),
+	ATI Radeon X800 SE (R430), ATI Radeon X800 (R430),
+	ATI FireGL V7100 (R423), ATI FireGL V5100 (R423),
+	ATI FireGL unknown (R423), ATI Mobility FireGL V5000 (M26),
+	ATI Mobility Radeon X700 XL (M26), ATI Mobility Radeon X700 (M26),
+	ATI Radeon X550XTX, ATI Radeon 9100 IGP (A5),
+	ATI Radeon Mobility 9100 IGP (U3), ATI Radeon XPRESS 200,
+	ATI Radeon XPRESS 200M, ATI Radeon 9250, ATI Radeon 9200,
+	ATI Radeon 9200SE, ATI FireMV 2200, ATI Radeon X300 (RV370),
+	ATI Radeon X600 (RV370), ATI Radeon X550 (RV370),
+	ATI FireGL V3100 (RV370), ATI FireMV 2200 PCIE (RV370),
+	ATI Radeon Mobility 9200 (M9+), ATI Mobility Radeon X800 XT (M28),
+	ATI Mobility FireGL V5100 (M28), ATI Mobility Radeon X800 (M28),
+	ATI Radeon X850, ATI unknown Radeon / FireGL (R480),
+	ATI Radeon X800XT (R423), ATI FireGL V5000 (RV410),
+	ATI Radeon X700 XT (RV410), ATI Radeon X700 PRO (RV410),
+	ATI Radeon X700 SE (RV410), ATI Radeon X700 (RV410),
+	ATI Radeon X1800, ATI Mobility Radeon X1800 XT,
+	ATI Mobility Radeon X1800, ATI Mobility FireGL V7200,
+	ATI FireGL V7200, ATI FireGL V5300, ATI Mobility FireGL V7100,
+	ATI FireGL V7300, ATI FireGL V7350, ATI Radeon X1600, ATI RV505,
+	ATI Radeon X1300/X1550, ATI Radeon X1550, ATI M54-GL,
+	ATI Mobility Radeon X1400, ATI Radeon X1550 64-bit,
+	ATI Mobility Radeon X1300, ATI Radeon X1300, ATI FireGL V3300,
+	ATI FireGL V3350, ATI Mobility Radeon X1450,
+	ATI Mobility Radeon X2300, ATI Mobility Radeon X1350,
+	ATI FireMV 2250, ATI Radeon X1650, ATI Mobility FireGL V5200,
+	ATI Mobility Radeon X1600, ATI Radeon X1300 XT/X1600 Pro,
+	ATI FireGL V3400, ATI Mobility FireGL V5250,
+	ATI Mobility Radeon X1700, ATI Mobility Radeon X1700 XT,
+	ATI FireGL V5200, ATI Radeon X2300HD, ATI Mobility Radeon HD 2300,
+	ATI Radeon X1950, ATI Radeon X1900, ATI AMD Stream Processor,
+	ATI RV560, ATI Mobility Radeon X1900, ATI Radeon X1950 GT, ATI RV570,
+	ATI FireGL V7400, ATI Radeon 9100 PRO IGP,
+	ATI Radeon Mobility 9200 IGP, ATI Radeon X1200, ATI RS740,
+	ATI RS740M, ATI Radeon HD 2900 XT, ATI Radeon HD 2900 Pro,
+	ATI Radeon HD 2900 GT, ATI FireGL V8650, ATI FireGL V8600,
+	ATI FireGL V7600, ATI Radeon 4800 Series, ATI Radeon HD 4870 x2,
+	ATI Radeon HD 4850 x2, ATI FirePro V8750 (FireGL),
+	ATI FirePro V7760 (FireGL), ATI Mobility RADEON HD 4850,
+	ATI Mobility RADEON HD 4850 X2, ATI FirePro RV770,
+	AMD FireStream 9270, AMD FireStream 9250, ATI FirePro V8700 (FireGL),
+	ATI Mobility RADEON HD 4870, ATI Mobility RADEON M98,
+	ATI FirePro M7750, ATI M98, ATI Mobility Radeon HD 4650,
+	ATI Radeon RV730 (AGP), ATI Mobility Radeon HD 4670,
+	ATI FirePro M5750, ATI RV730XT [Radeon HD 4670], ATI RADEON E4600,
+	ATI Radeon HD 4600 Series, ATI RV730 PRO [Radeon HD 4650],
+	ATI FirePro V7750 (FireGL), ATI FirePro V5700 (FireGL),
+	ATI FirePro V3750 (FireGL), ATI Mobility Radeon HD 4830,
+	ATI Mobility Radeon HD 4850, ATI FirePro M7740, ATI RV740,
+	ATI Radeon HD 4770, ATI Radeon HD 4700 Series, ATI RV610,
+	ATI Radeon HD 2400 XT, ATI Radeon HD 2400 Pro,
+	ATI Radeon HD 2400 PRO AGP, ATI FireGL V4000, ATI Radeon HD 2350,
+	ATI Mobility Radeon HD 2400 XT, ATI Mobility Radeon HD 2400,
+	ATI RADEON E2400, ATI FireMV 2260, ATI RV670, ATI Radeon HD3870,
+	ATI Mobility Radeon HD 3850, ATI Radeon HD3850,
+	ATI Mobility Radeon HD 3850 X2, ATI Mobility Radeon HD 3870,
+	ATI Mobility Radeon HD 3870 X2, ATI Radeon HD3870 X2,
+	ATI FireGL V7700, ATI Radeon HD3690, AMD Firestream 9170,
+	ATI Radeon HD 4550, ATI Radeon RV710, ATI Radeon HD 4350,
+	ATI Mobility Radeon 4300 Series, ATI Mobility Radeon 4500 Series,
+	ATI FirePro RG220, ATI Mobility Radeon 4330, ATI RV630,
+	ATI Mobility Radeon HD 2600, ATI Mobility Radeon HD 2600 XT,
+	ATI Radeon HD 2600 XT AGP, ATI Radeon HD 2600 Pro AGP,
+	ATI Radeon HD 2600 XT, ATI Radeon HD 2600 Pro, ATI Gemini RV630,
+	ATI Gemini Mobility Radeon HD 2600 XT, ATI FireGL V5600,
+	ATI FireGL V3600, ATI Radeon HD 2600 LE,
+	ATI Mobility FireGL Graphics Processor, ATI Radeon HD 3470,
+	ATI Mobility Radeon HD 3430, ATI Mobility Radeon HD 3400 Series,
+	ATI Radeon HD 3450, ATI Radeon HD 3430, ATI FirePro V3700,
+	ATI FireMV 2450, ATI Radeon HD 3600 Series, ATI Radeon HD 3650 AGP,
+	ATI Radeon HD 3600 PRO, ATI Radeon HD 3600 XT,
+	ATI Mobility Radeon HD 3650, ATI Mobility Radeon HD 3670,
+	ATI Mobility FireGL V5700, ATI Mobility FireGL V5725,
+	ATI Radeon HD 3200 Graphics, ATI Radeon 3100 Graphics,
+	ATI Radeon HD 3300 Graphics, ATI Radeon 3000 Graphics, SUMO, SUMO2,
+	ATI Radeon HD 4200, ATI Radeon 4100, ATI Mobility Radeon HD 4200,
+	ATI Mobility Radeon 4100, ATI Radeon HD 4290, ATI Radeon HD 4250,
+	AMD Radeon HD 6310 Graphics, AMD Radeon HD 6250 Graphics,
+	AMD Radeon HD 6300 Series Graphics,
+	AMD Radeon HD 6200 Series Graphics, PALM, CYPRESS,
+	ATI FirePro (FireGL) Graphics Adapter, AMD Firestream 9370,
+	AMD Firestream 9350, ATI Radeon HD 5800 Series,
+	ATI Radeon HD 5900 Series, ATI Mobility Radeon HD 5800 Series,
+	ATI Radeon HD 5700 Series, ATI Radeon HD 6700 Series,
+	ATI Mobility Radeon HD 5000 Series, ATI Mobility Radeon HD 5570,
+	ATI Radeon HD 5670, ATI Radeon HD 5570, ATI Radeon HD 5500 Series,
+	REDWOOD, ATI Mobility Radeon Graphics, CEDAR, ATI FirePro 2270,
+	ATI Radeon HD 5450, CAYMAN, AMD Radeon HD 6900 Series,
+	AMD Radeon HD 6900M Series, Mobility Radeon HD 6000 Series, BARTS,
+	AMD Radeon HD 6800 Series, AMD Radeon HD 6700 Series, TURKS, CAICOS,
+	ARUBA, TAHITI, PITCAIRN, VERDE, OLAND, HAINAN, BONAIRE, KABINI,
+	MULLINS, KAVERI, HAWAII
+[    91.903] (II) modesetting: Driver for Modesetting Kernel Drivers: kms
+[    91.903] (II) FBDEV: driver for framebuffer: fbdev
+[    91.903] (II) VESA: driver for VESA chipsets: vesa
+[    91.904] xf86EnableIO: failed to enable I/O ports 0000-03ff (Operation not permitted)
+[    91.904] (WW) Falling back to old probe method for modesetting
+[    91.904] (WW) Falling back to old probe method for fbdev
+[    91.904] (II) Loading sub module "fbdevhw"
+[    91.904] (II) LoadModule: "fbdevhw"
+[    91.904] (II) Loading /usr/lib/xorg/modules/libfbdevhw.so
+[    91.904] (II) Module fbdevhw: vendor="X.Org Foundation"
+[    91.904] 	compiled for 1.21.1.7, module version = 0.0.2
+[    91.904] 	ABI class: X.Org Video Driver, version 25.2
+[    91.904] (WW) VGA arbiter: cannot open kernel arbiter, no multi-card support
+[    91.904] (II) AMDGPU(0): Creating default Display subsection in Screen section
+	"Default Screen Section" for depth/fbbpp 24/32
+[    91.904] (==) AMDGPU(0): Depth 24, (--) framebuffer bpp 32
+[    91.904] (II) AMDGPU(0): Pixel depth = 24 bits stored in 4 bytes (32 bpp pixmaps)
+[    91.904] (==) AMDGPU(0): Default visual is TrueColor
+[    91.905] (II) Applying OutputClass "AMDgpu" options to /dev/dri/card0
+[    91.905] (==) AMDGPU(0): RGB weight 888
+[    91.905] (II) AMDGPU(0): Using 8 bits per RGB (8 bit DAC)
+[    91.905] (--) AMDGPU(0): Chipset: "AMD Radeon Graphics" (ChipID = 0x1681)
+[    91.905] (II) Loading sub module "fb"
+[    91.905] (II) LoadModule: "fb"
+[    91.905] (II) Module "fb" already built-in
+[    91.905] (II) Loading sub module "dri2"
+[    91.905] (II) LoadModule: "dri2"
+[    91.905] (II) Module "dri2" already built-in
+[    92.623] (II) Loading sub module "glamoregl"
+[    92.623] (II) LoadModule: "glamoregl"
+[    92.623] (II) Loading /usr/lib/xorg/modules/libglamoregl.so
+[    92.626] (II) Module glamoregl: vendor="X.Org Foundation"
+[    92.626] 	compiled for 1.21.1.7, module version = 1.0.1
+[    92.626] 	ABI class: X.Org ANSI C Emulation, version 0.4
+[    92.631] (II) AMDGPU(0): glamor X acceleration enabled on AMD Radeon Graphics (rembrandt, LLVM 15.0.6, DRM 3.49, 6.1.0-37-amd64)
+[    92.631] (II) AMDGPU(0): glamor detected, initialising EGL layer.
+[    92.631] (==) AMDGPU(0): TearFree property default: auto
+[    92.631] (==) AMDGPU(0): VariableRefresh: disabled
+[    92.631] (==) AMDGPU(0): AsyncFlipSecondaries: disabled
+[    92.631] (II) AMDGPU(0): KMS Pageflipping: enabled
+[    92.631] (II) AMDGPU(0): Output DisplayPort-0 has no monitor section
+[    92.632] (II) AMDGPU(0): Output HDMI-A-0 has no monitor section
+[    92.632] (II) AMDGPU(0): Output DisplayPort-1 has no monitor section
+[    92.632] (II) AMDGPU(0): Output DisplayPort-2 has no monitor section
+[    92.632] (II) AMDGPU(0): Output DisplayPort-3 has no monitor section
+[    92.632] (II) AMDGPU(0): Output DisplayPort-4 has no monitor section
+[    92.633] (II) AMDGPU(0): Output DisplayPort-5 has no monitor section
+[    92.633] (II) AMDGPU(0): Output DisplayPort-6 has no monitor section
+[    92.633] (WW) AMDGPU(0): 8 ZaphodHeads crtcs unavailable. Some outputs will stay off.
+[    92.633] (II) AMDGPU(0): EDID for output DisplayPort-0
+[    92.634] (II) AMDGPU(0): EDID for output HDMI-A-0
+[    92.634] (II) AMDGPU(0): Manufacturer: RTK  Model: 2555  Serial#: 539166469
+[    92.634] (II) AMDGPU(0): Year: 2023  Week: 0
+[    92.634] (II) AMDGPU(0): EDID Version: 1.3
+[    92.634] (II) AMDGPU(0): Digital Display Input
+[    92.634] (II) AMDGPU(0): Indeterminate output size
+[    92.634] (II) AMDGPU(0): Gamma: 2.20
+[    92.634] (II) AMDGPU(0): DPMS capabilities: StandBy Suspend Off
+[    92.634] (II) AMDGPU(0): Supported color encodings: RGB 4:4:4 YCrCb 4:4:4 
+[    92.634] (II) AMDGPU(0): Default color space is primary color space
+[    92.634] (II) AMDGPU(0): First detailed timing is preferred mode
+[    92.634] (II) AMDGPU(0): redX: 0.640 redY: 0.330   greenX: 0.300 greenY: 0.600
+[    92.634] (II) AMDGPU(0): blueX: 0.150 blueY: 0.060   whiteX: 0.312 whiteY: 0.329
+[    92.634] (II) AMDGPU(0): Supported established timings:
+[    92.634] (II) AMDGPU(0): 640x480@60Hz
+[    92.634] (II) AMDGPU(0): 800x600@56Hz
+[    92.634] (II) AMDGPU(0): 800x600@60Hz
+[    92.634] (II) AMDGPU(0): 1024x768@60Hz
+[    92.634] (II) AMDGPU(0): Manufacturer's mask: 0
+[    92.634] (II) AMDGPU(0): Supported standard timings:
+[    92.634] (II) AMDGPU(0): #0: hsize: 1920  vsize 1080  refresh: 60  vid: 49361
+[    92.634] (II) AMDGPU(0): #1: hsize: 1680  vsize 1050  refresh: 60  vid: 179
+[    92.634] (II) AMDGPU(0): #2: hsize: 1440  vsize 900  refresh: 60  vid: 149
+[    92.634] (II) AMDGPU(0): #3: hsize: 1280  vsize 800  refresh: 60  vid: 129
+[    92.634] (II) AMDGPU(0): #4: hsize: 1024  vsize 768  refresh: 60  vid: 16481
+[    92.634] (II) AMDGPU(0): #5: hsize: 800  vsize 600  refresh: 60  vid: 16453
+[    92.634] (II) AMDGPU(0): #6: hsize: 1280  vsize 960  refresh: 60  vid: 16513
+[    92.634] (II) AMDGPU(0): #7: hsize: 1280  vsize 720  refresh: 60  vid: 49281
+[    92.634] (II) AMDGPU(0): Supported detailed timing:
+[    92.634] (II) AMDGPU(0): clock: 148.5 MHz   Image Size:  344 x 195 mm
+[    92.634] (II) AMDGPU(0): h_active: 1920  h_sync: 2008  h_sync_end 2052 h_blank_end 2200 h_border: 0
+[    92.634] (II) AMDGPU(0): v_active: 1080  v_sync: 1082  v_sync_end 1087 v_blanking: 1125 v_border: 0
+[    92.634] (II) AMDGPU(0): Ranges: V min: 56 V max: 63 Hz, H min: 84 H max: 84 kHz, PixClock max 195 MHz
+[    92.634] (II) AMDGPU(0): Supported detailed timing:
+[    92.634] (II) AMDGPU(0): clock: 148.5 MHz   Image Size:  344 x 195 mm
+[    92.634] (II) AMDGPU(0): h_active: 1920  h_sync: 2008  h_sync_end 2052 h_blank_end 2200 h_border: 0
+[    92.634] (II) AMDGPU(0): v_active: 1080  v_sync: 1082  v_sync_end 1087 v_blanking: 1125 v_border: 0
+[    92.634] (II) AMDGPU(0): Supported detailed timing:
+[    92.634] (II) AMDGPU(0): clock: 74.2 MHz   Image Size:  344 x 195 mm
+[    92.634] (II) AMDGPU(0): h_active: 1920  h_sync: 2008  h_sync_end 2052 h_blank_end 2200 h_border: 0
+[    92.634] (II) AMDGPU(0): v_active: 540  v_sync: 542  v_sync_end 547 v_blanking: 562 v_border: 0
+[    92.634] (II) AMDGPU(0): Number of EDID sections to follow: 1
+[    92.634] (II) AMDGPU(0): EDID (in hex):
+[    92.634] (II) AMDGPU(0): 	00ffffffffffff004a8b552505072320
+[    92.634] (II) AMDGPU(0): 	0021010380000078eeee91a3544c9926
+[    92.634] (II) AMDGPU(0): 	0f5054230800d1c0b300950081006140
+[    92.634] (II) AMDGPU(0): 	4540814081c0023a801871382d40582c
+[    92.634] (II) AMDGPU(0): 	250058c31000001e000000fd00383f54
+[    92.634] (II) AMDGPU(0): 	5413000a202020202020000000100000
+[    92.634] (II) AMDGPU(0): 	0a202020202020202020202000000010
+[    92.634] (II) AMDGPU(0): 	00000a202020202020202020202001b2
+[    92.634] (II) AMDGPU(0): 	020332f24f10050413141f6c6c6c276c
+[    92.634] (II) AMDGPU(0): 	6c6c4b4ce200d5e305c00023097f0783
+[    92.634] (II) AMDGPU(0): 	01000067030c0010003848e606050169
+[    92.634] (II) AMDGPU(0): 	694f023a801871382d40582c250058c3
+[    92.634] (II) AMDGPU(0): 	1000001e011d8018711c1620582c2500
+[    92.634] (II) AMDGPU(0): 	58c31000009e00000000000000000000
+[    92.634] (II) AMDGPU(0): 	00000000000000000000000000000000
+[    92.634] (II) AMDGPU(0): 	0000000000000000000000000000006e
+[    92.634] (--) AMDGPU(0): HDMI max TMDS frequency 360000KHz
+[    92.634] (II) AMDGPU(0): Printing probed modes for output HDMI-A-0
+[    92.634] (II) AMDGPU(0): Modeline "1920x1080"x60.0  148.50  1920 2008 2052 2200  1080 1082 1087 1125 +hsync +vsync (67.5 kHz eP)
+[    92.634] (II) AMDGPU(0): Modeline "1920x1080"x60.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    92.634] (II) AMDGPU(0): Modeline "1920x1080"x50.0  148.50  1920 2448 2492 2640  1080 1084 1089 1125 +hsync +vsync (56.2 kHz e)
+[    92.634] (II) AMDGPU(0): Modeline "1920x1080"x59.9  148.35  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.4 kHz e)
+[    92.634] (II) AMDGPU(0): Modeline "1680x1050"x59.9  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.7 kHz e)
+[    92.634] (II) AMDGPU(0): Modeline "1280x1024"x60.0  148.50  1280 2008 2052 2200  1024 1082 1087 1125 +hsync +vsync (67.5 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1440x900"x59.9   88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.5 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1280x960"x60.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1280x800"x59.9   71.00  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1280x720"x48.0   90.00  1280 2240 2280 2500  720 725 730 750 +hsync +vsync (36.0 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1280x720"x48.0   89.91  1280 2240 2280 2500  720 725 730 750 +hsync +vsync (36.0 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1280x720"x60.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1280x720"x50.0   74.25  1280 1720 1760 1980  720 725 730 750 +hsync +vsync (37.5 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1280x720"x59.9   74.18  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "1024x768"x60.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "800x600"x60.3   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "800x600"x56.2   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "640x480"x60.0   25.20  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    92.635] (II) AMDGPU(0): Modeline "640x480"x59.9   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    92.635] (II) AMDGPU(0): EDID for output DisplayPort-1
+[    92.635] (II) AMDGPU(0): EDID for output DisplayPort-2
+[    92.635] (II) AMDGPU(0): EDID for output DisplayPort-3
+[    92.635] (II) AMDGPU(0): EDID for output DisplayPort-4
+[    92.635] (II) AMDGPU(0): EDID for output DisplayPort-5
+[    92.635] (II) AMDGPU(0): EDID for output DisplayPort-6
+[    92.635] (II) AMDGPU(0): Output DisplayPort-0 disconnected
+[    92.635] (II) AMDGPU(0): Output HDMI-A-0 connected
+[    92.635] (II) AMDGPU(0): Output DisplayPort-1 disconnected
+[    92.635] (II) AMDGPU(0): Output DisplayPort-2 disconnected
+[    92.635] (II) AMDGPU(0): Output DisplayPort-3 disconnected
+[    92.635] (II) AMDGPU(0): Output DisplayPort-4 disconnected
+[    92.635] (II) AMDGPU(0): Output DisplayPort-5 disconnected
+[    92.635] (II) AMDGPU(0): Output DisplayPort-6 disconnected
+[    92.635] (II) AMDGPU(0): Using exact sizes for initial modes
+[    92.635] (II) AMDGPU(0): Output HDMI-A-0 using initial mode 1920x1080 +0+0
+[    92.635] (II) AMDGPU(0): mem size init: gart size :3e1e48800 vram size: s:1fe80e000 visible:1fe80e000
+[    92.635] (==) AMDGPU(0): DPI set to (96, 96)
+[    92.635] (==) AMDGPU(0): Using gamma correction (1.0, 1.0, 1.0)
+[    92.635] (II) Loading sub module "ramdac"
+[    92.635] (II) LoadModule: "ramdac"
+[    92.635] (II) Module "ramdac" already built-in
+[    92.635] (II) UnloadModule: "radeon"
+[    92.635] (II) Unloading radeon
+[    92.635] (II) UnloadModule: "modesetting"
+[    92.635] (II) Unloading modesetting
+[    92.635] (II) UnloadModule: "fbdev"
+[    92.635] (II) Unloading fbdev
+[    92.635] (II) UnloadSubModule: "fbdevhw"
+[    92.635] (II) Unloading fbdevhw
+[    92.635] (II) UnloadModule: "vesa"
+[    92.635] (II) Unloading vesa
+[    92.635] (II) AMDGPU(0): [DRI2] Setup complete
+[    92.635] (II) AMDGPU(0): [DRI2]   DRI driver: radeonsi
+[    92.635] (II) AMDGPU(0): [DRI2]   VDPAU driver: radeonsi
+[    92.653] (II) AMDGPU(0): Front buffer pitch: 7680 bytes
+[    92.654] (II) AMDGPU(0): SYNC extension fences enabled
+[    92.654] (II) AMDGPU(0): Present extension enabled
+[    92.654] (==) AMDGPU(0): DRI3 enabled
+[    92.654] (==) AMDGPU(0): Backing store enabled
+[    92.654] (II) AMDGPU(0): Direct rendering enabled
+[    92.660] (II) AMDGPU(0): Use GLAMOR acceleration.
+[    92.660] (II) AMDGPU(0): Acceleration enabled
+[    92.660] (==) AMDGPU(0): DPMS enabled
+[    92.660] (==) AMDGPU(0): Silken mouse enabled
+[    92.660] (II) AMDGPU(0): Set up textured video (glamor)
+[    92.662] (WW) AMDGPU(0): Option "HotplugDriver" is not used
+[    92.662] (II) Initializing extension Generic Event Extension
+[    92.662] (II) Initializing extension SHAPE
+[    92.662] (II) Initializing extension MIT-SHM
+[    92.662] (II) Initializing extension XInputExtension
+[    92.662] (II) Initializing extension XTEST
+[    92.662] (II) Initializing extension BIG-REQUESTS
+[    92.662] (II) Initializing extension SYNC
+[    92.662] (II) Initializing extension XKEYBOARD
+[    92.663] (II) Initializing extension XC-MISC
+[    92.663] (II) Initializing extension SECURITY
+[    92.663] (II) Initializing extension XFIXES
+[    92.663] (II) Initializing extension RENDER
+[    92.663] (II) Initializing extension RANDR
+[    92.663] (II) Initializing extension COMPOSITE
+[    92.663] (II) Initializing extension DAMAGE
+[    92.663] (II) Initializing extension MIT-SCREEN-SAVER
+[    92.663] (II) Initializing extension DOUBLE-BUFFER
+[    92.663] (II) Initializing extension RECORD
+[    92.663] (II) Initializing extension DPMS
+[    92.663] (II) Initializing extension Present
+[    92.663] (II) Initializing extension DRI3
+[    92.663] (II) Initializing extension X-Resource
+[    92.663] (II) Initializing extension XVideo
+[    92.664] (II) Initializing extension XVideo-MotionCompensation
+[    92.664] (II) Initializing extension SELinux
+[    92.664] (II) SELinux: Disabled on system
+[    92.664] (II) Initializing extension GLX
+[    92.667] (II) AIGLX: Loaded and initialized radeonsi
+[    92.667] (II) GLX: Initialized DRI2 GL provider for screen 0
+[    92.667] (II) Initializing extension XFree86-VidModeExtension
+[    92.667] (II) Initializing extension XFree86-DGA
+[    92.667] (II) Initializing extension XFree86-DRI
+[    92.667] (II) Initializing extension DRI2
+[    92.667] (II) AMDGPU(0): Setting screen physical size to 508 x 285
+[    92.765] (II) config/udev: Adding input device Video Bus (/dev/input/event1)
+[    92.765] (**) Video Bus: Applying InputClass "libinput keyboard catchall"
+[    92.765] (II) LoadModule: "libinput"
+[    92.765] (II) Loading /usr/lib/xorg/modules/input/libinput_drv.so
+[    92.766] (II) Module libinput: vendor="X.Org Foundation"
+[    92.766] 	compiled for 1.21.1.3, module version = 1.2.1
+[    92.766] 	Module class: X.Org XInput Driver
+[    92.766] 	ABI class: X.Org XInput driver, version 24.4
+[    92.766] (II) Using input driver 'libinput' for 'Video Bus'
+[    92.767] (II) systemd-logind: got fd for /dev/input/event1 13:65 fd 29 paused 0
+[    92.767] (**) Video Bus: always reports core events
+[    92.767] (**) Option "Device" "/dev/input/event1"
+[    92.768] (II) event1  - Video Bus: is tagged by udev as: Keyboard
+[    92.768] (II) event1  - Video Bus: device is a keyboard
+[    92.768] (II) event1  - Video Bus: device removed
+[    92.769] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:24/LNXVIDEO:00/input/input1/event1"
+[    92.769] (II) XINPUT: Adding extended input device "Video Bus" (type: KEYBOARD, id 6)
+[    92.769] (**) Option "xkb_model" "pc104"
+[    92.769] (**) Option "xkb_layout" "kr"
+[    92.769] (**) Option "xkb_variant" "kr104"
+[    92.782] (II) event1  - Video Bus: is tagged by udev as: Keyboard
+[    92.782] (II) event1  - Video Bus: device is a keyboard
+[    92.783] (II) config/udev: Adding input device Power Button (/dev/input/event2)
+[    92.783] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[    92.783] (II) Using input driver 'libinput' for 'Power Button'
+[    92.783] (II) systemd-logind: got fd for /dev/input/event2 13:66 fd 32 paused 0
+[    92.783] (**) Power Button: always reports core events
+[    92.783] (**) Option "Device" "/dev/input/event2"
+[    92.784] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[    92.784] (II) event2  - Power Button: device is a keyboard
+[    92.784] (II) event2  - Power Button: device removed
+[    92.784] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0C:00/input/input2/event2"
+[    92.784] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 7)
+[    92.784] (**) Option "xkb_model" "pc104"
+[    92.784] (**) Option "xkb_layout" "kr"
+[    92.784] (**) Option "xkb_variant" "kr104"
+[    92.785] (II) event2  - Power Button: is tagged by udev as: Keyboard
+[    92.785] (II) event2  - Power Button: device is a keyboard
+[    92.785] (II) config/udev: Adding input device HD-Audio Generic HDMI/DP,pcm=3 (/dev/input/event5)
+[    92.785] (II) No input driver specified, ignoring this device.
+[    92.785] (II) This device may have been added with another device file.
+[    92.786] (II) config/udev: Adding input device HD-Audio Generic HDMI/DP,pcm=7 (/dev/input/event6)
+[    92.786] (II) No input driver specified, ignoring this device.
+[    92.786] (II) This device may have been added with another device file.
+[    92.786] (II) config/udev: Adding input device HD-Audio Generic HDMI/DP,pcm=8 (/dev/input/event9)
+[    92.786] (II) No input driver specified, ignoring this device.
+[    92.786] (II) This device may have been added with another device file.
+[    92.786] (II) config/udev: Adding input device HD-Audio Generic HDMI/DP,pcm=9 (/dev/input/event14)
+[    92.786] (II) No input driver specified, ignoring this device.
+[    92.786] (II) This device may have been added with another device file.
+[    92.787] (II) config/udev: Adding input device Compx 2.4G Wireless Receiver (/dev/input/event4)
+[    92.787] (**) Compx 2.4G Wireless Receiver: Applying InputClass "libinput keyboard catchall"
+[    92.787] (II) Using input driver 'libinput' for 'Compx 2.4G Wireless Receiver'
+[    92.788] (II) systemd-logind: got fd for /dev/input/event4 13:68 fd 33 paused 0
+[    92.788] (**) Compx 2.4G Wireless Receiver: always reports core events
+[    92.788] (**) Option "Device" "/dev/input/event4"
+[    92.789] (II) event4  - Compx 2.4G Wireless Receiver: is tagged by udev as: Keyboard
+[    92.789] (II) event4  - Compx 2.4G Wireless Receiver: device is a keyboard
+[    92.789] (II) event4  - Compx 2.4G Wireless Receiver: device removed
+[    92.789] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.2/1-3.2:1.0/0003:3554:FA09.0001/input/input4/event4"
+[    92.789] (II) XINPUT: Adding extended input device "Compx 2.4G Wireless Receiver" (type: KEYBOARD, id 8)
+[    92.789] (**) Option "xkb_model" "pc104"
+[    92.789] (**) Option "xkb_layout" "kr"
+[    92.789] (**) Option "xkb_variant" "kr104"
+[    92.790] (II) event4  - Compx 2.4G Wireless Receiver: is tagged by udev as: Keyboard
+[    92.790] (II) event4  - Compx 2.4G Wireless Receiver: device is a keyboard
+[    92.791] (II) config/udev: Adding input device Compx 2.4G Wireless Receiver (/dev/input/event8)
+[    92.791] (II) No input driver specified, ignoring this device.
+[    92.791] (II) This device may have been added with another device file.
+[    92.791] (II) config/udev: Adding input device Compx 2.4G Wireless Receiver Consumer Control (/dev/input/event11)
+[    92.791] (**) Compx 2.4G Wireless Receiver Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    92.791] (II) Using input driver 'libinput' for 'Compx 2.4G Wireless Receiver Consumer Control'
+[    92.792] (II) systemd-logind: got fd for /dev/input/event11 13:75 fd 34 paused 0
+[    92.792] (**) Compx 2.4G Wireless Receiver Consumer Control: always reports core events
+[    92.792] (**) Option "Device" "/dev/input/event11"
+[    92.793] (II) event11 - Compx 2.4G Wireless Receiver Consumer Control: is tagged by udev as: Keyboard
+[    92.793] (II) event11 - Compx 2.4G Wireless Receiver Consumer Control: device is a keyboard
+[    92.793] (II) event11 - Compx 2.4G Wireless Receiver Consumer Control: device removed
+[    92.793] (II) libinput: Compx 2.4G Wireless Receiver Consumer Control: needs a virtual subdevice
+[    92.793] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.2/1-3.2:1.1/0003:3554:FA09.0002/input/input14/event11"
+[    92.793] (II) XINPUT: Adding extended input device "Compx 2.4G Wireless Receiver Consumer Control" (type: MOUSE, id 9)
+[    92.793] (**) Option "AccelerationScheme" "none"
+[    92.793] (**) Compx 2.4G Wireless Receiver Consumer Control: (accel) selected scheme none/0
+[    92.793] (**) Compx 2.4G Wireless Receiver Consumer Control: (accel) acceleration factor: 2.000
+[    92.793] (**) Compx 2.4G Wireless Receiver Consumer Control: (accel) acceleration threshold: 4
+[    92.794] (II) event11 - Compx 2.4G Wireless Receiver Consumer Control: is tagged by udev as: Keyboard
+[    92.794] (II) event11 - Compx 2.4G Wireless Receiver Consumer Control: device is a keyboard
+[    92.795] (II) config/udev: Adding input device Compx 2.4G Wireless Receiver System Control (/dev/input/event13)
+[    92.795] (**) Compx 2.4G Wireless Receiver System Control: Applying InputClass "libinput keyboard catchall"
+[    92.795] (II) Using input driver 'libinput' for 'Compx 2.4G Wireless Receiver System Control'
+[    92.796] (II) systemd-logind: got fd for /dev/input/event13 13:77 fd 35 paused 0
+[    92.796] (**) Compx 2.4G Wireless Receiver System Control: always reports core events
+[    92.796] (**) Option "Device" "/dev/input/event13"
+[    92.797] (II) event13 - Compx 2.4G Wireless Receiver System Control: is tagged by udev as: Keyboard
+[    92.797] (II) event13 - Compx 2.4G Wireless Receiver System Control: device is a keyboard
+[    92.797] (II) event13 - Compx 2.4G Wireless Receiver System Control: device removed
+[    92.797] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.2/1-3.2:1.1/0003:3554:FA09.0002/input/input15/event13"
+[    92.797] (II) XINPUT: Adding extended input device "Compx 2.4G Wireless Receiver System Control" (type: KEYBOARD, id 10)
+[    92.797] (**) Option "xkb_model" "pc104"
+[    92.797] (**) Option "xkb_layout" "kr"
+[    92.797] (**) Option "xkb_variant" "kr104"
+[    92.798] (II) event13 - Compx 2.4G Wireless Receiver System Control: is tagged by udev as: Keyboard
+[    92.798] (II) event13 - Compx 2.4G Wireless Receiver System Control: device is a keyboard
+[    92.799] (II) config/udev: Adding input device Compx 2.4G Wireless Receiver Keyboard (/dev/input/event16)
+[    92.799] (**) Compx 2.4G Wireless Receiver Keyboard: Applying InputClass "libinput keyboard catchall"
+[    92.799] (II) Using input driver 'libinput' for 'Compx 2.4G Wireless Receiver Keyboard'
+[    92.800] (II) systemd-logind: got fd for /dev/input/event16 13:80 fd 36 paused 0
+[    92.800] (**) Compx 2.4G Wireless Receiver Keyboard: always reports core events
+[    92.800] (**) Option "Device" "/dev/input/event16"
+[    92.801] (II) event16 - Compx 2.4G Wireless Receiver Keyboard: is tagged by udev as: Keyboard
+[    92.801] (II) event16 - Compx 2.4G Wireless Receiver Keyboard: device is a keyboard
+[    92.801] (II) event16 - Compx 2.4G Wireless Receiver Keyboard: device removed
+[    92.801] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.2/1-3.2:1.1/0003:3554:FA09.0002/input/input16/event16"
+[    92.801] (II) XINPUT: Adding extended input device "Compx 2.4G Wireless Receiver Keyboard" (type: KEYBOARD, id 11)
+[    92.801] (**) Option "xkb_model" "pc104"
+[    92.801] (**) Option "xkb_layout" "kr"
+[    92.801] (**) Option "xkb_variant" "kr104"
+[    92.802] (II) event16 - Compx 2.4G Wireless Receiver Keyboard: is tagged by udev as: Keyboard
+[    92.802] (II) event16 - Compx 2.4G Wireless Receiver Keyboard: device is a keyboard
+[    92.803] (II) config/udev: Adding input device Compx 2.4G Wireless Receiver Mouse (/dev/input/event17)
+[    92.803] (**) Compx 2.4G Wireless Receiver Mouse: Applying InputClass "libinput pointer catchall"
+[    92.803] (II) Using input driver 'libinput' for 'Compx 2.4G Wireless Receiver Mouse'
+[    92.804] (II) systemd-logind: got fd for /dev/input/event17 13:81 fd 37 paused 0
+[    92.804] (**) Compx 2.4G Wireless Receiver Mouse: always reports core events
+[    92.804] (**) Option "Device" "/dev/input/event17"
+[    92.805] (II) event17 - Compx 2.4G Wireless Receiver Mouse: is tagged by udev as: Mouse
+[    92.805] (II) event17 - Compx 2.4G Wireless Receiver Mouse: device is a pointer
+[    92.805] (II) event17 - Compx 2.4G Wireless Receiver Mouse: device removed
+[    92.805] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.2/1-3.2:1.1/0003:3554:FA09.0002/input/input17/event17"
+[    92.805] (II) XINPUT: Adding extended input device "Compx 2.4G Wireless Receiver Mouse" (type: MOUSE, id 12)
+[    92.805] (**) Option "AccelerationScheme" "none"
+[    92.805] (**) Compx 2.4G Wireless Receiver Mouse: (accel) selected scheme none/0
+[    92.805] (**) Compx 2.4G Wireless Receiver Mouse: (accel) acceleration factor: 2.000
+[    92.805] (**) Compx 2.4G Wireless Receiver Mouse: (accel) acceleration threshold: 4
+[    92.806] (II) event17 - Compx 2.4G Wireless Receiver Mouse: is tagged by udev as: Mouse
+[    92.806] (II) event17 - Compx 2.4G Wireless Receiver Mouse: device is a pointer
+[    92.807] (II) config/udev: Adding input device Compx 2.4G Wireless Receiver Mouse (/dev/input/mouse0)
+[    92.807] (II) No input driver specified, ignoring this device.
+[    92.807] (II) This device may have been added with another device file.
+[    92.807] (II) config/udev: Adding input device YICHIP Wireless Device (/dev/input/event18)
+[    92.807] (**) YICHIP Wireless Device: Applying InputClass "libinput keyboard catchall"
+[    92.807] (II) Using input driver 'libinput' for 'YICHIP Wireless Device'
+[    92.808] (II) systemd-logind: got fd for /dev/input/event18 13:82 fd 38 paused 0
+[    92.808] (**) YICHIP Wireless Device: always reports core events
+[    92.808] (**) Option "Device" "/dev/input/event18"
+[    92.809] (II) event18 - YICHIP Wireless Device: is tagged by udev as: Keyboard
+[    92.809] (II) event18 - YICHIP Wireless Device: device is a keyboard
+[    92.809] (II) event18 - YICHIP Wireless Device: device removed
+[    92.809] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.3/1-3.3:1.0/0003:3151:3020.0003/input/input18/event18"
+[    92.809] (II) XINPUT: Adding extended input device "YICHIP Wireless Device" (type: KEYBOARD, id 13)
+[    92.809] (**) Option "xkb_model" "pc104"
+[    92.809] (**) Option "xkb_layout" "kr"
+[    92.809] (**) Option "xkb_variant" "kr104"
+[    92.810] (II) event18 - YICHIP Wireless Device: is tagged by udev as: Keyboard
+[    92.810] (II) event18 - YICHIP Wireless Device: device is a keyboard
+[    92.811] (II) config/udev: Adding input device YICHIP Wireless Device Mouse (/dev/input/event19)
+[    92.811] (**) YICHIP Wireless Device Mouse: Applying InputClass "libinput pointer catchall"
+[    92.811] (II) Using input driver 'libinput' for 'YICHIP Wireless Device Mouse'
+[    92.812] (II) systemd-logind: got fd for /dev/input/event19 13:83 fd 39 paused 0
+[    92.812] (**) YICHIP Wireless Device Mouse: always reports core events
+[    92.812] (**) Option "Device" "/dev/input/event19"
+[    92.813] (II) event19 - YICHIP Wireless Device Mouse: is tagged by udev as: Mouse
+[    92.813] (II) event19 - YICHIP Wireless Device Mouse: device is a pointer
+[    92.813] (II) event19 - YICHIP Wireless Device Mouse: device removed
+[    92.813] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.3/1-3.3:1.1/0003:3151:3020.0004/input/input19/event19"
+[    92.813] (II) XINPUT: Adding extended input device "YICHIP Wireless Device Mouse" (type: MOUSE, id 14)
+[    92.813] (**) Option "AccelerationScheme" "none"
+[    92.813] (**) YICHIP Wireless Device Mouse: (accel) selected scheme none/0
+[    92.813] (**) YICHIP Wireless Device Mouse: (accel) acceleration factor: 2.000
+[    92.813] (**) YICHIP Wireless Device Mouse: (accel) acceleration threshold: 4
+[    92.814] (II) event19 - YICHIP Wireless Device Mouse: is tagged by udev as: Mouse
+[    92.814] (II) event19 - YICHIP Wireless Device Mouse: device is a pointer
+[    92.815] (II) config/udev: Adding input device YICHIP Wireless Device Mouse (/dev/input/mouse1)
+[    92.815] (II) No input driver specified, ignoring this device.
+[    92.815] (II) This device may have been added with another device file.
+[    92.815] (II) config/udev: Adding input device YICHIP Wireless Device System Control (/dev/input/event20)
+[    92.815] (**) YICHIP Wireless Device System Control: Applying InputClass "libinput keyboard catchall"
+[    92.815] (II) Using input driver 'libinput' for 'YICHIP Wireless Device System Control'
+[    92.816] (II) systemd-logind: got fd for /dev/input/event20 13:84 fd 40 paused 0
+[    92.816] (**) YICHIP Wireless Device System Control: always reports core events
+[    92.816] (**) Option "Device" "/dev/input/event20"
+[    92.817] (II) event20 - YICHIP Wireless Device System Control: is tagged by udev as: Keyboard
+[    92.817] (II) event20 - YICHIP Wireless Device System Control: device is a keyboard
+[    92.817] (II) event20 - YICHIP Wireless Device System Control: device removed
+[    92.817] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.3/1-3.3:1.1/0003:3151:3020.0004/input/input20/event20"
+[    92.817] (II) XINPUT: Adding extended input device "YICHIP Wireless Device System Control" (type: KEYBOARD, id 15)
+[    92.817] (**) Option "xkb_model" "pc104"
+[    92.817] (**) Option "xkb_layout" "kr"
+[    92.817] (**) Option "xkb_variant" "kr104"
+[    92.818] (II) event20 - YICHIP Wireless Device System Control: is tagged by udev as: Keyboard
+[    92.818] (II) event20 - YICHIP Wireless Device System Control: device is a keyboard
+[    92.819] (II) config/udev: Adding input device YICHIP Wireless Device Consumer Control (/dev/input/event21)
+[    92.819] (**) YICHIP Wireless Device Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    92.819] (II) Using input driver 'libinput' for 'YICHIP Wireless Device Consumer Control'
+[    92.820] (II) systemd-logind: got fd for /dev/input/event21 13:85 fd 41 paused 0
+[    92.820] (**) YICHIP Wireless Device Consumer Control: always reports core events
+[    92.820] (**) Option "Device" "/dev/input/event21"
+[    92.821] (II) event21 - YICHIP Wireless Device Consumer Control: is tagged by udev as: Keyboard
+[    92.821] (II) event21 - YICHIP Wireless Device Consumer Control: device is a keyboard
+[    92.821] (II) event21 - YICHIP Wireless Device Consumer Control: device removed
+[    92.821] (II) libinput: YICHIP Wireless Device Consumer Control: needs a virtual subdevice
+[    92.821] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.3/1-3.3:1.1/0003:3151:3020.0004/input/input21/event21"
+[    92.821] (II) XINPUT: Adding extended input device "YICHIP Wireless Device Consumer Control" (type: MOUSE, id 16)
+[    92.821] (**) Option "AccelerationScheme" "none"
+[    92.821] (**) YICHIP Wireless Device Consumer Control: (accel) selected scheme none/0
+[    92.821] (**) YICHIP Wireless Device Consumer Control: (accel) acceleration factor: 2.000
+[    92.821] (**) YICHIP Wireless Device Consumer Control: (accel) acceleration threshold: 4
+[    92.822] (II) event21 - YICHIP Wireless Device Consumer Control: is tagged by udev as: Keyboard
+[    92.822] (II) event21 - YICHIP Wireless Device Consumer Control: device is a keyboard
+[    92.822] (II) config/udev: Adding input device HD-Audio Generic Front Mic (/dev/input/event10)
+[    92.822] (II) No input driver specified, ignoring this device.
+[    92.822] (II) This device may have been added with another device file.
+[    92.823] (II) config/udev: Adding input device HD-Audio Generic Line Out (/dev/input/event12)
+[    92.823] (II) No input driver specified, ignoring this device.
+[    92.823] (II) This device may have been added with another device file.
+[    92.823] (II) config/udev: Adding input device HD-Audio Generic Front Headphone (/dev/input/event15)
+[    92.823] (II) No input driver specified, ignoring this device.
+[    92.823] (II) This device may have been added with another device file.
+[    92.823] (II) config/udev: Adding input device HD-Audio Generic Rear Mic (/dev/input/event7)
+[    92.823] (II) No input driver specified, ignoring this device.
+[    92.823] (II) This device may have been added with another device file.
+[    92.824] (II) config/udev: Adding input device AT Translated Set 2 keyboard (/dev/input/event0)
+[    92.824] (**) AT Translated Set 2 keyboard: Applying InputClass "libinput keyboard catchall"
+[    92.824] (II) Using input driver 'libinput' for 'AT Translated Set 2 keyboard'
+[    92.824] (II) systemd-logind: got fd for /dev/input/event0 13:64 fd 42 paused 0
+[    92.824] (**) AT Translated Set 2 keyboard: always reports core events
+[    92.824] (**) Option "Device" "/dev/input/event0"
+[    92.825] (II) event0  - AT Translated Set 2 keyboard: is tagged by udev as: Keyboard
+[    92.825] (II) event0  - AT Translated Set 2 keyboard: device is a keyboard
+[    92.825] (II) event0  - AT Translated Set 2 keyboard: device removed
+[    92.825] (**) Option "config_info" "udev:/sys/devices/platform/i8042/serio0/input/input0/event0"
+[    92.825] (II) XINPUT: Adding extended input device "AT Translated Set 2 keyboard" (type: KEYBOARD, id 17)
+[    92.825] (**) Option "xkb_model" "pc104"
+[    92.825] (**) Option "xkb_layout" "kr"
+[    92.825] (**) Option "xkb_variant" "kr104"
+[    92.826] (II) event0  - AT Translated Set 2 keyboard: is tagged by udev as: Keyboard
+[    92.826] (II) event0  - AT Translated Set 2 keyboard: device is a keyboard
+[    92.827] (II) config/udev: Adding input device PC Speaker (/dev/input/event3)
+[    92.827] (II) No input driver specified, ignoring this device.
+[    92.827] (II) This device may have been added with another device file.
+[    92.830] (**) Compx 2.4G Wireless Receiver Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    92.830] (II) Using input driver 'libinput' for 'Compx 2.4G Wireless Receiver Consumer Control'
+[    92.830] (II) systemd-logind: returning pre-existing fd for /dev/input/event11 13:75
+[    92.830] (**) Compx 2.4G Wireless Receiver Consumer Control: always reports core events
+[    92.830] (**) Option "Device" "/dev/input/event11"
+[    92.830] (II) libinput: Compx 2.4G Wireless Receiver Consumer Control: is a virtual subdevice
+[    92.830] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.2/1-3.2:1.1/0003:3554:FA09.0002/input/input14/event11"
+[    92.830] (II) XINPUT: Adding extended input device "Compx 2.4G Wireless Receiver Consumer Control" (type: KEYBOARD, id 18)
+[    92.830] (**) Option "xkb_model" "pc104"
+[    92.830] (**) Option "xkb_layout" "kr"
+[    92.830] (**) Option "xkb_variant" "kr104"
+[    92.830] (**) YICHIP Wireless Device Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    92.830] (II) Using input driver 'libinput' for 'YICHIP Wireless Device Consumer Control'
+[    92.830] (II) systemd-logind: returning pre-existing fd for /dev/input/event21 13:85
+[    92.830] (**) YICHIP Wireless Device Consumer Control: always reports core events
+[    92.830] (**) Option "Device" "/dev/input/event21"
+[    92.830] (II) libinput: YICHIP Wireless Device Consumer Control: is a virtual subdevice
+[    92.830] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:08.1/0000:e6:00.3/usb1/1-3/1-3.3/1-3.3:1.1/0003:3151:3020.0004/input/input21/event21"
+[    92.830] (II) XINPUT: Adding extended input device "YICHIP Wireless Device Consumer Control" (type: KEYBOARD, id 19)
+[    92.830] (**) Option "xkb_model" "pc104"
+[    92.830] (**) Option "xkb_layout" "kr"
+[    92.830] (**) Option "xkb_variant" "kr104"
+[    93.200] (II) AMDGPU(0): EDID vendor "RTK", prod id 9557
+[    93.200] (II) AMDGPU(0): Using EDID range info for horizontal sync
+[    93.200] (II) AMDGPU(0): Using EDID range info for vertical refresh
+[    93.200] (II) AMDGPU(0): Printing DDC gathered Modelines:
+[    93.200] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1082 1087 1125 +hsync +vsync (67.5 kHz eP)
+[    93.200] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   74.25  1920 2008 2052 2200  1080 1084 1094 1125 interlace +hsync +vsync (33.8 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1720 1760 1980  720 725 730 750 +hsync +vsync (37.5 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   74.25  1920 2448 2492 2640  1080 1084 1094 1125 interlace +hsync +vsync (28.1 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2448 2492 2640  1080 1084 1089 1125 +hsync +vsync (56.2 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   72.00  1920 1952 2120 2304  1080 1126 1136 1250 interlace +hsync -vsync (31.2 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1680x1050"x0.0  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.7 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1440x900"x0.0   88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.5 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1280x800"x0.0   71.00  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz e)
+[    93.200] (II) AMDGPU(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+[    93.200] (--) AMDGPU(0): HDMI max TMDS frequency 360000KHz
+[    94.560] (II) config/udev: Adding input device WH-CH510 (AVRCP) (/dev/input/event22)
+[    94.560] (**) WH-CH510 (AVRCP): Applying InputClass "libinput keyboard catchall"
+[    94.560] (II) Using input driver 'libinput' for 'WH-CH510 (AVRCP)'
+[    94.561] (II) systemd-logind: got fd for /dev/input/event22 13:86 fd 45 paused 0
+[    94.561] (**) WH-CH510 (AVRCP): always reports core events
+[    94.561] (**) Option "Device" "/dev/input/event22"
+[    94.562] (II) event22 - WH-CH510 (AVRCP): is tagged by udev as: Keyboard
+[    94.562] (II) event22 - WH-CH510 (AVRCP): device is a keyboard
+[    94.562] (II) event22 - WH-CH510 (AVRCP): device removed
+[    94.562] (**) Option "config_info" "udev:/sys/devices/virtual/input/input24/event22"
+[    94.562] (II) XINPUT: Adding extended input device "WH-CH510 (AVRCP)" (type: KEYBOARD, id 20)
+[    94.562] (**) Option "xkb_model" "pc104"
+[    94.562] (**) Option "xkb_layout" "kr"
+[    94.562] (**) Option "xkb_variant" "kr104"
+[    94.562] (WW) Option "xkb_options" requires a string value
+[    94.562] (II) event22 - WH-CH510 (AVRCP): is tagged by udev as: Keyboard
+[    94.562] (II) event22 - WH-CH510 (AVRCP): device is a keyboard
+[    95.162] (II) AMDGPU(0): EDID vendor "RTK", prod id 9557
+[    95.162] (II) AMDGPU(0): Using hsync ranges from config file
+[    95.162] (II) AMDGPU(0): Using vrefresh ranges from config file
+[    95.162] (II) AMDGPU(0): Printing DDC gathered Modelines:
+[    95.162] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1082 1087 1125 +hsync +vsync (67.5 kHz eP)
+[    95.162] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   74.25  1920 2008 2052 2200  1080 1084 1094 1125 interlace +hsync +vsync (33.8 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1720 1760 1980  720 725 730 750 +hsync +vsync (37.5 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   74.25  1920 2448 2492 2640  1080 1084 1094 1125 interlace +hsync +vsync (28.1 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2448 2492 2640  1080 1084 1089 1125 +hsync +vsync (56.2 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   72.00  1920 1952 2120 2304  1080 1126 1136 1250 interlace +hsync -vsync (31.2 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1680x1050"x0.0  119.00  1680 1728 1760 1840  1050 1053 1059 1080 +hsync -vsync (64.7 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1440x900"x0.0   88.75  1440 1488 1520 1600  900 903 909 926 +hsync -vsync (55.5 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1280x800"x0.0   71.00  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz e)
+[    95.162] (II) AMDGPU(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+[    95.162] (--) AMDGPU(0): HDMI max TMDS frequency 360000KHz
+[  3394.524] (II) event22 - WH-CH510 (AVRCP): device removed
+[  3394.528] (II) config/udev: removing device WH-CH510 (AVRCP)
+[  3394.528] (**) Option "fd" "45"
+[  3394.529] (II) UnloadModule: "libinput"
+[  3394.529] (II) systemd-logind: releasing fd for 13:86
+[  3412.559] (**) Option "fd" "29"
+[  3412.559] (II) event1  - Video Bus: device removed
+[  3412.559] (**) Option "fd" "32"
+[  3412.559] (II) event2  - Power Button: device removed
+[  3412.559] (**) Option "fd" "33"
+[  3412.559] (II) event4  - Compx 2.4G Wireless Receiver: device removed
+[  3412.559] (**) Option "fd" "34"
+[  3412.559] (**) Option "fd" "35"
+[  3412.559] (II) event13 - Compx 2.4G Wireless Receiver System Control: device removed
+[  3412.559] (**) Option "fd" "36"
+[  3412.559] (II) event16 - Compx 2.4G Wireless Receiver Keyboard: device removed
+[  3412.559] (**) Option "fd" "37"
+[  3412.559] (II) event17 - Compx 2.4G Wireless Receiver Mouse: device removed
+[  3412.560] (**) Option "fd" "38"
+[  3412.560] (II) event18 - YICHIP Wireless Device: device removed
+[  3412.560] (**) Option "fd" "39"
+[  3412.560] (II) event19 - YICHIP Wireless Device Mouse: device removed
+[  3412.560] (**) Option "fd" "40"
+[  3412.561] (II) event20 - YICHIP Wireless Device System Control: device removed
+[  3412.561] (**) Option "fd" "41"
+[  3412.561] (**) Option "fd" "42"
+[  3412.561] (II) event0  - AT Translated Set 2 keyboard: device removed
+[  3412.561] (**) Option "fd" "34"
+[  3412.561] (II) event11 - Compx 2.4G Wireless Receiver Consumer Control: device removed
+[  3412.561] (**) Option "fd" "41"
+[  3412.561] (II) event21 - YICHIP Wireless Device Consumer Control: device removed
+[  3412.561] (II) UnloadModule: "libinput"
+[  3412.561] (II) systemd-logind: not releasing fd for 13:85, still in use
+[  3412.561] (II) UnloadModule: "libinput"
+[  3412.561] (II) systemd-logind: not releasing fd for 13:75, still in use
+[  3412.561] (II) UnloadModule: "libinput"
+[  3412.561] (II) systemd-logind: releasing fd for 13:64
+[  3412.583] (II) UnloadModule: "libinput"
+[  3412.583] (II) systemd-logind: releasing fd for 13:85
+[  3412.680] (II) UnloadModule: "libinput"
+[  3412.680] (II) systemd-logind: releasing fd for 13:84
+[  3412.720] (II) UnloadModule: "libinput"
+[  3412.720] (II) systemd-logind: releasing fd for 13:83
+[  3412.721] (II) UnloadModule: "libinput"
+[  3412.721] (II) systemd-logind: releasing fd for 13:82
+[  3412.721] (II) UnloadModule: "libinput"
+[  3412.721] (II) systemd-logind: releasing fd for 13:81
+[  3412.722] (II) UnloadModule: "libinput"
+[  3412.722] (II) systemd-logind: releasing fd for 13:80
+[  3412.722] (II) UnloadModule: "libinput"
+[  3412.722] (II) systemd-logind: releasing fd for 13:77
+[  3412.722] (II) UnloadModule: "libinput"
+[  3412.722] (II) systemd-logind: releasing fd for 13:75
+[  3412.723] (II) UnloadModule: "libinput"
+[  3412.723] (II) systemd-logind: releasing fd for 13:68
+[  3412.723] (II) UnloadModule: "libinput"
+[  3412.723] (II) systemd-logind: releasing fd for 13:66
+[  3412.723] (II) UnloadModule: "libinput"
+[  3412.723] (II) systemd-logind: releasing fd for 13:65
+[  3412.725] (WW) xf86CloseConsole: KDSETMODE failed: Input/output error
+[  3412.725] (WW) xf86CloseConsole: VT_GETMODE failed: Input/output error
+[  3413.692] (II) Server terminated successfully (0). Closing log file.

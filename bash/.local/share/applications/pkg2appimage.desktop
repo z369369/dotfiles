@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=pkg2appimage
+Comment=Create AppImages from Debian/Ubuntu repositories
+Icon=/home/lwh/Downloads/program_linux/.icons/pkg2appimage
+TryExec=/home/lwh/Downloads/program_linux/pkg2appimage.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/pkg2appimage.appimage
+Terminal=true
+Categories=Development;
+X-AppImage-Version=1eceb30
+X-AppImage-Name=pkg2appimage

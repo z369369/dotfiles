@@ -1,0 +1,10 @@
+[Desktop Entry]
+Encoding=UTF-8
+Type=Application
+NoDisplay=false
+Terminal=false
+Exec=/home/lwh/Desktop/bin/toggle_outgoing.sh
+Icon=/home/lwh/.local/share/icons/candy-icons/apps/scalable/apparmor_view_profile.svg
+Name=toggle_outgoing
+Comment=toggle_outgoing
+Categories=

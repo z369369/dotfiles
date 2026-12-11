@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Name=SQL_Lite
+Exec=/home/lwh/Downloads/program_linux/DB_Browser_for_SQLite-v3.12.2-x86_64.AppImage
+Terminal=false
+Icon=/home/lwh/.local/share/icons/candy-icons/apps/scalable/sqldeveloper.svg
+Type=Application
+Categories=X-AppImages;
+StartupNotify=false
+Name[ko]=SQL_Lite
+Name[ko_KR]=SQL_Lite
+Name[ko_KR.UTF-8]=SQL_Lite
+NoDisplay=false
+Hidden=false
+

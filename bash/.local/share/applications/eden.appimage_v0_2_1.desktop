@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Eden (v0.2.1)
+GenericName=Switch Emulator
+Comment=Multiplatform FOSS Switch 1 emulator written in C++, derived from Yuzu and Sudachi
+Icon=/home/lwh/Downloads/program_linux/.icons/eden.appimage_v0_2_1
+TryExec=/home/lwh/Downloads/program_linux/eden.appimage_v0_2_1.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/eden.appimage_v0_2_1.appimage %f
+MimeType=application/x-nx-nro;application/x-nx-nso;application/x-nx-nsp;application/x-nx-xci;
+Categories=Game;Emulator;Qt;
+Keywords=Nintendo;Switch;
+StartupWMClass=eden
+X-AppImage-Name=Eden
+X-AppImage-Version=v0.2.1
+X-AppImage-Arch=x86_64

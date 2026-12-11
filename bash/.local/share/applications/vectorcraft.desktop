@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=VectorCraft
+Name[ru]=VectorCraft
+GenericName=Vector Graphics Editor
+GenericName[ru]=Редактор векторной графики
+Comment=Draw and edit vector illustrations, SVG and PDF
+Comment[ru]=Рисование и редактирование векторных иллюстраций, SVG и PDF
+Icon=/home/lwh/Downloads/program_linux/.icons/vectorcraft
+TryExec=/home/lwh/Downloads/program_linux/vectorcraft.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/vectorcraft.appimage %F
+Terminal=false
+MimeType=image/svg+xml;application/pdf;application/x-vectorcraft;image/svg+xml-compressed;application/illustrator;application/x-ai-template;image/png;image/jpeg;image/gif;image/webp;image/tiff;image/bmp;application/x-vectorcraft-template;image/vnd.dxf;image/emf;image/wmf;image/x-eps;application/x-affinity;
+Categories=Graphics;2DGraphics;VectorGraphics;
+Keywords=vector;illustration;svg;pdf;drawing;bezier;
+Keywords[ru]=вектор;векторная графика;иллюстрация;svg;pdf;рисование;безье;кривые;
+StartupNotify=true
+StartupWMClass=ai.storyteller.vectorcraft
+X-AppImage-Version=0.25.3
+X-AppImage-Name=VectorCraft

@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=Electrum Bitcoin Wallet (4.5.8)
+Name[en_US]=Electrum Bitcoin Wallet
+GenericName=Bitcoin Wallet
+GenericName[en_US]=Bitcoin Wallet
+Comment=Lightweight Bitcoin Client
+Icon=/home/lwh/Downloads/program_linux/.icons/electrum_bitcoin_wallet.appimage_4_5_8
+TryExec=/home/lwh/Downloads/program_linux/electrum_bitcoin_wallet.appimage_4_5_8.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/electrum_bitcoin_wallet.appimage_4_5_8.appimage %u
+Terminal=false
+MimeType=x-scheme-handler/bitcoin;x-scheme-handler/lightning;
+Categories=Finance;Network;
+StartupNotify=true
+StartupWMClass=electrum
+Actions=Testnet;
+X-AppImage-Version=4.5.8
+X-AppImage-Name=Electrum Bitcoin Wallet
+
+[Desktop Action Testnet]
+Name=Testnet mode
+Icon=/home/lwh/Downloads/program_linux/.icons/electrum_bitcoin_wallet.appimage_4_5_8
+Exec=/home/lwh/Downloads/program_linux/electrum_bitcoin_wallet.appimage_4_5_8.appimage --testnet %u

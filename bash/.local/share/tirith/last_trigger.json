@@ -1,0 +1,41 @@
+{
+  "rule_ids": [
+    "schemeless_to_sink",
+    "curl_pipe_shell"
+  ],
+  "severity": "HIGH",
+  "command_redacted": "curl -s https://openrouter.ai/api/v1/auth/key \\\n  -H \"Authorization: Bearer $(gr...",
+  "findings": [
+    {
+      "rule_id": "schemeless_to_sink",
+      "severity": "MEDIUM",
+      "title": "Schemeless URL in sink context",
+      "description": "URL without explicit scheme passed to a command that downloads/executes content",
+      "evidence": [
+        {
+          "type": "url",
+          "raw": "json.tool"
+        }
+      ]
+    },
+    {
+      "rule_id": "curl_pipe_shell",
+      "severity": "HIGH",
+      "title": "Pipe to interpreter: curl | python3",
+      "description": "Command pipes output from 'curl' directly to interpreter 'python3'. Downloaded content will be executed without inspection.\n  Safer: tirith run https://openrouter.ai/api/v1/auth/key  — or: vet https://openrouter.ai/api/v1/auth/key  (https://getvet.sh)",
+      "evidence": [
+        {
+          "type": "command_pattern",
+          "pattern": "pipe to interpreter",
+          "matched": "curl -s https://openrouter.ai/api/v1/auth/key \\\n  -H \"Authorization: Bearer $(grep OPENROUTER_API_KEY ~/.hermes/.env | head -1 | cut -d= -f2-)\" | python3 -m json.tool"
+        },
+        {
+          "type": "url",
+          "raw": "https://openrouter.ai/api/v1/auth/key"
+        }
+      ],
+      "mitre_id": "T1059.004"
+    }
+  ],
+  "timestamp": "2026-06-30T13:56:55.413200132+00:00"
+}

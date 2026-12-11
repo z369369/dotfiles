@@ -1,0 +1,3 @@
+[2026-10-23T22:35:24Z INFO  artcraft_launcher] ArtCraft Launcher 0.7.0, log file /home/lwh/.local/share/artcraft-launcher/logs/artcraft-launcher.log
+[2026-10-23T22:35:41Z INFO  artcraft_launcher_native::backend] holding off the ArtCraft API for 43 s
+[2026-10-23T22:55:56Z ERROR arboard::platform::linux::x11] Worker thread errored with: Unknown error while interacting with the clipboard: The X11 server closed the connection

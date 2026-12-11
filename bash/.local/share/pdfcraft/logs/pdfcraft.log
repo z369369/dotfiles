@@ -1,0 +1,6 @@
+2026-11-09T05:04:20.858Z INFO  [main] pdfcraft: PdfCraft 0.19.0, log file /home/lwh/.local/share/pdfcraft/logs/pdfcraft.log
+2026-11-09T05:04:21.024Z INFO  [main] pdfcraft: drawing on AMD Radeon 680M (RADV REMBRANDT) (IntegratedGpu, Vulkan)
+2026-11-09T05:04:21.070Z INFO  [main] pdfcraft: renderer: wgpu; adapter: AMD Radeon 680M (RADV REMBRANDT) (IntegratedGpu, Vulkan); max_texture_dimension_2d: 16384
+2026-11-09T05:04:21.108Z INFO  [main] pdfcraft_ui_egui::platform::system_fonts: interface font fallback: /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf (face 0)
+2026-11-09T05:04:21.111Z INFO  [main] pdfcraft_ui_egui::platform::system_fonts: interface font fallback: /usr/share/fonts/truetype/nanum/NanumGothic.ttf (face 0)
+2026-11-09T05:04:21.114Z INFO  [main] pdfcraft_ui_egui::platform::system_fonts: interface font fallback: /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf (face 0)

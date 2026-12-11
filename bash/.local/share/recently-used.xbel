@@ -1,0 +1,2169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/lwh/.bashrc" added="2026-04-03T22:58:14.605683Z" modified="2026-11-23T14:44:14.912973Z" visited="2026-04-03T22:58:14.605683Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 233:12;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-04-13T09:48:14.173486Z" count="15"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-23T14:44:14.912971Z" count="159"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Desktop/bin/vault_image.sh" added="2026-08-30T08:40:25.678309Z" modified="2026-11-16T19:53:35.735213Z" visited="2026-08-30T08:40:25.678310Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 8:10;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-16T19:53:35.735210Z" count="44"/>
+          <bookmark:application name="xfce4-session-settings" exec="&apos;xfce4-session-settings %u&apos;" modified="2026-08-30T08:41:47.432972Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-06T07:12:45.391643Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Desktop/bin/linux_main.sh" added="2026-10-02T04:59:08.601219Z" modified="2026-11-16T20:41:27.019685Z" visited="2026-10-02T04:59:08.601219Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 16:25;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-16T20:41:27.019682Z" count="62"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-10-02T06:04:20.734341Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Desktop/bin/vv_img_renamer.sh" added="2026-10-02T05:19:05.854558Z" modified="2026-11-16T20:29:59.358535Z" visited="2026-10-02T05:19:05.854561Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 41:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-16T20:29:59.358532Z" count="10"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-16T20:20:38.052467Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/102_%EC%95%84%EB%B2%84%EC%A7%80/101%EC%9D%B4%EC%A2%85%ED%99%94/310%EA%B2%BD%EC%B0%B0%EC%82%AC%EA%B1%B4%EC%A2%85%EA%B2%B0/%EA%B2%BD%EC%B0%B0%EC%82%AC%EA%B1%B4%EC%A2%85%EA%B2%B0_20261102_162658.jpg" added="2026-11-02T08:05:15.991973Z" modified="2026-11-16T21:20:29.147236Z" visited="2026-11-02T08:05:15.991973Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-02T08:05:15.991974Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:15:35.384923Z" count="2"/>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:20:29.147234Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/102_%EC%95%84%EB%B2%84%EC%A7%80/101%EC%9D%B4%EC%A2%85%ED%99%94/310%EA%B2%BD%EC%B0%B0%EC%82%AC%EA%B1%B4%EC%A2%85%EA%B2%B0/%EA%B2%BD%EC%B0%B0%EC%82%AC%EA%B1%B4%EC%A2%85%EA%B2%B0_20261102_162731.jpg" added="2026-11-02T08:05:37.693441Z" modified="2026-11-16T21:18:18.633812Z" visited="2026-11-02T08:05:37.693442Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-02T08:05:37.693443Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:18:18.633810Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/phone/Documents/001_lwh" added="2026-11-06T06:54:37.114230Z" modified="2026-11-12T11:07:59.014901Z" visited="2026-11-06T06:54:37.114231Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="com.microsoft.VSCode" exec="&apos;gio open %u&apos;" modified="2026-11-12T11:07:59.007484Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-12T11:07:59.014899Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///media/lwh/lwh_backup/Backup/phone_Documents_Old/103_%EC%95%84%EB%B2%84%EC%A7%80_%ED%9C%B4%EB%8C%80%ED%8F%B0.zip" added="2026-11-09T01:07:25.039829Z" modified="2026-11-22T04:59:24.113450Z" visited="2026-11-09T01:07:25.039829Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Engrampa" exec="&apos;engrampa&apos;" modified="2026-11-22T04:59:24.113449Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/101_lwh_data/%EC%A6%9D%EB%AA%85%EC%84%9C/%EA%B0%9C%EC%9D%B8/%EC%9D%B4%EC%9B%90%ED%98%B8_%ED%86%B5%EC%98%81%EC%A3%BC%EC%86%8C_261111.docx" added="2026-11-10T23:33:48.779880Z" modified="2026-11-22T06:24:44.280069Z" visited="2026-11-10T23:33:48.779881Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-22T06:24:44.280068Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/X%EB%8B%A4%EB%A6%AC%20%EA%B5%90%EC%A0%95%ED%95%98%EB%8A%94%20%EB%B0%A9%EB%B2%95%202021%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%204411.md" added="2026-11-12T10:44:32.461592Z" modified="2026-11-12T10:44:43.635639Z" visited="2026-11-12T10:44:32.461593Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:44:32.461594Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-12T10:44:43.635635Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/O%EB%8B%A4%EB%A6%AC%20%EA%B5%90%EC%A0%95%ED%95%98%EB%8A%94%20%EB%B0%A9%EB%B2%95%20A%20%EB%B6%80%ED%84%B0%20Z%EA%B9%8C%EC%A7%80%204533.md" added="2026-11-12T10:45:41.586642Z" modified="2026-11-12T10:45:41.586645Z" visited="2026-11-12T10:45:41.586642Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:45:41.586643Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EA%B3%A8%EB%B0%98%EA%B5%90%EC%A0%95%EB%B2%95%EA%B3%A8%EB%B0%98%20%EC%B8%A1%EA%B5%B4%204553.md" added="2026-11-12T10:45:55.206743Z" modified="2026-11-12T10:45:55.206748Z" visited="2026-11-12T10:45:55.206743Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:45:55.206745Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EC%B2%B4%ED%98%95%EA%B5%90%EC%A0%95%EB%B2%95%EB%B2%84%EC%84%AF%EC%A6%9D%ED%9B%84%EA%B5%B0%204608.md" added="2026-11-12T10:46:10.613744Z" modified="2026-11-12T10:46:10.613749Z" visited="2026-11-12T10:46:10.613745Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:46:10.613746Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EC%B2%B4%ED%98%95%EA%B5%90%EC%A0%95%EB%B2%95X%EB%8B%A4%EB%A6%AC,%EC%99%B8%EB%B0%98%EC%8A%AC%204619.md" added="2026-11-12T10:46:21.191643Z" modified="2026-11-12T10:46:21.191647Z" visited="2026-11-12T10:46:21.191644Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:46:21.191645Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EC%B2%B4%ED%98%95%EA%B5%90%EC%A0%95%EB%B2%95%EA%B3%A8%EB%B0%98%20%ED%9B%84%EB%B0%A9%EA%B2%BD%EC%82%AC%204629.md" added="2026-11-12T10:46:30.997444Z" modified="2026-11-12T10:46:30.997448Z" visited="2026-11-12T10:46:30.997445Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:46:30.997446Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EA%B3%A8%EB%B0%98%EA%B5%90%EC%A0%95%EB%B2%95%EA%B3%A8%EB%B0%98%20%EC%A0%84%EB%B0%A9%EA%B2%BD%EC%82%AC%204638.md" added="2026-11-12T10:46:39.574989Z" modified="2026-11-12T10:46:39.574993Z" visited="2026-11-12T10:46:39.574990Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:46:39.574991Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%9C%9C%EB%8B%A4%EB%A6%AC%20%EA%B5%90%EC%A0%95%ED%95%98%EA%B8%B0%20Back%20knee,%20%EB%B0%98%EC%9E%A5%EC%8A%AC%204648.md" added="2026-11-12T10:46:50.127637Z" modified="2026-11-12T10:46:50.127641Z" visited="2026-11-12T10:46:50.127638Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:46:50.127639Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EC%B2%B4%ED%98%95%EA%B5%90%EC%A0%95%EB%B2%95%EC%9A%94%EC%B6%94%20%EC%A0%84%EB%A7%8C%204659.md" added="2026-11-12T10:47:00.307558Z" modified="2026-11-12T10:47:00.307562Z" visited="2026-11-12T10:47:00.307559Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:47:00.307560Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EA%B3%A8%EB%B0%98%EA%B5%90%EC%A0%95%EB%B2%95%ED%9A%8C%EC%A0%84%EB%90%9C%20%EA%B3%A8%EB%B0%98%204708.md" added="2026-11-12T10:47:09.873391Z" modified="2026-11-12T10:47:09.873395Z" visited="2026-11-12T10:47:09.873392Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:47:09.873393Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EA%B1%B0%EB%B6%81%EB%AA%A9%20%EA%B5%90%EC%A0%95%EB%B2%95%204719.md" added="2026-11-12T10:47:21.643250Z" modified="2026-11-12T10:47:21.643254Z" visited="2026-11-12T10:47:21.643251Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:47:21.643252Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EC%B2%B4%ED%98%95%EA%B5%90%EC%A0%95%EB%B2%95%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%B0%B1%204728.md" added="2026-11-12T10:47:30.824480Z" modified="2026-11-12T10:47:30.824484Z" visited="2026-11-12T10:47:30.824480Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:47:30.824482Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EC%B2%B4%ED%98%95%EA%B5%90%EC%A0%95%EB%B2%95%ED%8E%B8%ED%8F%89%20%EB%93%B1%204739.md" added="2026-11-12T10:47:40.566062Z" modified="2026-11-12T10:47:40.566066Z" visited="2026-11-12T10:47:40.566063Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:47:40.566064Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/%ED%98%B8%EC%A3%BC%20%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C%EC%82%AC%EA%B0%80%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EB%8A%94%20%EC%B2%B4%ED%98%95%EA%B5%90%EC%A0%95%EB%B2%95%EB%9D%BC%EC%9A%B4%EB%93%9C%20%EC%88%84%EB%8D%94%204747.md" added="2026-11-12T10:47:48.698288Z" modified="2026-11-12T10:47:48.698293Z" visited="2026-11-12T10:47:48.698289Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-12T10:47:48.698290Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/O%EB%8B%A4%EB%A6%AC%20%EA%B5%90%EC%A0%95.md" added="2026-11-12T10:50:39.136691Z" modified="2026-11-12T10:53:34.335841Z" visited="2026-11-12T10:50:39.136691Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-12T10:53:34.335838Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/body/exercise/%EA%B3%A8%EB%B0%98%20%EC%A0%84%EB%B0%A9%20%EA%B2%BD%EC%82%AC.md" added="2026-11-12T10:51:23.054346Z" modified="2026-11-12T10:51:23.054353Z" visited="2026-11-12T10:51:23.054347Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-12T10:51:23.054348Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/X%EB%8B%A4%EB%A6%AC%20%EA%B5%90%EC%A0%95.md" added="2026-11-12T10:51:59.136597Z" modified="2026-11-12T10:51:59.136601Z" visited="2026-11-12T10:51:59.136598Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-12T10:51:59.136599Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/clipping/X%EB%8B%A4%EB%A6%AC,%EC%99%B8%EB%B0%98%EC%8A%AC%204619.md" added="2026-11-12T10:53:22.319347Z" modified="2026-11-12T10:53:22.319350Z" visited="2026-11-12T10:53:22.319347Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-12T10:53:22.319348Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/phone/Documents/001_lwh/50_inbox/clipping" added="2026-11-12T11:13:41.321601Z" modified="2026-11-12T11:13:41.329139Z" visited="2026-11-12T11:13:41.321602Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="com.microsoft.VSCode" exec="&apos;gio open %u&apos;" modified="2026-11-12T11:13:41.321606Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-12T11:13:41.329138Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/GIMP-3.2.8-x86_64.AppImage" added="2026-11-13T09:16:14.268721Z" modified="2026-11-13T09:16:14.268725Z" visited="2026-11-13T09:16:14.268722Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.appimage"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-13T09:16:14.268723Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/program_linux/GIMP-3.2.8-x86_64.AppImage" added="2026-11-13T09:17:08.047670Z" modified="2026-11-13T09:17:08.047674Z" visited="2026-11-13T09:17:08.047670Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.appimage"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-13T09:17:08.047672Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/Download_phone/Config/linux_firefox_ext/MarkDownload-export-2026-07-06.json" added="2026-11-13T09:22:43.791549Z" modified="2026-11-13T09:22:43.791553Z" visited="2026-11-13T09:22:43.791550Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/json"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-13T09:22:43.791551Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/ReText-7.1.0-x86_64.AppImage" added="2026-11-13T09:25:48.442935Z" modified="2026-11-13T09:25:48.442939Z" visited="2026-11-13T09:25:48.442936Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.appimage"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-13T09:25:48.442937Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/program_linux/ReText-7.1.0-x86_64.AppImage" added="2026-11-13T09:25:53.225728Z" modified="2026-11-13T09:25:53.225731Z" visited="2026-11-13T09:25:53.225728Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.appimage"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-13T09:25:53.225729Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/phil/comm/%EC%88%9C%EC%9D%91%20%ED%8C%A8%ED%84%B4%20%EB%8C%80%EC%9D%91.md" added="2026-11-13T09:26:18.441758Z" modified="2026-11-13T09:35:19.532177Z" visited="2026-11-13T09:26:18.441759Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-13T09:35:19.532174Z" count="4"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-13T09:31:44.486157Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/phil/comm/%EC%9A%B0%EC%9B%94%EA%B0%90%20%ED%8C%A8%ED%84%B4%20%EB%8C%80%EC%9D%91.md" added="2026-11-13T09:37:02.036817Z" modified="2026-11-13T09:37:15.449789Z" visited="2026-11-13T09:37:02.036817Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-13T09:37:15.449787Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/phil/comm/%EC%9D%B4%ED%83%80%EC%84%B1%EA%B3%BC%20%EC%9A%B0%ED%98%B8%EC%84%B1.md" added="2026-11-13T09:37:21.961332Z" modified="2026-11-13T09:38:08.572256Z" visited="2026-11-13T09:37:21.961333Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-13T09:37:25.832892Z" count="2"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-13T09:38:08.572253Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/phil/comm/%EC%9D%B8%EC%A7%80%20%EB%B6%88%ED%98%91%ED%99%94%EC%9D%8C%20%EC%9D%B4%EB%A1%A0.md" added="2026-11-13T09:38:17.687596Z" modified="2026-11-13T09:39:04.186921Z" visited="2026-11-13T09:38:17.687597Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-13T09:39:04.186919Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/phil/comm/%EC%9E%90%EA%B8%B0%EC%A3%BC%EC%9E%A5%ED%9B%88%EB%A0%A8.md" added="2026-11-13T09:39:08.203923Z" modified="2026-11-13T09:39:08.203926Z" visited="2026-11-13T09:39:08.203924Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-13T09:39:08.203924Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/body/exercise-done/%ED%97%88%EB%A6%AC%20%ED%9A%8C%EB%B3%B5%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%B9%AD%20-%20%EC%9C%A0%ED%8A%9C%EB%B8%8C.md" added="2026-11-14T05:59:51.637894Z" modified="2026-11-14T05:59:51.637898Z" visited="2026-11-14T05:59:51.637895Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-14T05:59:51.637896Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2025-09-25_%EC%98%A4%EC%A0%84_9.25.21.png" added="2026-11-16T20:13:00.688464Z" modified="2026-11-16T20:13:00.688470Z" visited="2026-11-16T20:13:00.688465Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T20:13:00.688468Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%EC%B2%9C%EC%95%88%EA%B0%80%EA%B2%8C/%EC%B2%9C%EC%95%88%20%EB%B0%B1%EC%84%9D%20%EC%97%B4%EC%87%A0%20%EB%8F%84%EC%9E%A5%20%EA%B5%AC%EB%91%90.jpg" added="2026-11-16T21:13:12.595094Z" modified="2026-11-16T21:24:20.130424Z" visited="2026-11-16T21:13:12.595095Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:13:12.595095Z" count="1"/>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:24:20.130422Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%EC%B2%9C%EC%95%88%EA%B0%80%EA%B2%8C/%EC%97%94%EC%A0%A4%EB%A6%AC%EB%84%88%EC%8A%A4_%EC%B2%9C%EC%95%88_IMG_20261017_125225.jpg" added="2026-11-16T21:23:51.380655Z" modified="2026-11-16T21:24:16.997870Z" visited="2026-11-16T21:23:51.380656Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:24:16.997869Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/0bff4d03a707af138d09ef861f77f7f6_MD5.webp" added="2026-11-16T21:24:30.273092Z" modified="2026-11-16T21:25:41.959460Z" visited="2026-11-16T21:24:30.273094Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:24:30.273094Z" count="1"/>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:25:41.959458Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1a4f119b85cf12a01b5589ef1471aea8_MD5.webp" added="2026-11-16T21:25:45.066854Z" modified="2026-11-16T21:27:01.510484Z" visited="2026-11-16T21:25:45.066854Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:01.510483Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/01a9ad0ba53bf483fdf675eea4fd9b55_MD5.webp" added="2026-11-16T21:26:25.231821Z" modified="2026-11-16T21:27:02.044199Z" visited="2026-11-16T21:26:25.231821Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:02.044197Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1a2cfc51183dea350cf2881985dfa189_MD5.png" added="2026-11-16T21:26:26.105482Z" modified="2026-11-16T21:37:08.897223Z" visited="2026-11-16T21:26:26.105483Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:01.217247Z" count="4"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:37:08.897221Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/0fc2d06527f46af48bbee31ff25c2e4f_MD5.webp" added="2026-11-16T21:26:26.305916Z" modified="2026-11-16T21:36:01.485676Z" visited="2026-11-16T21:26:26.305917Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:00.811542Z" count="3"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:36:01.485671Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/0fb79e28ca8a86cd25fb78ac6c683acb_MD5.webp" added="2026-11-16T21:26:45.512849Z" modified="2026-11-16T21:33:00.677559Z" visited="2026-11-16T21:26:45.512851Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:26:45.512853Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:33:00.677556Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1b0c412b668bf2e31ad6e7a33a25b25e_MD5.webp" added="2026-11-16T21:27:02.541596Z" modified="2026-11-16T21:27:02.541599Z" visited="2026-11-16T21:27:02.541596Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:02.541598Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1bb8585018cf2c679f5e0f6402e4cab7_MD5.webp" added="2026-11-16T21:27:02.963506Z" modified="2026-11-16T21:27:02.963511Z" visited="2026-11-16T21:27:02.963507Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:02.963509Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1c89dac3ecc1e57399bd52f24da49480_MD5.webp" added="2026-11-16T21:27:03.286563Z" modified="2026-11-16T21:27:03.286566Z" visited="2026-11-16T21:27:03.286563Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:03.286565Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1ec5c732857f4466b027360a57585935_MD5.webp" added="2026-11-16T21:27:03.781098Z" modified="2026-11-16T21:27:03.781103Z" visited="2026-11-16T21:27:03.781099Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:03.781101Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1eefa5f0a3dae04227cf8f921efee90a_MD5.webp" added="2026-11-16T21:27:04.061349Z" modified="2026-11-16T21:27:04.061352Z" visited="2026-11-16T21:27:04.061349Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:04.061351Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1%EC%9E%90%EC%84%B82_20261101_111123.webp" added="2026-11-16T21:27:04.558399Z" modified="2026-11-16T21:27:04.558401Z" visited="2026-11-16T21:27:04.558399Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:04.558400Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/1%EC%9E%90%EC%84%B8_20261101_110842.webp" added="2026-11-16T21:27:04.864665Z" modified="2026-11-16T21:35:23.503034Z" visited="2026-11-16T21:27:04.864666Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:04.864667Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:35:23.503031Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2NRfyJfAIciTE-mN4WZqruqbUuc52ZCAc4N8RPqPV4iwLzFEdHKOhUrXZnMY7QU7TB00pz0UuO_zicgvAEm9mg.webp" added="2026-11-16T21:27:05.327363Z" modified="2026-11-16T21:27:05.327367Z" visited="2026-11-16T21:27:05.327364Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:05.327365Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2ae4df0d64b7156f7e93d8c95948d104_MD5.webp" added="2026-11-16T21:27:05.554918Z" modified="2026-11-16T21:27:05.554922Z" visited="2026-11-16T21:27:05.554919Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:05.554921Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2b4ea05c4debb656a073e3d9944d3c59_MD5.webp" added="2026-11-16T21:27:05.756679Z" modified="2026-11-16T21:27:05.756683Z" visited="2026-11-16T21:27:05.756679Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:05.756681Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2b5f1783076e3c40bc4ebcf7286401cc_MD5.webp" added="2026-11-16T21:27:06.070899Z" modified="2026-11-16T21:27:06.070912Z" visited="2026-11-16T21:27:06.070902Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:06.070909Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2b846dbb3499309ff3bf1603afcf13b4_MD5.webp" added="2026-11-16T21:27:06.275322Z" modified="2026-11-16T21:27:06.275328Z" visited="2026-11-16T21:27:06.275323Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:06.275326Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2c6260680d513ffacc957d39f6bfb4b2_MD5.png" added="2026-11-16T21:27:06.494602Z" modified="2026-11-16T21:27:06.494608Z" visited="2026-11-16T21:27:06.494603Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:06.494605Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2ce8dee22eb3346fc1fe1f57b63219bb_MD5.webp" added="2026-11-16T21:27:07.070775Z" modified="2026-11-16T21:27:07.070778Z" visited="2026-11-16T21:27:07.070775Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:07.070777Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/02d0cd677b5851fce000bae8c917b505_MD5.webp" added="2026-11-16T21:27:07.558313Z" modified="2026-11-16T21:27:07.558316Z" visited="2026-11-16T21:27:07.558313Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:07.558314Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2epspphttsub_20260926214810.png" added="2026-11-16T21:27:07.999021Z" modified="2026-11-16T21:27:07.999027Z" visited="2026-11-16T21:27:07.999021Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:07.999024Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2fvnun6shptn_20261117051228.png" added="2026-11-16T21:27:08.318415Z" modified="2026-11-16T21:27:08.318420Z" visited="2026-11-16T21:27:08.318415Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:08.318418Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2n5tw8xbadv3_20261115214311.png" added="2026-11-16T21:27:08.936596Z" modified="2026-11-16T21:27:08.936602Z" visited="2026-11-16T21:27:08.936596Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:08.936599Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2rk5xkmwe7y5_20260926214752.jpg" added="2026-11-16T21:27:09.193965Z" modified="2026-11-16T21:27:09.193968Z" visited="2026-11-16T21:27:09.193965Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:09.193967Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2s73sr3mxk8y_20260926214819.jpg" added="2026-11-16T21:27:09.337985Z" modified="2026-11-16T21:27:09.337990Z" visited="2026-11-16T21:27:09.337986Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:09.337989Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2sgt74mnecca_20260926214819.jpg" added="2026-11-16T21:27:17.310258Z" modified="2026-11-16T21:38:44.268167Z" visited="2026-11-16T21:27:17.310259Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:17.310262Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:38:44.268157Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2tvxep8wbfe9_20260926214814.png" added="2026-11-16T21:27:17.914305Z" modified="2026-11-16T21:27:17.914308Z" visited="2026-11-16T21:27:17.914306Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:17.914307Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2tvxvn2hc93w_20260926214810.png" added="2026-11-16T21:27:18.462362Z" modified="2026-11-16T21:27:18.462366Z" visited="2026-11-16T21:27:18.462362Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:27:18.462364Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2u5nmh83g8k8_20260926214818.png" added="2026-11-16T21:28:04.925887Z" modified="2026-11-16T21:28:04.925892Z" visited="2026-11-16T21:28:04.925888Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:04.925890Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2unvwau99s65_20260926214815.png" added="2026-11-16T21:28:05.140066Z" modified="2026-11-16T21:38:48.184379Z" visited="2026-11-16T21:28:05.140067Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:05.140068Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:38:48.184368Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2v67ac27cnx2_20260926214818.jpeg" added="2026-11-16T21:28:05.591991Z" modified="2026-11-16T21:28:05.591994Z" visited="2026-11-16T21:28:05.591991Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:05.591993Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2xnxw53avxtf_20260926214812.png" added="2026-11-16T21:28:05.804401Z" modified="2026-11-16T21:28:05.804407Z" visited="2026-11-16T21:28:05.804402Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:05.804404Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2%EC%88%98%EB%A9%B42_20261101_111540.webp" added="2026-11-16T21:28:06.031348Z" modified="2026-11-16T21:28:06.031353Z" visited="2026-11-16T21:28:06.031349Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:06.031351Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/2%EC%88%98%EB%A9%B4_20261101_111346.webp" added="2026-11-16T21:28:06.634870Z" modified="2026-11-16T21:28:38.351649Z" visited="2026-11-16T21:28:06.634871Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:38.351647Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3bf4dbb455bf49836d8de7da9ec66723_MD5.webp" added="2026-11-16T21:28:07.540107Z" modified="2026-11-16T21:28:37.684994Z" visited="2026-11-16T21:28:07.540107Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:37.684992Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3c0ad8cabe3733e793f1f76e035b6085_MD5.webp" added="2026-11-16T21:28:08.130240Z" modified="2026-11-16T21:28:37.420225Z" visited="2026-11-16T21:28:08.130240Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:37.420224Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3cdyukhe93ty_20260926214814.png" added="2026-11-16T21:28:24.044942Z" modified="2026-11-16T21:28:37.050921Z" visited="2026-11-16T21:28:24.044943Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:37.050919Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3d0f55580ef54eff4179a8c3dc90b6fd_MD5.webp" added="2026-11-16T21:28:24.239093Z" modified="2026-11-16T21:28:36.672999Z" visited="2026-11-16T21:28:24.239094Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:36.672997Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3e9e6a7c3c82ce9738824de7e03c4035_MD5.webp" added="2026-11-16T21:28:24.436253Z" modified="2026-11-16T21:28:36.207098Z" visited="2026-11-16T21:28:24.436253Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:36.207097Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3evhmbenvxms_20260926214757.png" added="2026-11-16T21:28:24.621516Z" modified="2026-11-16T21:28:35.690913Z" visited="2026-11-16T21:28:24.621517Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:35.690912Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3f5a8bdcfbdc957e5bf4f33f28f0eb3d_MD5.webp" added="2026-11-16T21:28:24.826584Z" modified="2026-11-16T21:28:35.436289Z" visited="2026-11-16T21:28:24.826585Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:35.436288Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3f76neuf4wpa_20260926214814.png" added="2026-11-16T21:28:25.017502Z" modified="2026-11-16T21:28:34.942713Z" visited="2026-11-16T21:28:25.017503Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:34.942711Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3hbahmradr4b_20260926214817.png" added="2026-11-16T21:28:25.207486Z" modified="2026-11-16T21:39:08.417972Z" visited="2026-11-16T21:28:25.207486Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:34.763447Z" count="2"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:39:08.417965Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3p7vxw2pr6nv_20260926214819.jpg" added="2026-11-16T21:28:25.404901Z" modified="2026-11-16T21:28:34.533309Z" visited="2026-11-16T21:28:25.404902Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:34.533306Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3ra844aabp48_20260926214811.png" added="2026-11-16T21:28:25.635245Z" modified="2026-11-16T21:39:04.634363Z" visited="2026-11-16T21:28:25.635245Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:34.225499Z" count="2"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:39:04.634355Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3vt4cdh6nr4t_20260926214813.png" added="2026-11-16T21:28:25.812601Z" modified="2026-11-16T21:28:34.009115Z" visited="2026-11-16T21:28:25.812601Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:34.009114Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3vw8mk3g32a8_20261114222923.jpeg" added="2026-11-16T21:28:25.997892Z" modified="2026-11-16T21:28:33.786576Z" visited="2026-11-16T21:28:25.997892Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:33.786574Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3xtg4ag7s3y7_20260926214818.jpg" added="2026-11-16T21:28:26.208691Z" modified="2026-11-16T21:28:33.572537Z" visited="2026-11-16T21:28:26.208692Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:33.572536Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3%EC%8B%9D%EC%8A%B5%EA%B4%802_20261101_112221.webp" added="2026-11-16T21:28:26.453690Z" modified="2026-11-16T21:39:00.383687Z" visited="2026-11-16T21:28:26.453690Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:33.412526Z" count="2"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:39:00.383682Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3%EC%8B%9D%EC%8A%B5%EA%B4%803_20261101_112353.webp" added="2026-11-16T21:28:26.668801Z" modified="2026-11-16T21:28:33.141393Z" visited="2026-11-16T21:28:26.668801Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:33.141391Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3%EC%8B%9D%EC%8A%B5%EA%B4%804_20261101_112536.webp" added="2026-11-16T21:28:26.864353Z" modified="2026-11-16T21:28:32.939666Z" visited="2026-11-16T21:28:26.864354Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:32.939665Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/3%EC%8B%9D%EC%8A%B5%EA%B4%80_20261101_111950.webp" added="2026-11-16T21:28:27.080394Z" modified="2026-11-16T21:28:32.748123Z" visited="2026-11-16T21:28:27.080395Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:32.748122Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4a7d6uhmvfkx_20260926214809.jpeg" added="2026-11-16T21:28:27.249427Z" modified="2026-11-16T21:28:32.259097Z" visited="2026-11-16T21:28:27.249428Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:32.259096Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4a923961860979bc026db59f5a4b51a1_MD5.png" added="2026-11-16T21:28:27.473449Z" modified="2026-11-16T21:28:31.992784Z" visited="2026-11-16T21:28:27.473449Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:31.992783Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4aa6c32d51e35326b0f6bdb8fed5cdfc_MD5.webp" added="2026-11-16T21:28:27.664556Z" modified="2026-11-16T21:28:31.767764Z" visited="2026-11-16T21:28:27.664557Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:31.767763Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4aadmw9mgy3s_20260926214816.png" added="2026-11-16T21:28:27.893689Z" modified="2026-11-16T21:28:31.577263Z" visited="2026-11-16T21:28:27.893689Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:31.577262Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4cb8af60700fd6c11e5d6efefa1bb832_MD5.webp" added="2026-11-16T21:28:28.113677Z" modified="2026-11-16T21:28:31.368567Z" visited="2026-11-16T21:28:28.113677Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:31.368565Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4e0c24efcd45242740628973e65676d1_MD5.webp" added="2026-11-16T21:28:28.320995Z" modified="2026-11-16T21:28:31.168337Z" visited="2026-11-16T21:28:28.320995Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:31.168336Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4ean56ncex9u_20260926214810.png" added="2026-11-16T21:28:28.545625Z" modified="2026-11-16T21:28:30.997401Z" visited="2026-11-16T21:28:28.545625Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:30.997398Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4evycurkkk7n_20260926214744.jpg" added="2026-11-16T21:28:28.739781Z" modified="2026-11-16T21:28:30.780606Z" visited="2026-11-16T21:28:28.739782Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:30.780605Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4f3yfg5upv9t_20260926214817.png" added="2026-11-16T21:28:28.956882Z" modified="2026-11-16T21:28:30.592277Z" visited="2026-11-16T21:28:28.956883Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:30.592276Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4fttm666vsre_20260926214820.webp" added="2026-11-16T21:28:29.153630Z" modified="2026-11-16T21:28:30.383197Z" visited="2026-11-16T21:28:29.153630Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:30.383195Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/4h563bbwr48t_20261115214306.jpg" added="2026-11-16T21:28:29.353749Z" modified="2026-11-16T21:28:29.353752Z" visited="2026-11-16T21:28:29.353750Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:28:29.353751Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/0c0004b33b8dd250e763e34015150642_MD5.png" added="2026-11-16T21:29:27.469863Z" modified="2026-11-16T21:30:18.822784Z" visited="2026-11-16T21:29:27.469864Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T21:29:27.469865Z" count="1"/>
+          <bookmark:application name="Eye of MATE Image Viewer" exec="&apos;eom %u&apos;" modified="2026-11-16T21:30:18.822783Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/0d329769b868b921a33e31b1c3af7a70_MD5.webp" added="2026-11-16T21:36:45.219892Z" modified="2026-11-16T21:38:38.717652Z" visited="2026-11-16T21:36:45.219892Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:38:38.717642Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/0f5261289ef4b528468d487bed73ce88_MD5.webp" added="2026-11-16T21:36:49.034791Z" modified="2026-11-16T21:36:49.034795Z" visited="2026-11-16T21:36:49.034792Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:36:49.034793Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/5a52dw3e88mx_20260926214813.png" added="2026-11-16T21:44:15.348599Z" modified="2026-11-16T21:44:15.348602Z" visited="2026-11-16T21:44:15.348599Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:44:15.348600Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/5db7bfcb4bd1afcae0b8f640a32fd169_MD5.webp" added="2026-11-16T21:44:19.582636Z" modified="2026-11-16T21:44:19.582638Z" visited="2026-11-16T21:44:19.582636Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T21:44:19.582637Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3079_explain/%EB%B6%88%EC%95%88.png" added="2026-11-16T21:56:31.904471Z" modified="2026-11-16T21:56:31.904474Z" visited="2026-11-16T21:56:31.904471Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T21:56:31.904472Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3079_explain/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8%EC%9D%84%20%EC%82%AC%EC%9A%A9%ED%95%9C%EB%8B%A4%EB%8A%94%EA%B1%B4%201.webp" added="2026-11-16T21:56:48.854873Z" modified="2026-11-16T21:56:48.854877Z" visited="2026-11-16T21:56:48.854873Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/webp"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T21:56:48.854875Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/f6frmgcrgtf6_20260927075702.avif" added="2026-11-16T22:03:15.651516Z" modified="2026-11-16T22:03:15.651519Z" visited="2026-11-16T22:03:15.651516Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/avif"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T22:03:15.651517Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/dead_bug_core_series_A___yoga.png" added="2026-11-16T22:03:39.622022Z" modified="2026-11-16T22:04:18.661908Z" visited="2026-11-16T22:03:39.622023Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T22:04:18.661907Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/ddw9fy4m7e56_20260926214808.jpg" added="2026-11-16T22:05:01.141641Z" modified="2026-11-16T22:07:56.569152Z" visited="2026-11-16T22:05:01.141642Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T22:07:56.569150Z" count="2"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-16T22:05:29.594609Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/dermatology_1_02.jpg" added="2026-11-16T22:08:09.842030Z" modified="2026-11-16T22:08:09.842035Z" visited="2026-11-16T22:08:09.842030Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T22:08:09.842032Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/%ED%9E%A3001_lwh/cfxk72a7ywnm_20260926214757.png" added="2026-11-16T22:09:28.757161Z" modified="2026-11-16T22:09:28.757164Z" visited="2026-11-16T22:09:28.757162Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-11-16T22:09:28.757163Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/tokiDownloader" added="2026-11-19T17:42:06.417636Z" modified="2026-11-19T17:42:06.424072Z" visited="2026-11-19T17:42:06.417638Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="com.microsoft.VSCode" exec="&apos;gio open %u&apos;" modified="2026-11-19T17:42:06.417639Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-19T17:42:06.424070Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/102_%EC%95%84%EB%B2%84%EC%A7%80" added="2026-11-22T05:01:11.547063Z" modified="2026-11-22T05:01:11.553023Z" visited="2026-11-22T05:01:11.547064Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="md.obsidian.Obsidian" exec="&apos;gio open %u&apos;" modified="2026-11-22T05:01:11.547065Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-22T05:01:11.553022Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Desktop/11/103_%EC%95%84%EB%B2%84%EC%A7%80_%ED%9C%B4%EB%8C%80%ED%8F%B0.zip" added="2026-11-22T05:06:45.090974Z" modified="2026-11-22T05:06:45.097805Z" visited="2026-11-22T05:06:45.090975Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-22T05:06:45.097804Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/101_lwh_data/%EC%A6%9D%EB%AA%85%EC%84%9C/%EA%B0%9C%EC%9D%B8/%EC%9D%B4%EC%9B%90%ED%98%B8_%EB%8F%99%EC%83%9D%EC%A3%BC%EC%86%8C_261122.docx" added="2026-11-22T06:27:01.394396Z" modified="2026-11-22T07:06:06.035341Z" visited="2026-11-22T06:27:01.394396Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-22T07:06:06.035339Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/io.github.amit9838.mousam.flatpakref" added="2026-11-23T14:13:02.618037Z" modified="2026-11-23T14:13:02.618041Z" visited="2026-11-23T14:13:02.618038Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.flatpak.ref"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-23T14:13:02.618039Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Desktop/bin/vv_print_dupl.sh" added="2026-11-23T14:16:49.384532Z" modified="2026-11-23T14:17:47.896964Z" visited="2026-11-23T14:16:49.384533Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 43:18;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-23T14:17:47.896961Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Desktop/bin/log/clamav.log" added="2026-11-23T14:27:31.723897Z" modified="2026-11-23T14:28:00.868895Z" visited="2026-11-23T14:27:31.723898Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 4:8;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-23T14:28:00.868892Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/phone/Pictures/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2026-11-24_20-31-39.png" added="2026-11-24T11:31:56.011436Z" modified="2026-11-24T11:31:56.011440Z" visited="2026-11-24T11:31:56.011436Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="xfce4-screenshooter" exec="&apos;xfce4-screenshooter %u&apos;" modified="2026-11-24T11:31:56.011438Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/101_lwh_data/%EC%A6%9D%EB%AA%85%EC%84%9C/%EA%B0%9C%EC%9D%B8/%EC%9D%B4%EC%9B%90%ED%98%B8_%EA%B3%BC%EC%9E%A5%EB%8B%98%EC%A3%BC%EC%86%8C_261122.docx" added="2026-11-24T11:47:07.788261Z" modified="2026-11-24T11:47:07.788264Z" visited="2026-11-24T11:47:07.788261Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-24T11:47:07.788262Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/program_windows/MS%20%EC%98%A4%ED%94%BC%EC%8A%A4%202010.zip" added="2026-11-24T12:14:33.781241Z" modified="2026-11-25T04:41:26.632595Z" visited="2026-11-24T12:14:33.781241Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Engrampa" exec="&apos;engrampa&apos;" modified="2026-11-25T04:41:26.632593Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/program_windows/%ED%95%9C%EC%BB%B4%EC%98%A4%ED%94%BC%EC%8A%A4%202018.zip" added="2026-11-24T12:14:33.784452Z" modified="2026-11-24T12:14:33.820709Z" visited="2026-11-24T12:14:33.784453Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Engrampa" exec="&apos;engrampa&apos;" modified="2026-11-24T12:14:33.820706Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/MS%20Office%202013~2024%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%20%ED%86%B5%ED%95%A9%ED%8C%90(16.0.20131.20154)%20(Updated%20July%202026)%20KO-KR.torrent" added="2026-11-24T12:19:34.598558Z" modified="2026-11-24T12:19:34.598561Z" visited="2026-11-24T12:19:34.598558Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-bittorrent"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-24T12:19:34.598560Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/iso/Win10_21H2_Korean_x64_TEST.qcow2" added="2026-11-24T12:20:58.930558Z" modified="2026-11-24T12:20:58.930562Z" visited="2026-11-24T12:20:58.930559Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-qemu-disk"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-24T12:20:58.930560Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/program_windows" added="2026-11-25T04:41:06.520414Z" modified="2026-11-25T04:41:38.083377Z" visited="2026-11-25T04:41:06.520414Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="Engrampa" exec="&apos;engrampa %u&apos;" modified="2026-11-25T04:41:38.083375Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/program_windows/Hangeul%202010.zip" added="2026-11-25T04:41:53.073675Z" modified="2026-11-25T04:41:53.097961Z" visited="2026-11-25T04:41:53.073676Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Engrampa" exec="&apos;engrampa&apos;" modified="2026-11-25T04:41:53.097960Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/program_windows/win10_RFIDcopier.zip" added="2026-11-25T05:04:11.326588Z" modified="2026-11-25T05:04:11.350310Z" visited="2026-11-25T05:04:11.326589Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Engrampa" exec="&apos;engrampa&apos;" modified="2026-11-25T05:04:11.350309Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/111.csv" added="2026-11-25T10:58:07.931925Z" modified="2026-11-25T11:15:45.437707Z" visited="2026-11-25T10:58:07.931926Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/csv"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-25T11:15:45.437706Z" count="6"/>
+          <bookmark:application name="org.keepassxc.KeePassXC" exec="&apos;gio open %u&apos;" modified="2026-11-25T11:15:45.431796Z" count="4"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-25T11:08:40.012789Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/Download_phone/Config/lwh.kdbx" added="2026-11-25T11:03:03.414620Z" modified="2026-11-25T11:03:03.420730Z" visited="2026-11-25T11:03:03.414620Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-keepass2"/>
+        <bookmark:applications>
+          <bookmark:application name="org.keepassxc.KeePassXC" exec="&apos;gio open %u&apos;" modified="2026-11-25T11:03:03.414621Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-25T11:03:03.420729Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/phone/Documents/101_lwh_data/.ssh/id_ed25519" added="2026-11-25T11:52:01.549168Z" modified="2026-11-25T23:04:55.497939Z" visited="2026-11-25T11:52:01.549169Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="org.keepassxc.KeePassXC" exec="&apos;gio open %u&apos;" modified="2026-11-25T23:04:55.491955Z" count="4"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-25T23:04:55.497938Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/101_lwh_data/%EC%A3%BC%EA%B1%B0/LH_%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80_%EC%B2%9C%EC%95%88%EB%B0%B1%EC%84%9D_261122/%EC%B2%9C%EC%95%88%EB%B0%B1%EC%84%9D3_%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%98%88%EB%B9%84%EC%9E%85%EC%A3%BC%EC%9E%90%ED%91%9C%EC%A4%80%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0%EB%AC%B8(2026.11.16).pdf" added="2026-11-25T23:36:56.277379Z" modified="2026-11-26T01:13:13.251678Z" visited="2026-11-25T23:36:56.277380Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T01:13:13.251676Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/lwh_ju_261126.pdf" added="2026-11-25T23:43:01.880774Z" modified="2026-11-25T23:43:02.130825Z" visited="2026-11-25T23:43:01.880775Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;gio open %u&apos;" modified="2026-11-25T23:43:02.130823Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/PtFmyrltCertAc.ozr%20-%20print.pdf" added="2026-11-25T23:46:03.990522Z" modified="2026-11-25T23:46:04.240607Z" visited="2026-11-25T23:46:03.990523Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;gio open %u&apos;" modified="2026-11-25T23:46:04.240604Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%EC%9D%B4%EC%9B%90%ED%98%B8_%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%93%B1%EB%B3%B8%EC%83%81%EC%84%B8_261126.pdf" added="2026-11-25T23:46:28.390390Z" modified="2026-11-25T23:46:28.390393Z" visited="2026-11-25T23:46:28.390391Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-25T23:46:28.390391Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%EC%9D%B4%EC%9B%90%ED%98%B8_%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%EC%83%81%EC%84%B8_261126.pdf" added="2026-11-25T23:46:39.207373Z" modified="2026-11-25T23:46:39.207376Z" visited="2026-11-25T23:46:39.207374Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-25T23:46:39.207374Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/Secure%20document%20(2D%20Barcode)%20-%20print.pdf" added="2026-11-26T00:42:53.993296Z" modified="2026-11-26T00:42:54.243380Z" visited="2026-11-26T00:42:53.993296Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;gio open %u&apos;" modified="2026-11-26T00:42:54.243377Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/101_lwh_data/%EA%B0%9C%EC%9D%B8/%EC%A6%9D%EB%AA%85%EC%84%9C/%EC%9D%B4%EC%9B%90%ED%98%B8_%EC%B2%AD%EC%95%BD%EC%88%9C%EC%9C%84%ED%99%95%EC%9D%B8%EC%84%9C_261126.pdf" added="2026-11-26T00:44:43.566801Z" modified="2026-11-26T00:44:43.566805Z" visited="2026-11-26T00:44:43.566801Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T00:44:43.566802Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/.config/gtk-3.0/gtk.css" added="2026-11-26T00:58:52.859129Z" modified="2026-11-26T01:01:40.745091Z" visited="2026-11-26T00:58:52.859130Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 64:13;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-26T01:01:40.745088Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/101_lwh_data/%EA%B0%9C%EC%9D%B8/%EC%A6%9D%EB%AA%85%EC%84%9C/%EC%9D%B4%EC%9B%90%ED%98%B8_%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%93%B1%EB%B3%B8%EC%83%81%EC%84%B8_261126.pdf" added="2026-11-26T01:04:09.738896Z" modified="2026-11-26T01:04:09.738900Z" visited="2026-11-26T01:04:09.738896Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T01:04:09.738897Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%EC%B2%AD%EC%95%BD%EC%8B%A0%EC%B2%AD%EC%84%9C%20%EC%A0%91%EC%88%98%EC%A6%9D.pdf" added="2026-11-26T01:11:46.619796Z" modified="2026-11-26T01:11:46.619799Z" visited="2026-11-26T01:11:46.619796Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-26T01:11:46.619798Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%EC%B2%AD%EC%95%BD%EC%8B%A0%EC%B2%AD%EC%84%9C%20%EC%A0%91%EC%88%98%EC%A6%9D-1.pdf" added="2026-11-26T01:12:15.172848Z" modified="2026-11-26T01:12:15.172853Z" visited="2026-11-26T01:12:15.172849Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-26T01:12:15.172851Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%EC%B2%9C%EC%95%88%EB%B0%B1%EC%84%9D_%EC%B2%AD%EC%95%BD%EC%8B%A0%EC%B2%AD%EC%84%9C%20%EC%A0%91%EC%88%98%EC%A6%9D(%EC%A3%BC%EB%AF%BC%EB%B2%88%ED%98%B8%EC%95%9E%EC%9E%90%EB%A6%AC6%EC%9E%90%EB%A6%AC).pdf" added="2026-11-26T01:12:50.853051Z" modified="2026-11-26T01:12:50.853054Z" visited="2026-11-26T01:12:50.853052Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T01:12:50.853052Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/%EB%B0%94%EB%B2%A8%20%EB%B0%B1%EC%8A%A4%EC%BF%BC%ED%8A%B8.md" added="2026-11-26T19:45:30.147022Z" modified="2026-11-26T19:45:30.147024Z" visited="2026-11-26T19:45:30.147023Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T19:45:30.147023Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git" added="2026-11-26T19:47:07.563507Z" modified="2026-11-26T19:47:07.572373Z" visited="2026-11-26T19:47:07.563507Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="com.microsoft.VSCode" exec="&apos;gio open %u&apos;" modified="2026-11-26T19:47:07.563509Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-26T19:47:07.572370Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/a_list.txt" added="2026-11-26T19:52:25.926808Z" modified="2026-11-26T19:52:50.147737Z" visited="2026-11-26T19:52:25.926809Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 1:11;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="마우스패드" exec="&apos;mousepad %u&apos;" modified="2026-11-26T19:52:25.926809Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-26T19:52:50.147735Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/a_list.py" added="2026-11-26T19:54:15.267339Z" modified="2026-11-26T19:59:26.848602Z" visited="2026-11-26T19:54:15.267340Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 3:16;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-26T19:54:15.274132Z" count="2"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-26T19:59:26.848601Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/burnfit_crawler.py" added="2026-11-26T19:54:43.871942Z" modified="2026-11-26T20:52:53.762190Z" visited="2026-11-26T19:54:43.871942Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 21:47;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-26T20:52:53.762188Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/out/%EB%A3%A8%EB%A7%88%EB%8B%88%EC%95%88%20%EB%8D%B0%EB%93%9C%EB%A6%AC%ED%94%84%ED%8A%B8.md" added="2026-11-26T20:00:57.099493Z" modified="2026-11-26T20:00:57.099500Z" visited="2026-11-26T20:00:57.099495Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T20:00:57.099496Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/out/%EC%A4%91%EB%9F%89%20%EC%8A%A4%ED%85%9D%EC%97%85.md" added="2026-11-26T20:01:39.883770Z" modified="2026-11-26T20:01:39.883775Z" visited="2026-11-26T20:01:39.883771Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T20:01:39.883772Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/img/GOBLET_SQT.gif" added="2026-11-26T20:02:28.632350Z" modified="2026-11-26T20:02:37.063786Z" visited="2026-11-26T20:02:28.632350Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/gif"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-11-26T20:02:37.063785Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/burnfit_crawl_all.py" added="2026-11-26T20:20:32.067526Z" modified="2026-11-26T20:53:16.426118Z" visited="2026-11-26T20:20:32.067526Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-python"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-26T20:53:16.426113Z" count="3"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-11-26T20:52:51.572817Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh" added="2026-11-26T20:30:17.138101Z" modified="2026-11-26T21:29:23.777074Z" visited="2026-11-26T20:30:17.138102Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="com.microsoft.VSCode" exec="&apos;gio open %u&apos;" modified="2026-11-26T21:29:23.768219Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-11-26T21:29:23.777072Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/CLIMB_STAIRS.gif" added="2026-11-26T20:34:42.558235Z" modified="2026-11-26T20:34:42.558239Z" visited="2026-11-26T20:34:42.558236Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/gif"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-11-26T20:34:42.558237Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/git/crawl_burnfit/Y%20%EB%A0%88%EC%9D%B4%EC%A6%88.md" added="2026-11-26T20:44:01.315333Z" modified="2026-11-26T20:51:15.968071Z" visited="2026-11-26T20:44:01.315334Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;thunar %u&apos;" modified="2026-11-26T20:51:15.968070Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/1201_1649" added="2026-12-01T07:53:42.217117Z" modified="2026-12-01T07:53:42.223240Z" visited="2026-12-01T07:53:42.217117Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-12-01T07:53:42.223236Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/phone/HOP-linux-x64.AppImage" added="2026-12-01T08:18:40.805231Z" modified="2026-12-01T08:18:40.805235Z" visited="2026-12-01T08:18:40.805231Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/vnd.appimage"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-12-01T08:18:40.805233Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%5BKorean%20(auto-generated)%5D%20%EC%82%BC%EA%B5%AD%EC%A7%80%EB%B3%B4%EB%8B%A4%20%EC%9E%AC%EB%B0%8C%EB%8A%94%EB%8D%B0%E2%80%A6%20%ED%95%AD%EC%9A%B0%EC%99%80%20%EC%9C%A0%EB%B0%A9%EC%9D%98%20%EC%B4%88%ED%95%9C%EC%A0%84%EC%9F%81%2060%EB%B6%84%F0%9F%93%96%20%EC%9D%B4%20%EC%98%81%EC%83%81%20%EB%B3%B4%EB%A9%B4%20%EC%82%AC%EC%9E%90%EC%84%B1%EC%96%B4%20%EA%B3%A0%EC%88%98%20%EB%90%A8%20%5BDownSub.com%5D.txt" added="2026-12-08T05:36:48.311948Z" modified="2026-12-08T05:37:12.788105Z" visited="2026-12-08T05:36:48.311948Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-12-08T05:36:48.311949Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-12-08T05:37:12.788103Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%EC%B4%88%ED%95%9C%EC%A7%80_%ED%95%AD%EC%9A%B0%EC%99%80_%EC%9C%A0%EB%B0%A9.md" added="2026-12-08T05:40:16.105755Z" modified="2026-12-08T05:40:16.105758Z" visited="2026-12-08T05:40:16.105755Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-12-08T05:40:16.105756Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/study/history/%EC%A4%91%20b1%20-%20%EC%B4%88%ED%95%9C%EC%A7%80_%ED%95%AD%EC%9A%B0%EC%99%80_%EC%9C%A0%EB%B0%A9.md" added="2026-12-08T05:40:58.919069Z" modified="2026-12-08T05:49:59.921914Z" visited="2026-12-08T05:40:58.919070Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-12-08T05:49:59.921913Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%5BKorean%20(auto-generated)%5D%20%EC%A1%B0%EC%84%A0%EC%97%90%EC%84%9C%20%EC%A4%91%EA%B5%AD%EC%82%AC%20%EC%B5%9C%EC%95%85%EC%9D%98%20%EC%95%94%EA%B5%B0%EC%9D%84%20%EC%A0%9C%EC%82%AC%EC%A7%80%EB%82%B8%20%EC%82%AC%EC%97%B0%20%5BDownSub.com%5D.txt" added="2026-12-08T05:43:40.110766Z" modified="2026-12-08T05:44:19.555801Z" visited="2026-12-08T05:43:40.110767Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-12-08T05:43:40.110768Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-12-08T05:44:19.555800Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%EB%A7%8C%EB%A0%A5%EC%A0%9C_%EC%88%98%EC%96%91%EC%A0%9C_%EC%95%94%EA%B5%B0.md" added="2026-12-08T05:47:14.613313Z" modified="2026-12-08T05:47:14.613317Z" visited="2026-12-08T05:47:14.613314Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-12-08T05:47:14.613315Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/study/history/%EC%A4%91%20z1%20-%20%EB%A7%8C%EB%A0%A5%EC%A0%9C_%EC%88%98%EC%96%91%EC%A0%9C_%EC%95%94%EA%B5%B0.md" added="2026-12-08T05:47:54.156243Z" modified="2026-12-08T06:01:36.828573Z" visited="2026-12-08T05:47:54.156243Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 2:5;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-12-08T06:01:36.828571Z" count="4"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-12-08T06:00:44.391171Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Pictures/Naver/2025_08_16%20%EC%98%A4%ED%9B%84%201_07%20Office%20Lens-w1920x.jpg" added="2026-12-08T05:54:10.280003Z" modified="2026-12-08T05:54:10.280006Z" visited="2026-12-08T05:54:10.280004Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2026-12-08T05:54:10.280005Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%5BKorean%20(auto-generated)%5D%20%ED%98%BC%EB%8F%88%EC%9D%98%20%EC%86%A1%EB%82%98%EB%9D%BC,%20%EB%AA%85%20%ED%8C%90%EA%B4%80%20%ED%8F%AC%EC%B2%AD%EC%B2%9C%EC%9D%B4%20%EA%BC%AD%20%EC%9E%88%EC%96%B4%EC%95%BC%EB%A7%8C%20%ED%96%88%EB%8D%98%20%EC%9D%B4%EC%9C%A0%20%5BDownSub.com%5D.txt" added="2026-12-08T05:57:25.117597Z" modified="2026-12-08T05:57:52.782453Z" visited="2026-12-08T05:57:25.117598Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-12-08T05:57:25.117600Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-12-08T05:57:52.782451Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Downloads/%ED%98%BC%EB%8F%88%EC%9D%98%20%EC%86%A1%EB%82%98%EB%9D%BC%EC%99%80%20%ED%8F%AC%EC%B2%AD%EC%B2%9C.md" added="2026-12-08T05:59:40.554962Z" modified="2026-12-08T05:59:44.797221Z" visited="2026-12-08T05:59:40.554963Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="Firefox" exec="&apos;firefox-esr %u&apos;" modified="2026-12-08T05:59:40.554964Z" count="1"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-12-08T05:59:44.797215Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/study/history/%EC%A4%91%20z2%20-%20%ED%98%BC%EB%8F%88%EC%9D%98%20%EC%86%A1%EB%82%98%EB%9D%BC%EC%99%80%20%ED%8F%AC%EC%B2%AD%EC%B2%9C.md" added="2026-12-08T06:00:56.583931Z" modified="2026-12-08T06:01:38.241047Z" visited="2026-12-08T06:00:56.583931Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 4:19;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-12-08T06:01:38.241046Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/readme.md" added="2026-12-08T06:05:21.960381Z" modified="2026-12-08T06:05:21.960384Z" visited="2026-12-08T06:05:21.960381Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-12-08T06:05:21.960382Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Documents/001_lwh/.obsidian_261208.zip" added="2026-12-08T06:12:34.870690Z" modified="2026-12-08T06:12:34.894554Z" visited="2026-12-08T06:12:34.870691Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Engrampa" exec="&apos;engrampa&apos;" modified="2026-12-08T06:12:34.894552Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/.key" added="2026-12-10T07:54:53.750227Z" modified="2026-12-10T07:56:12.630055Z" visited="2026-12-10T07:54:53.750227Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-12-10T07:54:53.750228Z" count="1"/>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-12-10T07:56:12.630052Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/Desktop/bin/gemini_backup.sh" added="2026-12-10T07:59:15.374994Z" modified="2026-12-10T08:00:33.784990Z" visited="2026-12-10T07:59:15.374994Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-shellscript"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-12-10T08:00:31.100859Z" count="2"/>
+          <bookmark:application name="투나" exec="&apos;Thunar %u&apos;" modified="2026-12-10T08:00:33.784989Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/.conkyrc" added="2026-12-11T13:20:41.415933Z" modified="2026-12-11T13:20:43.861354Z" visited="2026-12-11T13:20:41.415934Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-12-11T13:20:43.861352Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/.dotfiles/local-bin/gemini_backup.sh" added="2026-12-11T13:34:28.641670Z" modified="2026-12-11T13:55:21.087020Z" visited="2026-12-11T13:34:28.641671Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 123:25;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2026-12-11T13:55:21.087018Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/lwh/.dotfiles" added="2026-12-11T13:39:22.781159Z" modified="2026-12-11T13:39:22.788695Z" visited="2026-12-11T13:39:22.781160Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="com.axosoft.GitKraken" exec="&apos;gio open %u&apos;" modified="2026-12-11T13:39:22.781162Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-12-11T13:39:22.788693Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

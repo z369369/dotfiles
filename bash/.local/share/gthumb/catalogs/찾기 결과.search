@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<search version="1.0">
+  <files>
+    <file uri="file:///home/lwh/.local/share/icons/candy-icons/apps/scalable/indicator-virtual-box.svg"/>
+    <file uri="file:///home/lwh/.local/share/icons/candy-icons/apps/scalable/virtualbox.svg"/>
+    <file uri="file:///home/lwh/.local/share/icons/candy-icons/apps/scalable/virtualbox-ose.svg"/>
+    <file uri="file:///home/lwh/.local/share/icons/candy-icons/apps/scalable/virt-viewer.svg"/>
+    <file uri="file:///home/lwh/.local/share/icons/candy-icons/apps/scalable/virt-manager.svg"/>
+  </files>
+  <sources>
+    <source recursive="true" uri="file:///home/lwh/.local/share/icons/candy-icons/apps/scalable"/>
+  </sources>
+  <tests match="all">
+    <test id="file::name" op="contains" value="virt"/>
+  </tests>
+</search>

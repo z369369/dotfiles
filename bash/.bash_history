@@ -916,3 +916,7 @@ stow -D -t ~ bash template
 stow -t ~ bash template
 stow -t ~ template
 stow -t ~ bash
+cd ~/.local
+lks
+ls
+du
