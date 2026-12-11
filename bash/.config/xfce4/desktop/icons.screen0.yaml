@@ -102,8 +102,8 @@ configs:
       row: 1
       col: 0
       last_seen: 1786523734922990
-    "/home/lwh/Desktop/Recordings":
-      row: 0
+    "/home/lwh/Desktop/Screen recordings":
+      row: 8
       col: 0
     "F5E1-6BEE":
       row: 0
@@ -126,9 +126,6 @@ configs:
       col: 0
     "/home/lwh/Desktop/dotfiles":
       row: 5
-      col: 0
-    "/home/lwh/Desktop/Screen recordings":
-      row: 8
       col: 0
     "0492-3AF4":
       row: 1
@@ -161,6 +158,9 @@ configs:
       last_seen: 1777696112014171
     "/home/lwh/Desktop/desktop_usr":
       row: 4
+      col: 0
+    "/home/lwh/Desktop/Recordings":
+      row: 0
       col: 0
     "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-10-02_14-46-58.png":
       row: 0

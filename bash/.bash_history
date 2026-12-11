@@ -961,3 +961,23 @@ cd ~/
 gemini_backup.sh 
 cd .dotfiles
 stow -t ~ bash
+journalctl -b 
+sudo journalctl -b 
+sudo journalctl -b | grep syncthing
+ls -ld ~/.config/syncthing ~/.local/state ~/.local/state/syncthing
+ls -la ~/.dotfiles/bash/.config/syncthing
+sudo find / -xdev \( -name key.pem -o -name config.xml \) -path '*syncthing*' 2>/dev/null
+sudo find /mnt /media \( -name key.pem -o -name config.xml \) -path '*syncthing*' 2>/dev/null
+sudo find ~/.dotfiles -xdev \( -name key.pem -o -name config.xml \) -path '*syncthing*' 2>/dev/null
+sudo systemctl reset-failed syncthing@lwh
+sudo systemctl start syncthing@lwh
+c
+sudo systemctl start syncthing@lwh
+gemini_backup.sh 
+reboot
+sudo journalctl -f
+cd /home/lwh/.local/state/syncthing
+cd /home/lwh/.local/state/
+ls
+mkdir syncthing
+ls
