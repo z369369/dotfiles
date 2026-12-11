@@ -195,7 +195,6 @@ cscan() {
         ~/phone ~/git ~/Downloads > /home/lwh/.local/bin/log/clamav.log 2>&1 &
 }
 
-
 alias aclean='flatpak uninstall --unused -y && cat ~/.key | sudo -S apt autoremove --purge && sudo apt clean'
 
 alias bat='batcat --style=plain'

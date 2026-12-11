@@ -981,3 +981,19 @@ cd /home/lwh/.local/state/
 ls
 mkdir syncthing
 ls
+organize.sh 
+gemini_backup.sh 
+organize.sh 
+cd .dotfiles
+stow -nv -t ~ bash
+mapfile
+cdosl
+cdisk
+cd cd ~/.dotfiles
+cd ~/.dotfiles
+cd ~/
+cd ~/.dotfiles
+r
+cd ~/
+ls
+r
