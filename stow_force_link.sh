@@ -34,3 +34,8 @@ stow_force_link() {
 cd /home/lwh/.dotfiles
 pwd 
 stow_force_link bash
+
+rm -rf /home/lwh/Templates
+rm -rf /home/lwh/.config/xfce4
+stow -t ~ bash
+

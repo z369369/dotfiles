@@ -997,3 +997,10 @@ r
 cd ~/
 ls
 r
+stow_force_link.sh 
+gemini_backup.sh 
+organize.sh 
+gemini_backup.sh 
+fe
+df
+sudo vi /etc/apt/sources.list
