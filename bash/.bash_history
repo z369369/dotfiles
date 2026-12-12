@@ -1024,3 +1024,17 @@ gemini_backup.sh
 du
 c
 fe
+dd
+cd .dotfiles/
+stow -d ~/.dotfiles -t ~ -D bash
+cd ..
+mv .dotfiles .dot
+cd .dot
+ls
+stow -d ~/dot -t ~ -S bash
+stow -t ~ bash
+rm -rf .config/xfce4
+stow -t ~ bash
+rm -rf ~/.config/xfce4
+stow -t ~ bash
+gemini_backup.sh 

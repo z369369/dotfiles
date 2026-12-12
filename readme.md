@@ -8,12 +8,11 @@ tags: debian
 # custom restore
 
 ```
-cd ~/
-
 sudo apt install git stow rsync
-git clone https://github.com/z369369/dotfiles.git .dotfiles
-cd ~/.dotfiles
-./stow_force_link.sh bash
+
+git clone https://github.com/z369369/dotfiles.git .dot
+cd ~/.dot
+./01_backup_original.sh
 
 source ~/.bashrc
 ./gemini_restore.sh
