@@ -31,14 +31,14 @@ stow_force_link() {
 }
 sudo apt install xfce4-docklike-plugin xfce4-mount-plugin
 echo "------------------------------------------"
-for i in 1 2; do
-    echo "=== 실행 $i / 2 ==="
+for i in 1 2 3; do
+	echo "=== 실행 $i / 3 ==="
 	xfce4-panel --quit
 	pkill xfconfd
 
 	rm -rfv /home/lwh/Templates
 	rm -rfv /home/lwh/.config/xfce4
-	sleep 2
+	sleep 1
 done
 echo "------------------------------------------"
 
