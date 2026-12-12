@@ -1038,3 +1038,14 @@ stow -t ~ bash
 rm -rf ~/.config/xfce4
 stow -t ~ bash
 gemini_backup.sh 
+du
+aupdate
+sudo apt autoremove
+sudo apt upgrade
+sudo apt autoremove
+aupdate
+frepair 
+fe
+vv_img_renamer.sh 
+vv_unlink_img.sh 
+organize.sh 

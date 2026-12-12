@@ -13,5 +13,5 @@ Keywords=photo;image;editor;psd;layers;retouch;paint;
 StartupNotify=false
 StartupWMClass=ai.storyteller.photocraft
 X-AppImage-Integrate=false
-X-AppImage-Version=0.24.3
+X-AppImage-Version=0.24.6
 X-AppImage-Name=PhotoCraft
