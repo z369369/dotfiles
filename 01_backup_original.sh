@@ -22,7 +22,7 @@ stow_backup() {
     <<<"$out")
 
   for relpath in "${conflicts[@]}"; do
-    mkdir -p "$backup_dir/$(dirname "$relpath")" || return
+    #mkdir -p "$backup_dir/$(dirname "$relpath")" || return
     mv -- "$target/$relpath" "$backup_dir/$relpath" || return
     echo "backup: $target/$relpath -> $backup_dir/$relpath"
   done
