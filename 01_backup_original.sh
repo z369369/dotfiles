@@ -29,20 +29,23 @@ stow_force_link() {
 
   stow -R -v -d "$stow_dir" -t "$target" "$pkg"
 }
-
+#------------------------------------------
 sudo apt install xfce4-docklike-plugin xfce4-mount-plugin
 
 xfce4-panel --quit
 pkill xfconfd
 
-sleep 3
+rm -rf /home/lwh/Templates
+rm -rf /home/lwh/.config/xfce4
+
+sleep 2
+
 pgrep -a -f "xfce4-panel|xfconfd"
 
 cd /home/lwh/.dot
 pwd 
 stow_force_link bash
 
-rm -rf /home/lwh/Templates
-rm -rf /home/lwh/.config/xfce4
+sleep 2
 
 stow -t ~ bash
