@@ -3,7 +3,7 @@
 # @TAGS: 
 # @USAGE: stow_force_link.sh
 
-stow_force_link() {
+stow_backup() {
   local pkg="${1:?usage: stow_force_link <package> [target]}"
   local target="${2:-$HOME}"
   local stow_dir="${STOW_DIR:-$HOME/.dot}"
@@ -27,28 +27,23 @@ stow_force_link() {
     echo "backup: $target/$relpath -> $backup_dir/$relpath"
   done
 
-  stow -R -v -d "$stow_dir" -t "$target" "$pkg"
+  #stow -R -v -d "$stow_dir" -t "$target" "$pkg"
 }
-sudo apt install xfce4-docklike-plugin xfce4-mount-plugin
+
 echo "------------------------------------------"
 for i in 1 2 3; do
-	echo "=== 실행 $i / 3 ==="
-	xfce4-panel --quit
-	pkill xfconfd
+	echo "=== run $i ==="
+	#xfce4-panel --quit
+	#pkill xfconfd
 
 	rm -rfv /home/lwh/Templates
 	rm -rfv /home/lwh/.config/xfce4
+
 	sleep 1
 done
 echo "------------------------------------------"
 
+sudo apt install xfce4-docklike-plugin xfce4-mount-plugin
 
-pgrep -a -f "xfce4-panel|xfconfd"
-
-cd /home/lwh/.dot
-pwd 
-stow_force_link bash
-
-sleep 2
-
+stow_backup bash
 stow -t ~ bash
