@@ -1049,3 +1049,29 @@ fe
 vv_img_renamer.sh 
 vv_unlink_img.sh 
 organize.sh 
+gemini_backup.sh 
+organize.sh 
+cd bash/.local/share/yuzu
+cd .dot/bash/.local/share/yuzu
+ls
+cd log
+ls
+ls -al
+cd ..
+ls
+rm -rf ~/.dot/bash/.local/share/yuzu/log
+rm -rf ~/.local/share/yuzu/log
+gemini_backup.sh 
+organize.sh 
+cd ~/
+git clone https://github.com/DFlow69/MultiMangaScraper.git
+cat ~/.inputrc
+batcat ~/.inputrc
+cat .bashrc
+c
+gemini_backup.sh 
+organize.sh 
+gemini_backup.sh 
+Bazaar
+flatpak install flathub io.github.kolunmi.Bazaar
+aupdate

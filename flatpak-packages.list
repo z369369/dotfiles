@@ -1,6 +1,7 @@
 app.ryujinx.Ryujinx
 com.axosoft.GitKraken
 com.belmoussaoui.Decoder
+com.brave.Browser
 com.github.jeromerobert.pdfarranger
 com.github.tchx84.Flatseal
 com.obsproject.Studio
@@ -14,6 +15,8 @@ de.haeckerfelix.Shortwave
 io.dbeaver.DBeaverCommunity
 io.github.flattool.Warehouse
 io.github.giantpinkrobots.flatsweep
+io.github.kolunmi.Bazaar
+io.github.linx_systems.ClamUI
 io.qt.QtCreator
 it.mijorus.gearlever
 md.obsidian.Obsidian

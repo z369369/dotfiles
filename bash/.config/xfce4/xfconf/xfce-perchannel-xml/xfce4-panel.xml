@@ -63,6 +63,7 @@
     <property name="plugin-6" type="string" value="systray">
       <property name="square-icons" type="bool" value="false"/>
       <property name="known-items" type="array">
+        <value type="string" value="clamui"/>
         <value type="string" value="artcraft-launcher"/>
         <value type="string" value="stacer"/>
         <value type="string" value="vlc"/>
@@ -115,7 +116,7 @@
     </property>
     <property name="plugin-19" type="string" value="pulseaudio">
       <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
-      <property name="known-players" type="string" value="audacious;Chrome;firefox-esr;obsidian;vlc"/>
+      <property name="known-players" type="string" value="audacious;Chrome;de.haeckerfelix.Shortwave;firefox-esr;obsidian;org.gnome.Showtime;org.kde.haruna;vlc"/>
     </property>
     <property name="plugin-20" type="string" value="actions">
       <property name="items" type="array">
@@ -187,22 +188,24 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
+        <value type="string" value="syncthing-ui.desktop"/>
+        <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
+        <value type="string" value="io.github.linx_systems.ClamUI.desktop"/>
+        <value type="string" value="synaptic.desktop"/>
         <value type="string" value="com.protonvpn.www.desktop"/>
         <value type="string" value="eden.appimage_v0_2_1.desktop"/>
         <value type="string" value="org.kde.kolourpaint.desktop"/>
         <value type="string" value="org.xfce.mousepad.desktop"/>
         <value type="string" value="org.xfce.mousepad-settings.desktop"/>
         <value type="string" value="it.mijorus.gearlever.desktop"/>
-        <value type="string" value="synaptic.desktop"/>
-        <value type="string" value="syncthing-ui.desktop"/>
-        <value type="string" value="xfce-session-settings.desktop"/>
-        <value type="string" value="com.axosoft.GitKraken.desktop"/>
       </property>
       <property name="favorites" type="array">
         <value type="string" value="xfce4-web-browser.desktop"/>
         <value type="string" value="xfce4-file-manager.desktop"/>
         <value type="string" value="xfce4-terminal-emulator.desktop"/>
         <value type="string" value="xfce-settings-manager.desktop"/>
+        <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
+        <value type="string" value="it.mijorus.gearlever.desktop"/>
       </property>
       <property name="favorites-in-recent" type="bool" value="true"/>
       <property name="show-command-shutdown" type="bool" value="true"/>
