@@ -1,3 +1,4 @@
+app.ryujinx.Ryujinx
 com.axosoft.GitKraken
 com.belmoussaoui.Decoder
 com.github.jeromerobert.pdfarranger
@@ -13,7 +14,6 @@ de.haeckerfelix.Shortwave
 io.dbeaver.DBeaverCommunity
 io.github.flattool.Warehouse
 io.github.giantpinkrobots.flatsweep
-io.github.ryubing.Ryujinx
 io.qt.QtCreator
 it.mijorus.gearlever
 md.obsidian.Obsidian

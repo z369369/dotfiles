@@ -1,0 +1,17 @@
+[   0.020442] Input <Info> input_common/drivers/udp_client.cpp:140:UDPClient: Udp Initialization started
+[   0.020466] Input <Info> input_common/drivers/udp_client.cpp:332:StartCommunication: Starting communication with UDP input server on 127.0.0.1:26760
+[   0.107640] Input <Info> input_common/drivers/joycon.cpp:25:Joycons: Joycon driver Initialization started
+[   0.458954] Frontend <Info> yuzu/main_window.cpp:502:MainWindow: Eden Version: Eden Development Build | v0.2.1-v0.2.1
+[   0.458960] Frontend <Info> yuzu/main_window.cpp:356:LogRuntimes: Qt Compile: 6.11.1 Runtime: 6.11.1
+[   0.458964] Frontend <Info> yuzu/main_window.cpp:518:MainWindow: Host CPU: AMD Ryzen 7 7735HS with Radeon Graphics         | AVX2 | FMA
+[   0.459000] Frontend <Info> yuzu/main_window.cpp:520:MainWindow: Host CPU Cores: 8
+[   0.459001] Frontend <Info> yuzu/main_window.cpp:523:MainWindow: Host CPU Threads: 16
+[   0.459015] Frontend <Info> yuzu/main_window.cpp:524:MainWindow: Host OS: Debian GNU/Linux 13 (trixie)
+[   0.459026] Frontend <Info> yuzu/main_window.cpp:525:MainWindow: Host RAM: 34.98 GiB
+[   0.459027] Frontend <Info> yuzu/main_window.cpp:527:MainWindow: Host Swap: 17.49 GiB
+[   0.555105] Frontend <Info> yuzu/main_window.cpp:4558:SetFirmwareVersion: Installed firmware: 22.5.0
+[   0.721676] Loader <Info> core/file_sys/patch_manager.cpp:692:PatchRomFS:     RomFS: Update (v0.1.0) applied successfully
+[  20.056453] Frontend <Info> yuzu/main_window.cpp:4558:SetFirmwareVersion: Installed firmware: 22.5.0
+[  20.109636] Loader <Info> core/file_sys/patch_manager.cpp:692:PatchRomFS:     RomFS: Update (v0.1.0) applied successfully
+[ 180.349763] Config <Info> frontend_common/config.cpp:77:WriteToIni: Writing Global configuration to: /home/user/.config/eden/qt-config.ini
+[ 180.352172] Config <Info> frontend_common/config.cpp:77:WriteToIni: Writing Global configuration to: /home/user/.config/eden/qt-config.ini
