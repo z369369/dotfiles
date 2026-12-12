@@ -30,6 +30,8 @@ stow_backup() {
   #stow -R -v -d "$stow_dir" -t "$target" "$pkg"
 }
 
+sudo apt install xfce4-docklike-plugin xfce4-mount-plugin
+
 echo "------------------------------------------"
 for i in 1 2 3; do
 	echo "=== run $i ==="
@@ -43,7 +45,6 @@ for i in 1 2 3; do
 done
 echo "------------------------------------------"
 
-sudo apt install xfce4-docklike-plugin xfce4-mount-plugin
-
 stow_backup bash
+sleep 3
 stow -t ~ bash
