@@ -1016,3 +1016,11 @@ sudo apt list xfce4*
 cd .dotfiles
 ls
 mousepad stow_force_link.sh 
+walwal
+cd .dotfiles
+du
+stow -t ~ bash
+gemini_backup.sh 
+du
+c
+fe

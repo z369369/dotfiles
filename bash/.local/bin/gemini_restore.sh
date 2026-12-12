@@ -4,7 +4,7 @@
 # @USAGE: gemini_restore.sh 
 set -u
 
-BACKUP_DIR="/home/lwh/.dotfiles"
+BACKUP_DIR="/home/lwh/.dot"
 TARGET_USER="lwh"
  
 SYSTEM_PATHS=(

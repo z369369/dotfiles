@@ -6,8 +6,8 @@
 stow_force_link() {
   local pkg="${1:?usage: stow_force_link <package> [target]}"
   local target="${2:-$HOME}"
-  local stow_dir="${STOW_DIR:-$HOME/.dotfiles}"
-  local backup_dir="$HOME/.stow_backup/$(date +%Y%m%d_%H%M%S)"
+  local stow_dir="${STOW_DIR:-$HOME/.dot}"
+  local backup_dir="$HOME/.dot_backup/$(date +%Y%m%d_%H%M%S)"
   local out relpath
   local -a conflicts
 
@@ -38,7 +38,7 @@ pkill xfconfd
 sleep 3
 pgrep -a -f "xfce4-panel|xfconfd"
 
-cd /home/lwh/.dotfiles
+cd /home/lwh/.dot
 pwd 
 stow_force_link bash
 

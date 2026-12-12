@@ -20,7 +20,7 @@ SYSTEM_PATHS=(
     "/etc/xdg"
 )
 
-BACKUP_DIR="/home/lwh/.dotfiles"
+BACKUP_DIR="/home/lwh/.dot"
 echo "=========================================="
 echo " 고도화된 시스템 구성 백업을 시작합니다."
 echo "=========================================="
@@ -69,7 +69,7 @@ sudo chown -R "$(whoami):$(whoami)" "$BACKUP_DIR/etc"
 echo ""
 
 #dont delete under command 
-cd ~/.dotfiles
+cd ~/.dot
 git add .
 git commit -m "backup"
 git push
