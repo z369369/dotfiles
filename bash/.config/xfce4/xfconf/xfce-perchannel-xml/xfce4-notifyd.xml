@@ -24,17 +24,20 @@
   </property>
   <property name="log-max-size-enabled" type="bool" value="true"/>
   <property name="show-notifications-on" type="string" value="active-monitor"/>
-  <property name="log-level" type="string" value="not-fully-shown"/>
+  <property name="log-level" type="string" value="always"/>
   <property name="log-level-apps" type="string" value="all"/>
   <property name="notify-location" type="string" value="top-right"/>
   <property name="plugin" type="empty">
     <property name="hide-clear-prompt" type="bool" value="true"/>
     <property name="log-only-today" type="bool" value="true"/>
   </property>
-  <property name="date-time-custom-format" type="string" value="%a %H:%M:%S"/>
+  <property name="date-time-custom-format" type="string" value="%m.%d.%a %H:%M:%S"/>
   <property name="gauge-ignores-dnd" type="bool" value="false"/>
   <property name="theme" type="string" value="XP-Balloon"/>
   <property name="min-width-enabled" type="bool" value="false"/>
   <property name="initial-opacity" type="double" value="1"/>
   <property name="show-text-with-gauge" type="bool" value="false"/>
+  <property name="notification-log" type="bool" value="true"/>
+  <property name="log-max-size" type="uint" value="1000"/>
+  <property name="date-time-format" type="string" value="custom"/>
 </channel>

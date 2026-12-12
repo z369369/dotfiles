@@ -34,8 +34,8 @@
         <value type="int" value="17"/>
         <value type="int" value="19"/>
         <value type="int" value="6"/>
-        <value type="int" value="1"/>
         <value type="int" value="8"/>
+        <value type="int" value="1"/>
       </property>
       <property name="mode" type="uint" value="0"/>
       <property name="enable-struts" type="bool" value="true"/>

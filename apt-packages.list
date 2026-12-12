@@ -285,6 +285,7 @@ sensible-utils
 shim-signed
 smartmontools
 snapper
+sqlite3
 squashfs-tools
 sqv
 stow
@@ -321,6 +322,7 @@ xfce4-docklike-plugin
 xfce4-genmon-plugin
 xfce4-goodies
 xfce4-mount-plugin
+xfce4-notifyd
 xfce4-power-manager
 xfce4-screensaver
 xfce4-terminal
