@@ -17,8 +17,6 @@
         <value type="int" value="10"/>
         <value type="int" value="5"/>
         <value type="int" value="11"/>
-        <value type="int" value="12"/>
-        <value type="int" value="9"/>
         <value type="int" value="3"/>
         <value type="int" value="18"/>
         <value type="int" value="14"/>
@@ -147,11 +145,6 @@
         <value type="string" value="17773694251.desktop"/>
       </property>
     </property>
-    <property name="plugin-9" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17773694884.desktop"/>
-      </property>
-    </property>
     <property name="plugin-11" type="string" value="launcher">
       <property name="items" type="array">
         <value type="string" value="17773697405.desktop"/>
@@ -188,9 +181,9 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
-        <value type="string" value="syncthing-ui.desktop"/>
         <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
         <value type="string" value="io.github.linx_systems.ClamUI.desktop"/>
+        <value type="string" value="syncthing-ui.desktop"/>
         <value type="string" value="synaptic.desktop"/>
         <value type="string" value="com.protonvpn.www.desktop"/>
         <value type="string" value="eden.appimage_v0_2_1.desktop"/>
@@ -259,11 +252,6 @@
     <property name="plugin-28" type="string" value="separator">
       <property name="expand" type="bool" value="true"/>
       <property name="style" type="uint" value="0"/>
-    </property>
-    <property name="plugin-12" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17872354612.desktop"/>
-      </property>
     </property>
     <property name="plugin-2" type="string" value="launcher">
       <property name="items" type="array">
