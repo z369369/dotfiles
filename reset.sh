@@ -6,7 +6,7 @@
 set -euo pipefail
 cd ~/.dot
 
-sudo apt install -y stow xfce4-docklike-plugin xfce4-mount-plugin
+sudo apt install -y stow rsync xfce4-docklike-plugin xfce4-mount-plugin
 
 ts="$(date +%F-%H%M%S)"
 

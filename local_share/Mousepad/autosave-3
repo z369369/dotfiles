@@ -1,6 +1,19 @@
-stow -D -t "$HOME" bash
+---
+date: 2026-06-20
+status:  
+alias: 
+tags: debian
+---
 
-stow -t "$HOME" --adopt bash
-stow -t "$HOME/.config" --adopt config
-stow -t "$HOME/.local/bin" --adopt local_bin
-stow -t "$HOME/.local/share" --adopt local_share
+# custom restore
+
+```
+sudo apt install git 
+
+git clone https://github.com/z369369/dotfiles.git .dot
+cd ~/.dot
+./reset.sh
+
+source ~/.bashrc
+./gemini_restore.sh
+```
