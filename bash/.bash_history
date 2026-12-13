@@ -1075,3 +1075,49 @@ gemini_backup.sh
 Bazaar
 flatpak install flathub io.github.kolunmi.Bazaar
 aupdate
+du
+cd .var
+du
+cd ~/
+mpv --version
+gemini_backup.sh 
+organize.sh 
+df
+inotify
+sudo apt install -y xfce4-notifyd
+xfce4-notifyd-config
+systemctl --user status xfce4-notifyd
+xfconf-query -c xfce4-notifyd -lv
+xfconf-query -c xfce4-notifyd -p /notification-log -s true
+ls -la ~/.cache/xfce4/notifyd/
+notify-send "로그 테스트" "SQLite 기록 확인"
+sqlite3 ~/.cache/xfce4/notifyd/log.sqlite ".dump" | tail -n 20
+ps aux
+pgrep -a
+pgrep
+pgrep --help
+pgrep -a notify
+sudo apt install -y sqlite3
+notify-send "로그 테스트" "SQLite 기록 확인"
+sqlite3 ~/.cache/xfce4/notifyd/log.sqlite ".dump" | tail -n 20
+notify-send "로그 테스트" "SQLite 기록 확인"
+organize.sh 
+fe
+gemini_backup.sh 
+organize.sh 
+fe
+aupdate
+fe
+gemini_backup.sh 
+organize.sh 
+cd .dot
+ls
+man stow
+ls
+stow -D ~ bash
+stow -D -t "$HOME" bash
+stow -t "$HOME" bash
+stow -t "$HOME/.config" config
+stow -t "$HOME/.local/bin" local_bin
+stow -t "$HOME/.local/share" local_share
+stow -t "$HOME/.local/bin" local_bin

@@ -1,0 +1,6 @@
+stow -D -t "$HOME" bash
+
+stow -t "$HOME" bash
+stow -t "$HOME/.config" config
+stow -t "$HOME/.local/bin" local_bin
+stow -t "$HOME/.local/share" local_share
