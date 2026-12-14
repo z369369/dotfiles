@@ -1121,3 +1121,24 @@ stow -t "$HOME/.config" config
 stow -t "$HOME/.local/bin" local_bin
 stow -t "$HOME/.local/share" local_share
 stow -t "$HOME/.local/bin" local_bin
+organize.sh 
+stow -n -v -t "~/.local/bin" local_bin
+cd .dot
+stow -n -v -t "~/.local/bin" local_bin
+cd ..
+gemini_backup.sh 
+cd .dot
+stow -t "$HOME" --adopt bash
+di
+du
+stow -t "$HOME/.local/bin" --adopt local_bin
+du
+stow -t "$HOME/.config" --adopt config
+du
+stow -t "$HOME/.local/share" --adopt local_share
+du
+gemini_backup
+cd ~/
+gemini_backup.sh 
+organize.sh 
+gemini_backup.sh 

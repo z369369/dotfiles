@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# @DESC: stow force
+# @DESC: stow force reset
 # @TAGS: 
-# @USAGE: stow_force_link.sh
+# @USAGE: dot_reset.sh
 #!/bin/bash
 set -euo pipefail
 cd ~/.dot
@@ -29,7 +29,7 @@ force_link() {
   stow -t "$target" -D "$bak"
   stow -t "$target" "$pkg"
 
-  # 최근 백업 5개만 유지
+  # remain lastest 5
   ls -d "bak_${pkg}-"* | head -n -5 | xargs -r rm -rf
 }
 
@@ -41,4 +41,4 @@ for pkg in "${!targets[@]}"; do
 done
 
 pkill -9 -x xfconfd || true
-echo "END. Safe XFCE need REBOOT! "
+echo "END. XFCE need REBOOT! "

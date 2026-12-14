@@ -1,19 +1,19 @@
 ---
 date: 2026-06-20
-status:  
+status:
 alias: 
-tags: debian
+tags: debian, XFCE
 ---
 
 # custom restore
 
 ```
-sudo apt install git stow rsync
+sudo apt install git 
 
 git clone https://github.com/z369369/dotfiles.git .dot
 cd ~/.dot
-./reset.sh
+./dot_reset.sh
+sudo reboot
 
-source ~/.bashrc
 ./gemini_restore.sh
 ```
