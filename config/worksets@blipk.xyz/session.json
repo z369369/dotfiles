@@ -1,0 +1,172 @@
+{
+ "SessionName": "Default",
+ "Default": "Primary22",
+ "Options": {
+  "ShowNotifications": false,
+  "ShowHelpers": true,
+  "IsolateWorkspaces": true,
+  "ShowPanelIndicator": true,
+  "ShowWorkspaceOverlay": true,
+  "CliSwitch": "",
+  "DebugMode": true,
+  "HideAppList": false,
+  "DisableWallpaperManagement": false,
+  "ReverseMenu": false
+ },
+ "Worksets": [
+  {
+   "WorksetName": "Primary22",
+   "WindowData": null,
+   "FavApps": [
+    {
+     "name": "firefox.desktop",
+     "displayName": "Firefox Web Browser",
+     "icon": "firefox",
+     "exec": "firefox %u"
+    },
+    {
+     "name": "code.desktop",
+     "displayName": "Visual Studio Code",
+     "icon": "vscode",
+     "exec": "/usr/share/code/code --unity-launch %F"
+    },
+    {
+     "name": "org.gnome.Terminal.desktop",
+     "displayName": "Terminal",
+     "icon": "org.gnome.Terminal",
+     "exec": "gnome-terminal"
+    },
+    {
+     "name": "org.gnome.Nautilus.desktop",
+     "displayName": "Files",
+     "icon": "org.gnome.Nautilus",
+     "exec": "nautilus --new-window %U"
+    },
+    {
+     "name": "webmail.desktop",
+     "displayName": "webmail",
+     "icon": "mail-app-symbolic",
+     "exec": "firefox https://mail.google.com"
+    },
+    {
+     "name": "google-chrome.desktop",
+     "displayName": "Google Chrome",
+     "icon": "google-chrome",
+     "exec": "/usr/bin/google-chrome-stable %U"
+    },
+    {
+     "name": "com.opera.Opera.desktop",
+     "displayName": "Opera",
+     "icon": "com.opera.Opera",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=opera --file-forwarding com.opera.Opera @@u %U @@"
+    },
+    {
+     "name": "md.obsidian.Obsidian.desktop",
+     "displayName": "Obsidian",
+     "icon": "md.obsidian.Obsidian",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=obsidian.sh --file-forwarding md.obsidian.Obsidian @@u %u @@"
+    },
+    {
+     "name": "org.libreoffice.LibreOffice.calc.desktop",
+     "displayName": "LibreOffice Calc",
+     "icon": "org.libreoffice.LibreOffice.calc",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=libreoffice --file-forwarding org.libreoffice.LibreOffice --calc @@u %U @@"
+    },
+    {
+     "name": "virt-manager.desktop",
+     "displayName": "Virtual Machine Manager",
+     "icon": "virt-manager",
+     "exec": "virt-manager"
+    },
+    {
+     "name": "syncthing-ui.desktop",
+     "displayName": "Syncthing Web UI",
+     "icon": "syncthing",
+     "exec": "/usr/bin/syncthing -browser-only"
+    },
+    {
+     "name": "com.vscodium.codium.desktop",
+     "displayName": "VSCodium",
+     "icon": "com.vscodium.codium",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=/app/bin/codium --file-forwarding com.vscodium.codium --unity-launch @@ %F @@"
+    },
+    {
+     "name": "com.github.alexkdeveloper.desktop-files-creator.desktop",
+     "displayName": "Desktop Files Creator",
+     "icon": "com.github.alexkdeveloper.desktop-files-creator",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=desktop-files-creator com.github.alexkdeveloper.desktop-files-creator"
+    },
+    {
+     "name": "org.telegram.desktop.desktop",
+     "displayName": "Telegram Desktop",
+     "icon": "org.telegram.desktop",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=telegram-desktop --file-forwarding org.telegram.desktop -- @@u %u @@"
+    },
+    {
+     "name": "org.gnome.Extensions.desktop",
+     "displayName": "Extensions",
+     "icon": "org.gnome.Extensions",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=/app/bin/gnome-extensions-app org.gnome.Extensions --gapplication-service"
+    },
+    {
+     "name": "organize.desktop",
+     "displayName": "organize",
+     "icon": "emblem-synchronizing-symbolic",
+     "exec": "/home/lwh/script/desktop/organize.sh"
+    },
+    {
+     "name": "org.blender.Blender.desktop",
+     "displayName": "Blender",
+     "icon": "org.blender.Blender",
+     "exec": "/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=blender --file-forwarding org.blender.Blender @@ %f @@"
+    }
+   ],
+   "BackgroundImage": "/home/lwh/.local/share/BingWallpaper/20230405-BlackGrouseLekking_ROW7639439076_UHD.jpg",
+   "BackgroundImageDark": "/home/lwh/.local/share/BingWallpaper/20230405-BlackGrouseLekking_ROW7639439076_UHD.jpg",
+   "BackgroundStyle": "ZOOM",
+   "BackgroundStyleDark": "zoom"
+  }
+ ],
+ "workspaceMaps": {
+  "Workspace0": {
+   "defaultWorkset": "Primary22",
+   "currentWorkset": ""
+  },
+  "Workspace1": {
+   "defaultWorkset": "Primary22",
+   "currentWorkset": "Primary22"
+  },
+  "Workspace2": {
+   "defaultWorkset": "Primary22",
+   "currentWorkset": ""
+  },
+  "Workspace3": {
+   "defaultWorkset": "Primary22",
+   "currentWorkset": ""
+  },
+  "Workspace4": {
+   "defaultWorkset": "Primary22",
+   "currentWorkset": ""
+  },
+  "Workspace5": {
+   "defaultWorkset": "Primary22",
+   "currentWorkset": ""
+  },
+  "Workspace6": {
+   "defaultWorkset": "",
+   "currentWorkset": ""
+  },
+  "Workspace7": {
+   "defaultWorkset": "",
+   "currentWorkset": ""
+  },
+  "Workspace8": {
+   "defaultWorkset": "",
+   "currentWorkset": ""
+  },
+  "Workspace9": {
+   "defaultWorkset": "",
+   "currentWorkset": ""
+  }
+ }
+}
