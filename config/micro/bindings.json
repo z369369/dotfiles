@@ -1,5 +1,1 @@
-{
-    "Alt-/": "lua:comment.comment",
-    "Esc": "Quit",
-    "CtrlUnderscore": "lua:comment.comment"
-}
+../../.dot/config/micro/bindings.json

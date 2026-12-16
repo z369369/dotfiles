@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<!DOCTYPE Menu
+  PUBLIC '-//freedesktop//DTD Menu 1.0//EN'
+  'http://standards.freedesktop.org/menu-spec/menu-1.0.dtd'>
+<Menu>
+	<Name>Applications</Name>
+	<MergeFile type="parent">/etc/xdg/menus/gnome-applications.menu</MergeFile>
+	<Menu>
+		<Name>System Settings</Name>
+		<DirectoryDir>/home/lwh/.local/share/desktop-directories</DirectoryDir>
+	</Menu>
+	<Menu>
+		<Name>Internet</Name>
+		<AppDir>/home/lwh/.local/share/applications</AppDir>
+		<Include>
+			<Filename>syncthing-start.desktop</Filename>
+		</Include>
+	</Menu>
+</Menu>
