@@ -3,22 +3,6 @@
 # @TAGS: download, organizer, backup
 # @USAGE: organize.sh
 
-#organize download folder
-cd ~/Downloads
-mv *.NSP *.nsp *.xci /media/lwh/lwh_backup/Games/nintendo_nsp 2> /dev/null
-mv *.png *.jpg *.jpeg *.tif *.tiff *.bpm *.gif *.eps *.raw "/home/lwh/phone/DCIM/Screenshots" 2> /dev/null
-mv *.mp3 *.m4a *.flac *.aac *.ogg *.wav ~/Music 2> /dev/null
-mv *.mp4 *.mov *.avi *.mpg *.mpeg *.webm *.mp4 *.mpv *.mp2 *.wmv ~/Videos 2> /dev/null
-mv *.pdf *.doc *.ppt *.xls *.xlsx ~/Documents 2> /dev/null
-mv *.iso ~/Downloads/iso 2> /dev/null
-
-cd ~/Downloads/Download_phone
-mv *.NSP *.nsp *.xci /media/lwh/lwh_backup/Games/nintendo_nsp 2> /dev/null
-mv *.png *.jpg *.jpeg *.tif *.tiff *.bpm *.gif *.eps *.raw "/home/lwh/phone/DCIM/Screenshots" 2> /dev/null
-mv *.mp3 *.m4a *.flac *.aac *.ogg *.wav ~/Music 2> /dev/null
-mv *.mp4 *.mov *.avi *.mpg *.mpeg *.webm *.mp4 *.mpv *.mp2 *.wmv ~/Videos 2> /dev/null
-mv *.pdf *.doc *.ppt *.xls *.xlsx ~/Documents 2> /dev/null
-mv *.iso ~/Downloads/iso 2> /dev/null
 
 DEST=/media/lwh/lwh_backup
 

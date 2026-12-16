@@ -168,8 +168,8 @@ backup_etc() {
 aupdate() {
     /home/lwh/.local/bin/gupdate
     #flatpak update -y
-    sudo -S apt update < ~/.key
-    sudo -S apt upgrade < ~/.key
+    sudo -S -apt update < ~/.key
+    sudo -S apt upgrade -y < ~/.key
 }
 
 scale() {
