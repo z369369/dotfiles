@@ -45,8 +45,14 @@ configs:
       row: 0
       col: 0
       last_seen: 1785054051240475
+    "/home/lwh/Desktop/applications":
+      row: 5
+      col: 0
     "/home/lwh/Desktop/50_Clipping":
       row: 6
+      col: 0
+    "/home/lwh/Desktop/local_bin":
+      row: 1
       col: 0
     "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-10-12_13-51-23.png":
       row: 1

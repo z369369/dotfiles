@@ -181,6 +181,7 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
+        <value type="string" value="xfce-session-settings.desktop"/>
         <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
         <value type="string" value="xfce4-run.desktop"/>
         <value type="string" value="io.github.linx_systems.ClamUI.desktop"/>
@@ -190,7 +191,6 @@
         <value type="string" value="com.protonvpn.www.desktop"/>
         <value type="string" value="org.kde.kolourpaint.desktop"/>
         <value type="string" value="org.xfce.mousepad.desktop"/>
-        <value type="string" value="org.xfce.mousepad-settings.desktop"/>
       </property>
       <property name="favorites" type="array">
         <value type="string" value="xfce4-web-browser.desktop"/>

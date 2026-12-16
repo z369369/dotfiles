@@ -15,3 +15,4 @@ fi
 /home/lwh/.local/bin/rename_screenshot.sh
 /home/lwh/.local/bin/move_gemini_img.sh
 /home/lwh/.local/bin/opti_img.sh
+/home/lwh/.local/bin/merge_dcim_pictures.sh
