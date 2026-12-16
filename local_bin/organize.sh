@@ -20,7 +20,6 @@ SRC=(
   ./.conkyrc ./.config ./.mozilla ./.xfce4 ./.xprofile 
   ./.fonts ./.icons ./.themes
   ./Desktop ./git ./phone
-  ./Downloads/program*
 )
  
 rsync -a --delete \
