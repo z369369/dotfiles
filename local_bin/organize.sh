@@ -16,9 +16,8 @@ cd ~
 shopt -s nullglob
 
 SRC=(
-  ./.bash* ./.credentials ./.key ./.ssh
-  ./.conkyrc ./.config ./.mozilla ./.xfce4 ./.xprofile 
-  ./.fonts ./.icons ./.themes
+  ./.credentials ./.key ./.ssh
+  ./.dot ./.mozilla ./.fonts ./.icons 
   ./Desktop ./git ./phone
 )
  
