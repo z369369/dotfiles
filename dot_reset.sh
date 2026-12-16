@@ -6,6 +6,11 @@
 set -euo pipefail
 cd ~/.dot
 
+#---------------------
+rm -rf /home/lwh/.local/bin
+ln -s /home/lwh/.dot/local/bin /home/lwh/.local/bin
+#---------------------
+
 sudo apt install -y stow rsync xfce4-docklike-plugin xfce4-mount-plugin
 
 ts="$(date +%F-%H%M%S)"

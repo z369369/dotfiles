@@ -35,30 +35,30 @@ configs:
     "/home/lwh/Desktop/.desktopfolder":
       row: 6
       col: 0
-    "/home/lwh/Desktop/fss_2026-10-14_08-11-02.png":
-      row: 0
-      col: 0
-    "/home/lwh/Desktop/etc":
-      row: 6
+    "/home/lwh/Desktop/applications":
+      row: 5
       col: 0
     "/home/lwh/Documents":
       row: 0
       col: 0
       last_seen: 1785054051240475
-    "/home/lwh/Desktop/applications":
-      row: 5
+    "/home/lwh/Desktop/etc":
+      row: 6
       col: 0
     "/home/lwh/Desktop/50_Clipping":
       row: 6
       col: 0
-    "/home/lwh/Desktop/local_bin":
-      row: 1
+    "/home/lwh/Desktop/fss_2026-10-14_08-11-02.png":
+      row: 0
       col: 0
-    "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-10-12_13-51-23.png":
+    "/home/lwh/Desktop/local_bin":
       row: 1
       col: 0
     "/home/lwh":
       row: 0
+      col: 0
+    "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-10-12_13-51-23.png":
+      row: 1
       col: 0
     "/home/lwh/Desktop/Qwen3.5-4B-Q4_K_M.gguf":
       row: 6
