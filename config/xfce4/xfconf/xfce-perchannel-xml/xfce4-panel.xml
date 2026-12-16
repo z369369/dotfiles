@@ -181,8 +181,8 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
-        <value type="string" value="xfce4-run.desktop"/>
         <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
+        <value type="string" value="xfce4-run.desktop"/>
         <value type="string" value="io.github.linx_systems.ClamUI.desktop"/>
         <value type="string" value="syncthing-ui.desktop"/>
         <value type="string" value="eden.appimage_v0_2_1.desktop"/>
