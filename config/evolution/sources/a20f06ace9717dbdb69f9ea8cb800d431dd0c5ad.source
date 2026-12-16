@@ -1,0 +1,41 @@
+[Data Source]
+DisplayName=ppp821203@naver.com
+Enabled=true
+Parent=
+
+[Mail Account]
+BackendName=pop
+IdentityUid=f5fc3f3000bc2c7fdae0991839e2507731f40d30
+ArchiveFolder=
+NeedsInitialSetup=false
+MarkSeen=inconsistent
+MarkSeenTimeout=1500
+Builtin=false
+
+[Authentication]
+Host=pop.naver.com
+Method=none
+Port=995
+ProxyUid=system-proxy
+RememberPassword=true
+User=ppp821203
+CredentialName=
+IsExternal=false
+
+[Refresh]
+Enabled=true
+IntervalMinutes=5
+
+[Security]
+Method=ssl-on-alternate-port
+
+[Pop Backend]
+FilterInbox=true
+StoreChangesInterval=3
+DeleteAfterDays=0
+DeleteExpunged=false
+DisableExtensions=false
+KeepOnServer=true
+AutoFetch=true
+EnableUtf8=true
+LastCacheExpunge=0

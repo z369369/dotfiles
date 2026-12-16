@@ -1,0 +1,14 @@
+{
+  "main": {
+    "width": 1280,
+    "height": 900,
+    "x": 0,
+    "y": 27,
+    "prev_x": 0,
+    "prev_y": 27,
+    "maximized": false,
+    "visible": true,
+    "decorated": true,
+    "fullscreen": false
+  }
+}

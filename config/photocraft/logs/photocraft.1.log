@@ -1,0 +1,7 @@
+2026-10-20T12:06:54.321Z INFO  [main] photocraft::app_dirs: settings directory (Platform): Some("/home/lwh/.config/photocraft")
+2026-10-20T12:06:54.325Z INFO  [main] photocraft: PhotoCraft 0.10.0 (8407d9ccb, 2026-10-18), log file /home/lwh/.config/photocraft/logs/photocraft.log
+2026-10-20T12:06:54.349Z INFO  [main] photocraft: presentation: autovsync, latency 1
+2026-10-20T12:06:54.349Z INFO  [main] photocraft: GPU startup: Plan { backend: Auto, env: None, reason: None, remember: false } (3.32 ms)
+2026-10-20T12:06:54.489Z INFO  [file dialog probe] photocraft::file_dialog_probe: file dialog backends: Findings { libdbus: Some(true), file_chooser_portal: Some(true), zenity: false }
+2026-10-20T12:06:54.518Z INFO  [main] photocraft_ui_egui::gpu_canvas: gpu canvas: target Bgra8Unorm, max texture 16384, tile 8192, 16F canvas Budget, video memory unknown
+2026-10-20T12:06:54.626Z INFO  [main] photocraft_ui_egui::cjk_fonts: UI font fallback: registered /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc (face 1) as system-cjk-0

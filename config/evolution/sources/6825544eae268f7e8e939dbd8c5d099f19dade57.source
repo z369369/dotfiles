@@ -1,0 +1,23 @@
+[Data Source]
+DisplayName=ppp821203@naver.com
+Enabled=true
+Parent=a20f06ace9717dbdb69f9ea8cb800d431dd0c5ad
+
+[Authentication]
+Host=smtp.naver.com
+Method=PLAIN
+Port=465
+ProxyUid=system-proxy
+RememberPassword=true
+User=ppp821203
+CredentialName=
+IsExternal=false
+
+[Security]
+Method=ssl-on-alternate-port
+
+[Mail Transport]
+BackendName=smtp
+
+[Smtp Backend]
+ReencodeData=false

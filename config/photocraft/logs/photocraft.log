@@ -1,0 +1,9 @@
+2026-11-26T20:02:28.762Z INFO  [main] photocraft::app_dirs: settings directory (Platform): Some("/home/lwh/.config/photocraft")
+2026-11-26T20:02:28.762Z INFO  [main] photocraft: PhotoCraft 0.23.1 (45066c482, 2026-11-12), log file /home/lwh/.config/photocraft/logs/photocraft.log
+2026-11-26T20:02:28.820Z INFO  [main] photocraft: presentation: autovsync, latency 1
+2026-11-26T20:02:28.820Z INFO  [main] photocraft: GPU startup: Plan { backend: Auto, env: None, reason: None, remember: false } (3.74 ms)
+2026-11-26T20:02:28.980Z INFO  [file dialog probe] photocraft::file_dialog_probe: file dialog backends: Findings { libdbus: Some(true), file_chooser_portal: Some(true), zenity: false }
+2026-11-26T20:02:29.071Z INFO  [main] photocraft_ui_egui::canvas::gpu_canvas: gpu canvas: target Bgra8Unorm, max texture 16384, tile 8192, 16F canvas Budget, video memory unknown
+2026-11-26T20:02:29.164Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 59.6 ms on the cpu path: input 0.0, command 14.1 (document.move), damage 0.0, composite 0.0, upload 0.0, gpu -, present -; refresh none 0 px
+2026-11-26T20:02:29.278Z INFO  [main] photocraft_ui_egui::render_path: render path: GOBLET_SQT.gif: CPU (compositorBuilding: The GPU compositor is still being prepared)
+2026-11-26T20:02:29.394Z INFO  [main] photocraft_ui_egui::render_path: render path: GOBLET_SQT.gif: back on the GPU

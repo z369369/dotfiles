@@ -1,0 +1,24 @@
+[global_config]
+  focus = system
+  inactive_color_offset = 0.8165680473372781
+[keybindings]
+[profiles]
+  [[default]]
+    font = DejaVu Sans Mono 12
+    show_titlebar = False
+    scroll_on_keystroke = False
+    scrollback_lines = 1000
+    palette = "#000000:#cd0000:#00cd00:#cdcd00:#0000ee:#cd00cd:#00cdcd:#e5e5e5:#7f7f7f:#ff0000:#00ff00:#ffff00:#5c5cff:#ff00ff:#00ffff:#ffffff"
+    use_system_font = False
+    copy_on_selection = True
+[layouts]
+  [[default]]
+    [[[window0]]]
+      type = Window
+      size = 900, 600
+      parent = ""
+    [[[child1]]]
+      type = Terminal
+      parent = window0
+      profile = default
+[plugins]

@@ -1,0 +1,5 @@
+2026-10-23T22:30:59.827Z INFO  [main] vectorcraft: VectorCraft 0.16.0, log file /home/lwh/.config/vectorcraft/logs/vectorcraft.log
+2026-10-23T22:30:59.831Z INFO  [main] vectorcraft: display GPUs (PCI vendor:device): 1002:1681
+2026-10-23T22:30:59.934Z INFO  [main] vectorcraft::gpu: graphics adapters: AMD Radeon 680M (RADV REMBRANDT) (Vulkan, IntegratedGpu, Vulkan:1002:1681, drives a display); llvmpipe (LLVM 19.1.7, 256 bits) (Vulkan, Cpu, Vulkan:10005:0000); AMD Radeon 680M (radeonsi, rembrandt, LLVM 19.1.7, DRM 3.61, 6.12.113+deb13-amd64) (Gl, Other, Gl:1002:0000)
+2026-10-23T22:30:59.934Z INFO  [main] vectorcraft::gpu: drawing on AMD Radeon 680M (RADV REMBRANDT) (Vulkan, IntegratedGpu): it drives a display
+2026-10-23T22:30:59.987Z INFO  [main] vectorcraft: rendering with AMD Radeon 680M (RADV REMBRANDT) (Vulkan, IntegratedGpu) (power preference None)

@@ -1,0 +1,6 @@
+[directory]
+nautilus-list-view-sort-column=search_relevance
+nautilus-list-view-sort-reversed=true
+nautilus-list-view-visible-columns=where;size;name;type;
+nautilus-icon-view-sort-by=search_relevance
+nautilus-icon-view-sort-reversed=true

@@ -1,0 +1,50 @@
+[Data Source]
+DisplayName=ppp821203@naver.com
+Enabled=true
+Parent=a20f06ace9717dbdb69f9ea8cb800d431dd0c5ad
+
+[Mail Submission]
+SentFolder=folder://local/Sent
+TransportUid=6825544eae268f7e8e939dbd8c5d099f19dade57
+RepliesToOriginFolder=false
+UseSentFolder=true
+
+[Mail Composition]
+Bcc=
+Cc=
+DraftsFolder=folder://local/Drafts
+ReplyStyle=default
+SignImip=true
+TemplatesFolder=folder://local/Templates
+StartBottom=inconsistent
+TopSignature=inconsistent
+Language=
+
+[Mail Identity]
+Address=ppp821203@naver.com
+Aliases=
+Name=이원호
+Organization=
+ReplyTo=ppp821203@naver.com
+SignatureUid=none
+
+[Pretty Good Privacy (OpenPGP)]
+AlwaysTrust=false
+EncryptToSelf=true
+KeyId=
+SigningAlgorithm=
+SignByDefault=false
+EncryptByDefault=false
+PreferInline=false
+LocateKeys=true
+
+[Message Disposition Notifications]
+ResponsePolicy=ask
+
+[Secure MIME (S/MIME)]
+EncryptionCertificate=
+EncryptByDefault=false
+EncryptToSelf=true
+SigningAlgorithm=
+SigningCertificate=
+SignByDefault=false

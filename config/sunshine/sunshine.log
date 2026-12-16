@@ -1,0 +1,93 @@
+[2026-01-03 18:17:39.627]: Info: Sunshine version: 2025.1225.11035 commit: a44c15219217011ef9c2e32730e4b16d518dfb3f
+[2026-01-03 18:17:39.627]: Info: Package Publisher: LizardByte
+[2026-01-03 18:17:39.627]: Info: Publisher Website: https://app.lizardbyte.dev
+[2026-01-03 18:17:39.627]: Info: Get support: https://app.lizardbyte.dev/support
+[2026-01-03 18:17:39.628]: Info: config: 'locale' = ko
+[2026-01-03 18:17:39.628]: Info: config: 'system_tray' = disabled
+[2026-01-03 18:17:39.631]: Error: Couldn't load cuda: -1
+[2026-01-03 18:17:39.631]: Info: Found display [wayland-0]
+[2026-01-03 18:17:39.631]: Info: Found interface: wl_output(4) version 4
+[2026-01-03 18:17:39.631]: Info: Found interface: zxdg_output_manager_v1(5) version 3
+[2026-01-03 18:17:39.631]: Info: Found interface: zwp_linux_dmabuf_v1(23) version 5
+[2026-01-03 18:17:39.631]: Warning: Missing Wayland wire for wlr-export-dmabuf
+[2026-01-03 18:17:39.631]: Info: /dev/dri/card0 -> amdgpu
+[2026-01-03 18:17:39.633]: Info: Found display [wayland-0]
+[2026-01-03 18:17:39.633]: Info: Found display [wayland-0]
+[2026-01-03 18:17:39.633]: Info: Found interface: wl_output(4) version 4
+[2026-01-03 18:17:39.633]: Info: Found interface: zxdg_output_manager_v1(5) version 3
+[2026-01-03 18:17:39.633]: Info: Found interface: zwp_linux_dmabuf_v1(23) version 5
+[2026-01-03 18:17:39.633]: Info: Resolution: 1600x900
+[2026-01-03 18:17:39.633]: Info: Offset: 0x0
+[2026-01-03 18:17:39.633]: Info: Logical size: 1600x900
+[2026-01-03 18:17:39.633]: Info: Name: HDMI-1
+[2026-01-03 18:17:39.633]: Info: Found monitor: XXX
+[2026-01-03 18:17:39.633]: Info: -------- Start of KMS monitor list --------
+[2026-01-03 18:17:39.634]: Info: Monitor 0 is HDMI-1: XXX
+[2026-01-03 18:17:39.634]: Info: --------- End of KMS monitor list ---------
+[2026-01-03 18:17:39.759]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
+[2026-01-03 18:17:39.759]: Info: Trying encoder [nvenc]
+[2026-01-03 18:17:39.759]: Info: Screencasting with KMS
+[2026-01-03 18:17:39.759]: Info: /dev/dri/card0 -> amdgpu
+[2026-01-03 18:17:39.761]: Error: Couldn't find monitor [0]
+[2026-01-03 18:17:39.761]: Info: /dev/dri/card0 -> amdgpu
+[2026-01-03 18:17:39.761]: Error: Couldn't find monitor [0]
+[2026-01-03 18:17:39.961]: Info: Screencasting with KMS
+[2026-01-03 18:17:39.961]: Info: /dev/dri/card0 -> amdgpu
+[2026-01-03 18:17:39.962]: Error: Couldn't find monitor [0]
+[2026-01-03 18:17:39.962]: Info: /dev/dri/card0 -> amdgpu
+[2026-01-03 18:17:39.962]: Error: Couldn't find monitor [0]
+[2026-01-03 18:17:40.163]: Info: Encoder [nvenc] failed
+[2026-01-03 18:17:40.163]: Info: Trying encoder [vaapi]
+[2026-01-03 18:17:40.164]: Info: Screencasting with KMS
+[2026-01-03 18:17:40.164]: Info: /dev/dri/card0 -> amdgpu
+[2026-01-03 18:17:40.164]: Info: Found monitor for DRM screencasting
+[2026-01-03 18:17:40.164]: Info: Found connector ID [101]
+[2026-01-03 18:17:40.164]: Info: Found cursor plane [76]
+[2026-01-03 18:17:40.182]: Info: Creating encoder [h264_vaapi]
+[2026-01-03 18:17:40.182]: Info: Color coding: SDR (Rec. 601)
+[2026-01-03 18:17:40.182]: Info: Color depth: 8-bit
+[2026-01-03 18:17:40.182]: Info: Color range: JPEG
+[2026-01-03 18:17:40.202]: Info: vaapi vendor: Mesa Gallium driver 25.0.7-2 for AMD Radeon 680M (radeonsi, rembrandt, LLVM 19.1.7, DRM 3.61, 6.12.57+deb13-amd64)
+[2026-01-03 18:17:40.203]: Info: Streaming bitrate is 1000000
+[2026-01-03 18:17:40.203]: Info: Using normal encoding mode
+[2026-01-03 18:17:40.203]: Info: Using default rate control
+[2026-01-03 18:17:40.240]: Info: Creating encoder [hevc_vaapi]
+[2026-01-03 18:17:40.240]: Info: Color coding: SDR (Rec. 601)
+[2026-01-03 18:17:40.240]: Info: Color depth: 8-bit
+[2026-01-03 18:17:40.240]: Info: Color range: JPEG
+[2026-01-03 18:17:40.257]: Info: vaapi vendor: Mesa Gallium driver 25.0.7-2 for AMD Radeon 680M (radeonsi, rembrandt, LLVM 19.1.7, DRM 3.61, 6.12.57+deb13-amd64)
+[2026-01-03 18:17:40.257]: Info: Streaming bitrate is 1000000
+[2026-01-03 18:17:40.257]: Info: Using normal encoding mode
+[2026-01-03 18:17:40.257]: Info: Using default rate control
+[2026-01-03 18:17:40.289]: Info: Creating encoder [av1_vaapi]
+[2026-01-03 18:17:40.289]: Info: Color coding: SDR (Rec. 601)
+[2026-01-03 18:17:40.289]: Info: Color depth: 8-bit
+[2026-01-03 18:17:40.289]: Info: Color range: JPEG
+[2026-01-03 18:17:40.305]: Info: vaapi vendor: Mesa Gallium driver 25.0.7-2 for AMD Radeon 680M (radeonsi, rembrandt, LLVM 19.1.7, DRM 3.61, 6.12.57+deb13-amd64)
+[2026-01-03 18:17:40.305]: Info: Streaming bitrate is 1000000
+[2026-01-03 18:17:40.305]: Error: [av1_vaapi @ 0x55cf5941a4c0] No usable encoding entrypoint found for profile VAProfileAV1Profile0 (32).
+[2026-01-03 18:17:40.305]: Error: Could not open codec [av1_vaapi]: Function not implemented
+[2026-01-03 18:17:40.308]: Info: Screencasting with KMS
+[2026-01-03 18:17:40.308]: Info: /dev/dri/card0 -> amdgpu
+[2026-01-03 18:17:40.308]: Info: Found monitor for DRM screencasting
+[2026-01-03 18:17:40.308]: Info: Found connector ID [101]
+[2026-01-03 18:17:40.308]: Info: Found cursor plane [76]
+[2026-01-03 18:17:40.318]: Info: Creating encoder [hevc_vaapi]
+[2026-01-03 18:17:40.318]: Info: Color coding: SDR (Rec. 709)
+[2026-01-03 18:17:40.318]: Info: Color depth: 10-bit
+[2026-01-03 18:17:40.318]: Info: Color range: JPEG
+[2026-01-03 18:17:40.335]: Info: vaapi vendor: Mesa Gallium driver 25.0.7-2 for AMD Radeon 680M (radeonsi, rembrandt, LLVM 19.1.7, DRM 3.61, 6.12.57+deb13-amd64)
+[2026-01-03 18:17:40.335]: Info: Streaming bitrate is 1000000
+[2026-01-03 18:17:40.335]: Info: Using normal encoding mode
+[2026-01-03 18:17:40.335]: Info: Using default rate control
+[2026-01-03 18:17:40.366]: Info: 
+[2026-01-03 18:17:40.367]: Info: // Ignore any errors mentioned above, they are not relevant. //
+[2026-01-03 18:17:40.367]: Info: 
+[2026-01-03 18:17:40.367]: Info: Found H.264 encoder: h264_vaapi [vaapi]
+[2026-01-03 18:17:40.367]: Info: Found HEVC encoder: hevc_vaapi [vaapi]
+[2026-01-03 18:17:40.368]: Info: No main thread features enabled, skipping event loop
+[2026-01-03 18:17:40.371]: Info: Configuration UI available at [https://localhost:47990]
+[2026-01-03 18:17:40.371]: Info: Adding avahi service lwh-main
+[2026-01-03 18:17:41.241]: Info: Avahi service lwh-main successfully established.
+[2026-01-03 18:30:13.634]: Error: Client failure: Daemon connection failed
+[2026-01-03 18:30:14.175]: Info: Terminate handler called
