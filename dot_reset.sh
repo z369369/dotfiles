@@ -13,7 +13,6 @@ ts="$(date +%F-%H%M%S)"
 declare -A targets=(
   [bash]="$HOME"
   [config]="$HOME/.config"
-  [local_bin]="$HOME/.local/bin"
   [local_share]="$HOME/.local/share"
 )
 

@@ -73,11 +73,6 @@ cd ~/.dot
 
 ts="$(date +%F-%H%M%S)"
 
-stow -t "$HOME" --adopt bash
-stow -t "$HOME/.config" --adopt config
-#stow -t "$HOME/.local/bin" --adopt local_bin
-#stow -t "$HOME/.local/share" --adopt local_share
-
 git add .
 git commit -m "backup-${ts}"
 git push
