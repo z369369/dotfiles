@@ -22,10 +22,8 @@ SRC=(
   ./Desktop ./git ./phone
   ./Downloads/program*
 )
-
-#nice -n 10 ionice -c3 rsync -aRh --delete \
-nice -n 10 ionice -c3 rsync -aRh --delete \
-  --info=stats1,progress2 \
+ 
+rsync -a --delete \
   --exclude='/.config/*/Cache/' \
   --exclude='/.config/*/Code Cache/' \
   --exclude='/.config/*/GPUCache/' \
