@@ -6,7 +6,7 @@
 #  - Always shows and confirms FROM -> TO
 #  - Supports one step at a time: 9->10, 10->11, 11->12, 12->13, ... (no skipping)
 #  - Automatically switches to archive.debian.org for end-of-life releases
-#  - snapper pre/post snapshots, pre-flight checks, logging, rollback instructions
+#  - snapper pre/post snapshots (optional), pre-flight checks, logging, rollback instructions
 #
 # Usage
 #   sudo ./debupgrade.sh --list                    # list versions and repo locations
@@ -15,6 +15,7 @@
 #   sudo ./debupgrade.sh --from 9 --to 10          # explicit (--from must match the running version)
 #   sudo ./debupgrade.sh --to trixie --yes         # codenames also work
 #   sudo ./debupgrade.sh --noninteractive          # keep existing files on config conflicts
+#   sudo ./debupgrade.sh --no-snapshot             # skip snapper (no snapshot, no rollback)
 
 set -Eeuo pipefail
 
@@ -34,6 +35,7 @@ LIST_ONLY=0
 CHECK_ONLY=0
 ASSUME_YES=0
 NONINTERACTIVE=0
+USE_SNAPPER=1
 PRE_NUM=""
 APT_BASE=()
 
@@ -55,6 +57,15 @@ confirm() {
 }
 
 print_rollback() {
+  if [[ -z $PRE_NUM ]]; then
+    cat <<EOF
+  No snapshot was taken, so there is no automatic rollback.
+  1) apt configuration backup: $BACKUP_DIR/apt
+  2) Package lists: $BACKUP_DIR/dpkg-selections.txt, $BACKUP_DIR/apt-manual.txt
+  3) If boot fails: sudo update-grub && sudo grub-install
+EOF
+    return 0
+  fi
   cat <<EOF
   1) Roll back to the snapshot (from a recovery environment / live USB if needed):
        sudo snapper -c $SNAPPER_CONFIG rollback $PRE_NUM
@@ -132,6 +143,7 @@ while [[ $# -gt 0 ]]; do
     --check) CHECK_ONLY=1 ;;
     --yes|-y) ASSUME_YES=1 ;;
     --noninteractive) NONINTERACTIVE=1 ;;
+    --no-snapshot|--no-snapper) USE_SNAPPER=0 ;;
     --from) FROM_ARG="${2:-}"; shift ;;
     --to)   TO_ARG="${2:-}";   shift ;;
     -h|--help) sed -n '2,20p' "$0"; exit 0 ;;
@@ -246,10 +258,25 @@ if [[ -n $holds ]]; then
   confirm "Continue?" || exit 1
 fi
 
-command -v snapper >/dev/null || die "snapper is not installed."
-snapper -c "$SNAPPER_CONFIG" get-config >/dev/null 2>&1 || die "snapper config '$SNAPPER_CONFIG' does not exist."
-info "/ filesystem: $(findmnt -no FSTYPE /), snapper config: $SNAPPER_CONFIG"
-if [[ $(findmnt -no TARGET /boot 2>/dev/null || true) == /boot || -d /boot/efi && $(findmnt -no TARGET /boot/efi 2>/dev/null || true) == /boot/efi ]]; then
+if (( USE_SNAPPER )); then
+  if ! command -v snapper >/dev/null; then
+    warn "snapper is not installed."
+    USE_SNAPPER=0
+  elif ! snapper -c "$SNAPPER_CONFIG" get-config >/dev/null 2>&1; then
+    warn "snapper config '$SNAPPER_CONFIG' does not exist."
+    USE_SNAPPER=0
+  fi
+  if (( ! USE_SNAPPER )); then
+    warn "Continuing without a snapshot means there is NO easy rollback."
+    confirm "Continue without a snapshot?" || exit 1
+  fi
+fi
+if (( USE_SNAPPER )); then
+  info "/ filesystem: $(findmnt -no FSTYPE /), snapper config: $SNAPPER_CONFIG"
+else
+  info "Snapshots disabled (no snapper). Only an apt/package-list backup will be made."
+fi
+if (( USE_SNAPPER )) && [[ $(findmnt -no TARGET /boot 2>/dev/null || true) == /boot || -d /boot/efi && $(findmnt -no TARGET /boot/efi 2>/dev/null || true) == /boot/efi ]]; then
   warn "If /boot or /boot/efi is a separate partition, it is not included in snapshots (/boot is backed up with tar)."
 fi
 
@@ -297,10 +324,14 @@ if [[ $(findmnt -no TARGET /boot 2>/dev/null || true) == /boot ]]; then
   tar -C / -czf "$BACKUP_DIR/boot.tar.gz" boot
 fi
 
-info "Creating snapper pre snapshot..."
-PRE_NUM=$(snapper -c "$SNAPPER_CONFIG" create --type pre --print-number \
-  --cleanup-algorithm number --description "debupgrade: $FROM($FROM_VER) -> $TARGET($TO_VER) (before)")
-info "Snapshot #$PRE_NUM created"
+if (( USE_SNAPPER )); then
+  info "Creating snapper pre snapshot..."
+  PRE_NUM=$(snapper -c "$SNAPPER_CONFIG" create --type pre --print-number \
+    --cleanup-algorithm number --description "debupgrade: $FROM($FROM_VER) -> $TARGET($TO_VER) (before)")
+  info "Snapshot #$PRE_NUM created"
+else
+  warn "Skipping snapshot (snapper not used)."
+fi
 
 # ---------- 4. Switch repositories ----------
 if (( ${#THIRD[@]} )); then
@@ -385,9 +416,11 @@ info "Cleaning up unneeded packages"
 apt-get -y autoremove --purge || true
 apt-get -y clean
 
-info "Creating snapper post snapshot..."
-snapper -c "$SNAPPER_CONFIG" create --type post --pre-number "$PRE_NUM" \
-  --cleanup-algorithm number --description "debupgrade: $FROM($FROM_VER) -> $TARGET($TO_VER) (after)" >/dev/null
+if [[ -n $PRE_NUM ]]; then
+  info "Creating snapper post snapshot..."
+  snapper -c "$SNAPPER_CONFIG" create --type post --pre-number "$PRE_NUM" \
+    --cleanup-algorithm number --description "debupgrade: $FROM($FROM_VER) -> $TARGET($TO_VER) (after)" >/dev/null
+fi
 
 # ---------- 7. Wrap-up ----------
 . /etc/os-release
@@ -404,7 +437,7 @@ Log:           $LOG
  - Disabled third-party repositories remain as '*.debupgrade-disabled'.
    Check whether they support $TARGET, then rename them back.
  - To go to the next release, reboot and run this again (e.g. $TO_VER -> $((TO_VER+1))).
- - If something goes wrong, roll back to snapshot #$PRE_NUM:
+ - If something goes wrong, see the rollback notes below:
 EOF
 print_rollback
 
