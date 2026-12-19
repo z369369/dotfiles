@@ -10,7 +10,6 @@
 
 # 대상 디렉토리 설정 (여러 개 지정 가능)
 TARGET_DIRS=(
-    "/home/lwh/phone/DCIM/Screenshots"
     "/home/lwh/phone/Pictures/Screenshots"
 )
 
