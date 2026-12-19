@@ -170,6 +170,8 @@ aupdate() {
     #flatpak update -y
     sudo -S apt update -y < ~/.key
     sudo -S apt upgrade -y < ~/.key
+    sudo -S apt autoremove -y < ~/.key
+    sudo -S apt autoclean -y < ~/.key
 }
 
 scale() {
@@ -194,8 +196,6 @@ cscan() {
         --exclude-dir='/venv(/|$)' \
         ~/phone ~/git ~/Downloads > /home/lwh/.local/bin/log/clamav.log 2>&1 &
 }
-
-alias aclean='flatpak uninstall --unused -y && cat ~/.key | sudo -S apt autoremove --purge && sudo apt clean'
 
 alias bat='batcat --style=plain'
 alias bslist='find ~/.local/bin -maxdepth 1 -type f -executable | sort -r | fzf'
