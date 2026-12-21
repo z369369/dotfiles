@@ -63,3 +63,4 @@ calendar:indeterminate {
     color: #6c7086;
 }
 /* ========[E] 달력======== */
+#docklike-plugin button { padding: 0px; margin: 0px 4px }

@@ -13,18 +13,12 @@
       <property name="size" type="uint" value="26"/>
       <property name="plugin-ids" type="array">
         <value type="int" value="16"/>
-        <value type="int" value="7"/>
-        <value type="int" value="10"/>
-        <value type="int" value="5"/>
-        <value type="int" value="11"/>
-        <value type="int" value="3"/>
-        <value type="int" value="18"/>
-        <value type="int" value="14"/>
+        <value type="int" value="2"/>
         <value type="int" value="21"/>
         <value type="int" value="22"/>
-        <value type="int" value="2"/>
-        <value type="int" value="27"/>
+        <value type="int" value="14"/>
         <value type="int" value="15"/>
+        <value type="int" value="27"/>
         <value type="int" value="4"/>
         <value type="int" value="28"/>
         <value type="int" value="13"/>
@@ -53,10 +47,10 @@
   <property name="plugins" type="empty">
     <property name="plugin-4" type="string" value="pager">
       <property name="rows" type="uint" value="1"/>
-      <property name="wrap-workspaces" type="bool" value="true"/>
+      <property name="wrap-workspaces" type="bool" value="false"/>
       <property name="miniature-view" type="bool" value="true"/>
       <property name="workspace-scrolling" type="bool" value="true"/>
-      <property name="numbering" type="bool" value="false"/>
+      <property name="numbering" type="bool" value="true"/>
     </property>
     <property name="plugin-6" type="string" value="systray">
       <property name="square-icons" type="bool" value="false"/>
@@ -135,31 +129,6 @@
       <property name="appearance" type="uint" value="0"/>
       <property name="ask-confirmation" type="bool" value="true"/>
     </property>
-    <property name="plugin-10" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17773684571.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-5" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17773694251.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-11" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17773697405.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-3" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17773712661.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-7" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17773712972.desktop"/>
-      </property>
-    </property>
     <property name="plugin-14" type="string" value="launcher">
       <property name="items" type="array">
         <value type="string" value="17773805851.desktop"/>
@@ -181,12 +150,12 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
+        <value type="string" value="xfce-session-settings.desktop"/>
         <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
         <value type="string" value="xfce-wmtweaks-settings.desktop"/>
         <value type="string" value="xfce-workspaces-settings.desktop"/>
         <value type="string" value="com.valvesoftware.Steam.desktop"/>
         <value type="string" value="xfce4-color-settings.desktop"/>
-        <value type="string" value="xfce-session-settings.desktop"/>
         <value type="string" value="pdfcraft.desktop"/>
         <value type="string" value="xfce4-run.desktop"/>
         <value type="string" value="io.github.linx_systems.ClamUI.desktop"/>
@@ -256,11 +225,6 @@
     <property name="plugin-2" type="string" value="launcher">
       <property name="items" type="array">
         <value type="string" value="17909185211.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-18" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17956478261.desktop"/>
       </property>
     </property>
   </property>
