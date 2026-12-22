@@ -1,0 +1,3 @@
+xfconf-query -c xfce4-power-manager -l -v
+
+xfconf-query -c xfce4-power-manager -p /xfce4-power-manager/inactivity-on-ac -s 600
