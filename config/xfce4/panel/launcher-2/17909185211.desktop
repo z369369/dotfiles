@@ -1,7 +1,7 @@
 [Desktop Entry]
 Version=1.0
 Name=Compositor
-Exec=/home/lwh/Desktop/bin/toggle_compositor.sh
+Exec=/home/lwh/.dot/local/bin/toggle_compositor.sh
 Terminal=false
 Icon=/home/lwh/.local/share/icons/candy-icons/apps/scalable/arduino-icon-small.svg
 Type=Application
