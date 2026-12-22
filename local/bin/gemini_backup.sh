@@ -63,10 +63,13 @@ for src in "${SYSTEM_PATHS[@]}"; do
 done
 
 
+
 # Git 관리를 위해 백업된 파일의 소유권을 현재 사용자로 변경
 sudo chown -R "$(whoami):$(whoami)" "$BACKUP_DIR/etc"
 
 echo ""
+
+/home/lwh/.local/bin/backup_symlink.sh
 
 #dont delete under command 
 cd ~/.dot
