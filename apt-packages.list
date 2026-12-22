@@ -317,6 +317,7 @@ xdg-desktop-portal-xapp
 xdg-user-dirs
 xdg-user-dirs-gtk
 xfce4
+xfce4-appmenu-plugin
 xfce4-docklike-plugin
 xfce4-genmon-plugin
 xfce4-goodies
@@ -325,6 +326,7 @@ xfce4-notifyd
 xfce4-power-manager
 xfce4-screensaver
 xfce4-terminal
+xfce4-windowck-plugin
 xfonts-scalable
 xvfb
 xz-utils
