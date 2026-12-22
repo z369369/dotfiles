@@ -2,6 +2,8 @@ adb
 adduser
 amd64-microcode
 apg
+appmenu-gtk3-module
+appmenu-registrar
 apt
 apt-listchanges
 apt-utils

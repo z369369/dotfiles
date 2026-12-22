@@ -15,3 +15,6 @@ fi
 #/home/lwh/.local/bin/rename_screenshot.sh
 /home/lwh/.local/bin/opti_img.sh
 /home/lwh/.local/bin/merge_dcim_pictures.sh
+
+#xfconf-query -c xfce4-panel -p "$p/expand" -n -t bool -s false
+xfconf-query -c xfce4-panel -p /plugins/plugin-23/plugins/plugin-23/expand -s false

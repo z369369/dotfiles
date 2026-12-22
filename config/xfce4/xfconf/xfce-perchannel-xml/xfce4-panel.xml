@@ -152,9 +152,9 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
+        <value type="string" value="xfce-session-settings.desktop"/>
         <value type="string" value="google-chrome.desktop"/>
         <value type="string" value="xfce4-power-manager-settings.desktop"/>
-        <value type="string" value="xfce-session-settings.desktop"/>
         <value type="string" value="io.github.giantpinkrobots.flatsweep.desktop"/>
         <value type="string" value="xfce-keyboard-settings.desktop"/>
         <value type="string" value="im-config.desktop"/>
@@ -228,7 +228,7 @@
     <property name="plugin-23" type="string" value="appmenu">
       <property name="plugins" type="empty">
         <property name="plugin-23" type="empty">
-          <property name="expand" type="bool" value="false"/>
+          <property name="expand" type="bool" value="true"/>
           <property name="compact-mode" type="bool" value="false"/>
           <property name="bold-application-name" type="bool" value="false"/>
         </property>
@@ -236,4 +236,5 @@
     </property>
     <property name="plugin-10" type="string" value="wckmenu-plugin"/>
   </property>
+  <property name="expand" type="bool" value="false"/>
 </channel>
