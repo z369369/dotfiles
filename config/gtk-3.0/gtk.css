@@ -64,14 +64,3 @@ calendar:indeterminate {
 }
 /* ========[E] 달력======== */
 #docklike-plugin button { padding: 0px; margin: 0px 4px }
-
-/* xfce4-appmenu-plugin: 메뉴 글자 크기와 간격 줄이기 */
-menubar.-vala-panel-appmenu-private > menuitem label {
-    font-size: 10pt;        /* 글자 크기 */
-}
-
-menubar.-vala-panel-appmenu-private > menuitem {
-    padding-left: 4px;     /* 메뉴 사이 간격 */
-    padding-right: 4px;
-    min-width: 0;
-}

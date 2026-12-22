@@ -12,16 +12,15 @@
       <property name="icon-size" type="uint" value="0"/>
       <property name="size" type="uint" value="26"/>
       <property name="plugin-ids" type="array">
-        <value type="int" value="10"/>
-        <value type="int" value="23"/>
-        <value type="int" value="5"/>
         <value type="int" value="16"/>
         <value type="int" value="15"/>
         <value type="int" value="2"/>
         <value type="int" value="21"/>
         <value type="int" value="22"/>
         <value type="int" value="14"/>
+        <value type="int" value="5"/>
         <value type="int" value="4"/>
+        <value type="int" value="3"/>
         <value type="int" value="13"/>
         <value type="int" value="20"/>
         <value type="int" value="17"/>
@@ -152,6 +151,7 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
+        <value type="string" value="org.libreoffice.LibreOffice.calc.desktop"/>
         <value type="string" value="xfce-session-settings.desktop"/>
         <value type="string" value="google-chrome.desktop"/>
         <value type="string" value="xfce4-power-manager-settings.desktop"/>
@@ -161,7 +161,6 @@
         <value type="string" value="com.github.tchx84.Flatseal.desktop"/>
         <value type="string" value="stacer.desktop"/>
         <value type="string" value="com.valvesoftware.Steam.desktop"/>
-        <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
       </property>
       <property name="favorites" type="array">
         <value type="string" value="xfce4-web-browser.desktop"/>
@@ -225,16 +224,10 @@
       <property name="expand" type="bool" value="true"/>
       <property name="style" type="uint" value="0"/>
     </property>
-    <property name="plugin-23" type="string" value="appmenu">
-      <property name="plugins" type="empty">
-        <property name="plugin-23" type="empty">
-          <property name="expand" type="bool" value="true"/>
-          <property name="compact-mode" type="bool" value="false"/>
-          <property name="bold-application-name" type="bool" value="false"/>
-        </property>
-      </property>
+    <property name="plugin-3" type="string" value="separator">
+      <property name="expand" type="bool" value="true"/>
+      <property name="style" type="uint" value="0"/>
     </property>
-    <property name="plugin-10" type="string" value="wckmenu-plugin"/>
   </property>
   <property name="expand" type="bool" value="false"/>
 </channel>
