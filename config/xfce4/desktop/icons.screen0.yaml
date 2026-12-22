@@ -38,13 +38,13 @@ configs:
     "/home/lwh/Desktop/applications":
       row: 5
       col: 0
+    "/home/lwh/Desktop/etc":
+      row: 6
+      col: 0
     "/home/lwh/Documents":
       row: 0
       col: 0
       last_seen: 1785054051240475
-    "/home/lwh/Desktop/etc":
-      row: 6
-      col: 0
     "/home/lwh/Desktop/50_Clipping":
       row: 6
       col: 0

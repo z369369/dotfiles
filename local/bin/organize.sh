@@ -18,7 +18,7 @@ shopt -s nullglob
 SRC=(
   ./.credentials ./.key ./.ssh
   ./.dot ./.mozilla ./.fonts ./.icons 
-  ./Desktop ./git ./phone
+  ./git ./phone
 )
  
 rsync -a --delete \
