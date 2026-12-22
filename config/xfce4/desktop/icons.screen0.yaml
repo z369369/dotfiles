@@ -92,6 +92,9 @@ configs:
     "/home/lwh/Desktop/gemini_backup.sh":
       row: 0
       col: 0
+    "/home/lwh/Desktop/Desktop":
+      row: 5
+      col: 0
     "/home/lwh/Desktop/Screenshots":
       row: 9
       col: 0

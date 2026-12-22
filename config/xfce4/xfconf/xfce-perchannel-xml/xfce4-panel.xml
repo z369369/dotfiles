@@ -150,16 +150,16 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
+        <value type="string" value="xfce-keyboard-settings.desktop"/>
+        <value type="string" value="im-config.desktop"/>
+        <value type="string" value="com.github.tchx84.Flatseal.desktop"/>
+        <value type="string" value="stacer.desktop"/>
+        <value type="string" value="com.valvesoftware.Steam.desktop"/>
         <value type="string" value="io.github.giantpinkrobots.flatsweep.desktop"/>
         <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
         <value type="string" value="it.mijorus.gearlever.desktop"/>
         <value type="string" value="io.github.linx_systems.ClamUI.desktop"/>
         <value type="string" value="xfce-session-settings.desktop"/>
-        <value type="string" value="xfce-wmtweaks-settings.desktop"/>
-        <value type="string" value="xfce-workspaces-settings.desktop"/>
-        <value type="string" value="com.valvesoftware.Steam.desktop"/>
-        <value type="string" value="xfce4-color-settings.desktop"/>
-        <value type="string" value="pdfcraft.desktop"/>
       </property>
       <property name="favorites" type="array">
         <value type="string" value="xfce4-web-browser.desktop"/>
