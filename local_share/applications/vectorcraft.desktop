@@ -10,11 +10,11 @@ Icon=/home/lwh/Downloads/program_linux/.icons/vectorcraft
 TryExec=/home/lwh/Downloads/program_linux/vectorcraft.appimage
 Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/vectorcraft.appimage %F
 Terminal=false
-MimeType=image/svg+xml;application/pdf;application/x-vectorcraft;image/svg+xml-compressed;application/illustrator;application/x-ai-template;image/png;image/jpeg;image/gif;image/webp;image/tiff;image/bmp;application/x-vectorcraft-template;image/vnd.dxf;image/emf;image/wmf;image/x-eps;application/x-affinity;
+MimeType=image/svg+xml;application/pdf;application/x-vectorcraft;image/svg+xml-compressed;application/illustrator;application/x-ai-template;image/png;image/jpeg;image/gif;image/webp;image/tiff;image/bmp;application/x-vectorcraft-template;image/vnd.dxf;image/emf;image/wmf;image/x-eps;application/x-affinity;image/vnd.dwg;image/x-dwg-standards;image/x-dwg-template;application/vnd.hp-hpgl;application/x-hpgl-plot;
 Categories=Graphics;2DGraphics;VectorGraphics;
 Keywords=vector;illustration;svg;pdf;drawing;bezier;
 Keywords[ru]=вектор;векторная графика;иллюстрация;svg;pdf;рисование;безье;кривые;
 StartupNotify=true
 StartupWMClass=ai.storyteller.vectorcraft
-X-AppImage-Version=0.25.3
+X-AppImage-Version=0.27.0
 X-AppImage-Name=VectorCraft

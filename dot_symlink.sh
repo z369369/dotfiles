@@ -174,17 +174,6 @@ L 1000 1000 /home/lwh/Downloads/Download_phone /home/lwh/phone/Download
 L 1000 1000 /home/lwh/Downloads/clipping /home/lwh/Documents/001_lwh/50_inbox/clipping
 L 1000 1000 /home/lwh/.npm/_npx/e41f203b7505f1fb/node_modules/.bin/playwright ../playwright/cli.js
 L 1000 1000 /home/lwh/.npm/_npx/e41f203b7505f1fb/node_modules/.bin/playwright-core ../playwright-core/cli.js
-L 1000 1000 /home/lwh/.wine/dosdevices/c: ../drive_c
-L 1000 1000 /home/lwh/.wine/dosdevices/com1 /dev/ttyS0
-L 1000 1000 /home/lwh/.wine/dosdevices/com2 /dev/ttyS1
-L 1000 1000 /home/lwh/.wine/dosdevices/com3 /dev/ttyS2
-L 1000 1000 /home/lwh/.wine/dosdevices/com4 /dev/ttyS3
-L 1000 1000 /home/lwh/.wine/dosdevices/z: /
-L 1000 1000 /home/lwh/.wine/drive_c/users/lwh/내\ 그림 /home/lwh/Pictures
-L 1000 1000 /home/lwh/.wine/drive_c/users/lwh/내\ 문서 /home/lwh/Documents
-L 1000 1000 /home/lwh/.wine/drive_c/users/lwh/내\ 비디오 /home/lwh/Videos
-L 1000 1000 /home/lwh/.wine/drive_c/users/lwh/내\ 음악 /home/lwh/Music
-L 1000 1000 /home/lwh/.wine/drive_c/users/lwh/바탕화면 /home/lwh/Desktop
 L 1000 1000 /home/lwh/git/backup/crawl_job/.venv/lib64 lib
 L 1000 1000 /home/lwh/git/backup/crawl_job/.venv/bin/python python3
 L 1000 1000 /home/lwh/git/backup/crawl_job/.venv/bin/python3 /usr/bin/python3

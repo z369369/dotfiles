@@ -16,5 +16,5 @@ Keywords=cad;drafting;dxf;dwg;drawing;engineering;architecture;mechanical;
 Keywords[ru]=cad;сапр;черчение;чертёж;dxf;dwg;инженерия;архитектура;машиностроение;
 StartupNotify=true
 StartupWMClass=ai.storyteller.cadcraft
-X-AppImage-Version=0.21.0
+X-AppImage-Version=0.22.1
 X-AppImage-Name=CADCraft
