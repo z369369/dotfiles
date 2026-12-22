@@ -1,7 +1,7 @@
 [Desktop Entry]
 Version=1.0
 Name=Organize
-Exec=/home/lwh/Desktop/bin/organize.sh
+Exec=/home/lwh/.dot/local/bin/organize.sh
 Terminal=false
 #X-MultipleArgs=false
 Icon=/home/lwh/.local/share/icons/candy-icons/apps/scalable/aptdaemon-upgrade.svg

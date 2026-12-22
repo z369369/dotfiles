@@ -3,6 +3,6 @@ Encoding=UTF-8
 Version=1.0
 Type=Application
 NoDisplay=true
-Exec=/home/lwh/Desktop/bin/vm.sh %f
+Exec=/home/lwh/.dot/local/bin/vm.sh %f
 Name=vm.sh
 Comment=Custom definition for vm.sh
