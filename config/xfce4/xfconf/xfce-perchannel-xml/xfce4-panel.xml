@@ -18,7 +18,7 @@
         <value type="int" value="21"/>
         <value type="int" value="22"/>
         <value type="int" value="14"/>
-        <value type="int" value="27"/>
+        <value type="int" value="5"/>
         <value type="int" value="4"/>
         <value type="int" value="28"/>
         <value type="int" value="13"/>
@@ -96,6 +96,7 @@
       <property name="icon-size" type="int" value="22"/>
       <property name="single-row" type="bool" value="false"/>
       <property name="hide-new-items" type="bool" value="false"/>
+      <property name="symbolic-icons" type="bool" value="false"/>
     </property>
     <property name="plugin-8" type="string" value="clock">
       <property name="digital-time-font" type="string" value="Sans 10"/>
@@ -214,10 +215,6 @@
     </property>
     <property name="plugin-13" type="string" value="genmon"/>
     <property name="plugin-15" type="string" value="docklike"/>
-    <property name="plugin-27" type="string" value="separator">
-      <property name="expand" type="bool" value="true"/>
-      <property name="style" type="uint" value="0"/>
-    </property>
     <property name="plugin-28" type="string" value="separator">
       <property name="expand" type="bool" value="true"/>
       <property name="style" type="uint" value="0"/>
@@ -226,6 +223,10 @@
       <property name="items" type="array">
         <value type="string" value="17909185211.desktop"/>
       </property>
+    </property>
+    <property name="plugin-5" type="string" value="separator">
+      <property name="expand" type="bool" value="true"/>
+      <property name="style" type="uint" value="0"/>
     </property>
   </property>
 </channel>
