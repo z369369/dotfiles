@@ -31,8 +31,8 @@ do
 	echo ""
 done
 
-cp -f /home/lwh/git/zzz_ani-cli/ani-cli /home/lwh/.local/bin/ani-cli
-cp -f /home/lwh/git/zzz_dra-cla/dra-cla /home/lwh/.local/bin/dra-cla
-cp -f /home/lwh/git/zzz_jerry/jerry.sh /home/lwh/.local/bin/jerry
-cp -f /home/lwh/git/zzz_lobster/lobster.sh /home/lwh/.local/bin/lobster
+cp -f /home/lwh/git/zzz_ani-cli/ani-cli /home/lwh/.dot/local/bin/ani-cli
+cp -f /home/lwh/git/zzz_dra-cla/dra-cla /home/lwh/.dot/local/bin/dra-cla
+cp -f /home/lwh/git/zzz_jerry/jerry.sh /home/lwh/.dot/local/bin/jerry
+cp -f /home/lwh/git/zzz_lobster/lobster.sh /home/lwh/.dot/local/bin/lobster
 

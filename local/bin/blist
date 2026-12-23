@@ -1,7 +1,7 @@
 #!/bin/bash
-# @DESC: ~/.local/bin 스크립트 목록 및 설명 출력
+# @DESC: ~/.dot/local/bin 스크립트 목록 및 설명 출력
 
-DIR="${HOME}/.local/bin"
+DIR="${HOME}/.dot/local/bin"
 
 BOLD="\033[1m"
 BWHITE="\033[37m\033[36m"

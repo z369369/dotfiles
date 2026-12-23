@@ -187,10 +187,10 @@ fi
 # ------------------------------------------------------------------
 # [4/6] Restore user local binaries/scripts
 # ------------------------------------------------------------------
-#echo "[4/6] Restoring user local binaries and shell scripts ($HOME/.local/bin)..."
-#if sync_user_dir "local-bin" "$HOME/.local/bin"; then
+#echo "[4/6] Restoring user local binaries and shell scripts ($HOME/.dot/local/bin)..."
+#if sync_user_dir "local-bin" "$HOME/.dot/local/bin"; then
     # git only stores the executable bit, so explicitly make scripts executable to be safe
-#    find "$HOME/.local/bin" -maxdepth 1 -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} +
+#    find "$HOME/.dot/local/bin" -maxdepth 1 -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} +
 #fi
  
 # ------------------------------------------------------------------

@@ -69,7 +69,7 @@ sudo chown -R "$(whoami):$(whoami)" "$BACKUP_DIR/etc"
 
 echo ""
 
-/home/lwh/.local/bin/backup_symlink.sh
+/home/lwh/.dot/local/bin/backup_symlink.sh
 
 #dont delete under command 
 cd ~/.dot

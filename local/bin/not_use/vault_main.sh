@@ -11,7 +11,7 @@ if [ "$1" != "now" ]; then
 fi
 
 #[protection]do not excute DCIM, pictures duplicate
-/home/lwh/.local/bin/opti_img.sh
+/home/lwh/.dot/local/bin/opti_img.sh
 
-/home/lwh/.local/bin/vault_image.sh 001_lwh
-/home/lwh/.local/bin/vault_backup.sh 001_lwh
+/home/lwh/.dot/local/bin/vault_image.sh 001_lwh
+/home/lwh/.dot/local/bin/vault_backup.sh 001_lwh
