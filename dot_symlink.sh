@@ -156,9 +156,6 @@ L 1000 1000 /home/lwh/.config/microsoft-edge-dev ../.dot/config/microsoft-edge-d
 L 1000 1000 /home/lwh/.config/microsoftedge ../.dot/config/microsoftedge
 L 1000 1000 /home/lwh/.config/eden ../.dot/config/yuzu
 L 1000 1000 /home/lwh/.config/yuzu ../.dot/config/yuzu
-L 1000 1000 /home/lwh/.config/Antigravity/SingletonLock lwh-main-3546
-L 1000 1000 /home/lwh/.config/Antigravity/SingletonSocket /tmp/scoped_dirB7f3rZ/SingletonSocket
-L 1000 1000 /home/lwh/.config/Antigravity/SingletonCookie 10277076938529962505
 L 1000 1000 /home/lwh/.config/chromium-backup/SingletonLock lwh-main-2576
 L 1000 1000 /home/lwh/.config/chromium-backup/SingletonSocket /tmp/org.chromium.Chromium.Kv5637/SingletonSocket
 L 1000 1000 /home/lwh/.config/chromium-backup/SingletonCookie 3160080369381760389
@@ -171,7 +168,7 @@ L 1000 1000 /home/lwh/Desktop/.desktop_local /home/lwh/.dot/local_share/applicat
 L 1000 1000 /home/lwh/Desktop/.desktop_flatpak /home/lwh/.local/share/flatpak/exports/share/applications
 L 1000 1000 /home/lwh/Desktop/.bin /home/lwh/.dot/local/bin
 L 1000 1000 /home/lwh/.mozilla/firefox/de7gnyx1.default /run/user/1000/psd/lwh-firefox-de7gnyx1.default
-L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.1:+1947
+L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.1:+1913
 L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr /run/user/1000/psd/lwh-firefox-nxplkhdt.default-esr
 L 1000 1000 /home/lwh/Downloads/Download_phone /home/lwh/phone/Download
 L 1000 1000 /home/lwh/Downloads/clipping /home/lwh/Documents/001_lwh/50_inbox/clipping

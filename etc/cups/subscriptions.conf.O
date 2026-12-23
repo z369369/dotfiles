@@ -1,6 +1,6 @@
 # Subscription configuration file for CUPS v2.4.10
 # Written by cupsd
-NextSubscriptionId 1786
+NextSubscriptionId 1788
 <Subscription 1784>
 Events printer-changed
 Owner root
@@ -16,5 +16,5 @@ Recipient dbus://
 LeaseDuration 86400
 Interval 0
 ExpirationTime 1798092881
-NextEventId 2
+NextEventId 4
 </Subscription>
