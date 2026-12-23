@@ -48,14 +48,11 @@ configs:
     "/home/lwh/Desktop/50_Clipping":
       row: 6
       col: 0
-    "/home/lwh/Desktop/fss_2026-10-14_08-11-02.png":
+    "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-12-22_17-23-18.png":
       row: 0
       col: 0
     "/home/lwh/Desktop/local_bin":
       row: 1
-      col: 0
-    "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-12-22_17-23-18.png":
-      row: 0
       col: 0
     "/home/lwh":
       row: 0
@@ -91,6 +88,9 @@ configs:
       col: 0
     "/home/lwh/Desktop/Eden-Linux-v0.2.1-game_emulator.AppImage":
       row: 1
+      col: 0
+    "/home/lwh/Desktop/fss_2026-10-14_08-11-02.png":
+      row: 0
       col: 0
     "/home/lwh/Desktop/gemini_backup.sh":
       row: 0
@@ -149,14 +149,14 @@ configs:
     "/home/lwh/Desktop/prompt.txt":
       row: 8
       col: 0
-    "realme X50 5G":
-      row: 0
-      col: 0
-      last_seen: 1786744532851558
     "2025-09-06-12-06-13-00":
       row: 0
       col: 0
       last_seen: 1777695255362344
+    "realme X50 5G":
+      row: 0
+      col: 0
+      last_seen: 1786744532851558
     "6506-0BF9":
       row: 5
       col: 0

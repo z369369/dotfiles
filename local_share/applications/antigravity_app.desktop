@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Antigravity App
+GenericName=Agentic Desktop Application
+Comment=Antigravity - Agentic Desktop Application
+Icon=/home/lwh/Downloads/program_linux/.icons/antigravity_app
+TryExec=/home/lwh/Downloads/program_linux/antigravity_app.appimage
+Exec=env DESKTOPINTEGRATION=1 /home/lwh/Downloads/program_linux/antigravity_app.appimage --no-sandbox %U
+Terminal=false
+MimeType=x-scheme-handler/antigravity;
+Categories=Development;
+StartupWMClass=antigravity-app
+X-AppImage-Version=2.43.0
+X-AppImage-Name=Antigravity App

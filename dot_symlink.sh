@@ -156,6 +156,9 @@ L 1000 1000 /home/lwh/.config/microsoft-edge-dev ../.dot/config/microsoft-edge-d
 L 1000 1000 /home/lwh/.config/microsoftedge ../.dot/config/microsoftedge
 L 1000 1000 /home/lwh/.config/eden ../.dot/config/yuzu
 L 1000 1000 /home/lwh/.config/yuzu ../.dot/config/yuzu
+L 1000 1000 /home/lwh/.config/Antigravity/SingletonLock lwh-main-3546
+L 1000 1000 /home/lwh/.config/Antigravity/SingletonSocket /tmp/scoped_dirB7f3rZ/SingletonSocket
+L 1000 1000 /home/lwh/.config/Antigravity/SingletonCookie 10277076938529962505
 L 1000 1000 /home/lwh/.config/chromium-backup/SingletonLock lwh-main-2576
 L 1000 1000 /home/lwh/.config/chromium-backup/SingletonSocket /tmp/org.chromium.Chromium.Kv5637/SingletonSocket
 L 1000 1000 /home/lwh/.config/chromium-backup/SingletonCookie 3160080369381760389
@@ -294,4 +297,4 @@ L 1000 1000 /home/lwh/.xfce4 .dot/bash/.xfce4
 L 1000 1000 /home/lwh/.xinputrc .dot/bash/.xinputrc
 L 1000 1000 /home/lwh/.xprofile .dot/bash/.xprofile
 L 1000 1000 /home/lwh/Templates .dot/bash/Templates
-L 1000 1000 /home/lwh/.gemini/antigravity-cli/cli.log log/cli-20261223_143712.log
+L 1000 1000 /home/lwh/.gemini/antigravity-cli/cli.log log/cli-20261223_145522.log

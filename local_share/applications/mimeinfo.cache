@@ -92,6 +92,7 @@ video/webm=filmcraft.desktop;
 video/x-m4v=filmcraft.desktop;
 video/x-matroska=filmcraft.desktop;
 video/x-msvideo=filmcraft.desktop;
+x-scheme-handler/antigravity=antigravity_app.desktop;
 x-scheme-handler/bitcoin=electrum_bitcoin_wallet.appimage_4_5_8.desktop;electrum_bitcoin_wallet.desktop;
 x-scheme-handler/discord-712465656758665259=discord-712465656758665259.desktop;
 x-scheme-handler/lightning=electrum_bitcoin_wallet.appimage_4_5_8.desktop;electrum_bitcoin_wallet.desktop;
