@@ -1,2 +1,3 @@
 
 config/rclone/rclone.conf
+local/bin/agy
