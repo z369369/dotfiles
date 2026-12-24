@@ -1,0 +1,2 @@
+ln -s /home/lwh/phone/Config/.ssh /home/lwh/.ssh
+ln -s /home/lwh/phone/Config/.credentials /home/lwh/.credentials

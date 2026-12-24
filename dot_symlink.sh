@@ -168,7 +168,7 @@ L 1000 1000 /home/lwh/Desktop/.desktop_local /home/lwh/.dot/local_share/applicat
 L 1000 1000 /home/lwh/Desktop/.desktop_flatpak /home/lwh/.local/share/flatpak/exports/share/applications
 L 1000 1000 /home/lwh/Desktop/.bin /home/lwh/.dot/local/bin
 L 1000 1000 /home/lwh/.mozilla/firefox/de7gnyx1.default /run/user/1000/psd/lwh-firefox-de7gnyx1.default
-L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.1:+1913
+L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.1:+3456
 L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr /run/user/1000/psd/lwh-firefox-nxplkhdt.default-esr
 L 1000 1000 /home/lwh/Downloads/Download_phone /home/lwh/phone/Download
 L 1000 1000 /home/lwh/Downloads/clipping /home/lwh/Documents/001_lwh/50_inbox/clipping
@@ -295,3 +295,5 @@ L 1000 1000 /home/lwh/.xinputrc .dot/bash/.xinputrc
 L 1000 1000 /home/lwh/.xprofile .dot/bash/.xprofile
 L 1000 1000 /home/lwh/Templates .dot/bash/Templates
 L 1000 1000 /home/lwh/.gemini/antigravity-cli/cli.log log/cli-20261223_145522.log
+L 1000 1000 /home/lwh/.ssh /home/lwh/phone/Config/.ssh
+L 1000 1000 /home/lwh/.credentials /home/lwh/phone/Config/.credentials
