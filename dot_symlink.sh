@@ -229,15 +229,6 @@ L 1000 1000 /home/lwh/.dot/config/font-manager/Collections.json ../../.dot/confi
 L 1000 1000 /home/lwh/.dot/config/pulse/b2f66fca22c841d591fedddf9494a0c8-runtime /tmp/pulse-PKdhtXMmr18n
 L 1000 1000 /home/lwh/.dot/config/menus/gnome-applications-merged applications-merged
 L 1000 1000 /home/lwh/.dot/config/libvirt/storage/autostart/gnome-boxes.xml /home/lwh/.config/libvirt/storage/gnome-boxes.xml
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/01\ Compare\ items /home/lwh/.local/share/nautilus/scripts/Directories\ and\ files/Compare\ items
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/02\ Copy\ filename\ to\ clipboard /home/lwh/.local/share/nautilus/scripts/Clipboard\ operations/Copy\ filename\ to\ clipboard
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/03\ Rename:\ Replace\ gaps\ with\ underscores /home/lwh/.local/share/nautilus/scripts/Rename\ files/Rename:\ Replace\ gaps\ with\ underscores
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/04\ Rename:\ To\ uppercase /home/lwh/.local/share/nautilus/scripts/Rename\ files/Rename:\ To\ uppercase
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/05\ Rename:\ To\ lowercase /home/lwh/.local/share/nautilus/scripts/Rename\ files/Rename:\ To\ lowercase
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/06\ Rename:\ Replace\ gaps\ with\ dashes /home/lwh/.local/share/nautilus/scripts/Rename\ files/Rename:\ Replace\ gaps\ with\ dashes
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/07\ Rename:\ Replace\ gaps\ with\ spaces /home/lwh/.local/share/nautilus/scripts/Rename\ files/Rename:\ Replace\ gaps\ with\ spaces
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/08\ Image:\ Add\ watermark\ \(center\) /home/lwh/.local/share/nautilus/scripts/Image/Image:\ Watermark/Image:\ Add\ watermark\ \(center\)
-L 1000 1000 /home/lwh/.dot/local_share/nautilus/scripts/Accessed\ recently/09\ Image:\ Reduce\ \(JPG\,\ 1000kB\ max\) /home/lwh/.local/share/nautilus/scripts/Image/Image:\ Optimize\,\ Reduce/Image:\ Reduce\ \(JPG\,\ 1000kB\ max\)
 L 1000 1000 /home/lwh/.dot/local_share/nemo-python/extensions/nemo-gsconnect.py /home/lwh/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/nautilus-gsconnect.py
 L 1000 1000 /home/lwh/.dot/local_share/nemo/scripts /home/lwh/.local/share/nautilus/scripts
 L 1000 1000 /home/lwh/.AnySign4PC .dot/bash/.AnySign4PC
