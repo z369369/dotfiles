@@ -172,6 +172,8 @@ L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.
 L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr /run/user/1000/psd/lwh-firefox-nxplkhdt.default-esr
 L 1000 1000 /home/lwh/Downloads/Download_phone /home/lwh/phone/Download
 L 1000 1000 /home/lwh/Downloads/clipping /home/lwh/Documents/001_lwh/50_inbox/clipping
+L 1000 1000 /home/lwh/Downloads/program_windows /media/lwh/lwh_backup/Downloads/program_windows
+L 1000 1000 /home/lwh/Downloads/program_linux /media/lwh/lwh_backup/Downloads/program_linux
 L 1000 1000 /home/lwh/.npm/_npx/e41f203b7505f1fb/node_modules/.bin/playwright ../playwright/cli.js
 L 1000 1000 /home/lwh/.npm/_npx/e41f203b7505f1fb/node_modules/.bin/playwright-core ../playwright-core/cli.js
 L 1000 1000 /home/lwh/git/backup/crawl_job/.venv/lib64 lib

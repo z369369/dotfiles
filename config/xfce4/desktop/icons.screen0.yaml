@@ -174,6 +174,9 @@ configs:
     "/home/lwh/Desktop/desktop_usr":
       row: 4
       col: 0
+    "/home/lwh/Desktop/program_windows":
+      row: 1
+      col: 0
     "/home/lwh/Desktop/Recordings":
       row: 0
       col: 0
@@ -252,6 +255,9 @@ configs:
       row: 5
       col: 0
       last_seen: 1795581453469367
+    "/home/lwh/Desktop/program_linux":
+      row: 0
+      col: 0
     "/home/lwh/Desktop/desktop_local":
       row: 3
       col: 0
