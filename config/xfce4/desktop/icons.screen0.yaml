@@ -38,9 +38,6 @@ configs:
     "/home/lwh/Desktop/applications":
       row: 5
       col: 0
-    "/home/lwh/Desktop/etc":
-      row: 6
-      col: 0
     "/home/lwh/Documents":
       row: 0
       col: 0
@@ -48,11 +45,17 @@ configs:
     "/home/lwh/Desktop/50_Clipping":
       row: 6
       col: 0
+    "/home/lwh/Desktop/lastest":
+      row: 0
+      col: 0
     "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-12-22_17-23-18.png":
       row: 0
       col: 0
     "/home/lwh/Desktop/local_bin":
       row: 1
+      col: 0
+    "/home/lwh/Desktop/etc":
+      row: 6
       col: 0
     "/home/lwh":
       row: 0
@@ -66,11 +69,14 @@ configs:
     "/home/lwh/Desktop/11.png":
       row: 5
       col: 0
-    "/home/lwh/Desktop/11":
-      row: 5
+    "/home/lwh/Desktop/last":
+      row: 2
       col: 0
     "/home/lwh/Desktop/gemini_restore.sh":
       row: 6
+      col: 0
+    "/home/lwh/Desktop/11":
+      row: 5
       col: 0
     "/home/lwh/Pictures":
       row: 2
@@ -136,11 +142,17 @@ configs:
     "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-10-08_12-03-52.png":
       row: 0
       col: 0
-    "/home/lwh/Desktop/Camera":
+    "/home/lwh/Desktop/Recordings":
       row: 0
       col: 0
     "/home/lwh/Desktop/dotfiles":
       row: 5
+      col: 0
+    "/home/lwh/Desktop/Camera":
+      row: 0
+      col: 0
+    "/home/lwh/Desktop/001_lwh":
+      row: 2
       col: 0
     "0492-3AF4":
       row: 1
@@ -176,9 +188,6 @@ configs:
       col: 0
     "/home/lwh/Desktop/program_windows":
       row: 1
-      col: 0
-    "/home/lwh/Desktop/Recordings":
-      row: 0
       col: 0
     "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-10-02_14-46-58.png":
       row: 0
@@ -219,7 +228,7 @@ configs:
       col: 0
       last_seen: 1785054051241246
     "/home/lwh/Desktop/301_proto":
-      row: 0
+      row: 1
       col: 0
     "a5ec5a70-2da9-4526-9707-3e241619daee":
       row: 9
