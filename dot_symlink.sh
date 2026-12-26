@@ -73,7 +73,6 @@ L 1000 1000 /home/lwh/.config/keepassxc ../.dot/config/keepassxc
 L 1000 1000 /home/lwh/.config/kritadisplayrc ../.dot/config/kritadisplayrc
 L 1000 1000 /home/lwh/.config/kritarc ../.dot/config/kritarc
 L 1000 1000 /home/lwh/.config/libreoffice ../.dot/config/libreoffice
-L 1000 1000 /home/lwh/.config/mimeapps.list ../.dot/config/mimeapps.list
 L 1000 1000 /home/lwh/.config/monitors.xml ../.dot/config/monitors.xml
 L 1000 1000 /home/lwh/.config/mov-cli ../.dot/config/mov-cli
 L 1000 1000 /home/lwh/.config/nautilus ../.dot/config/nautilus
@@ -168,6 +167,7 @@ L 1000 1000 /home/lwh/Desktop/.desktop_local /home/lwh/.dot/local_share/applicat
 L 1000 1000 /home/lwh/Desktop/.desktop_flatpak /home/lwh/.local/share/flatpak/exports/share/applications
 L 1000 1000 /home/lwh/Desktop/.bin /home/lwh/.dot/local/bin
 L 1000 1000 /home/lwh/.mozilla/firefox/de7gnyx1.default /run/user/1000/psd/lwh-firefox-de7gnyx1.default
+L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.1:+1916
 L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr /run/user/1000/psd/lwh-firefox-nxplkhdt.default-esr
 L 1000 1000 /home/lwh/Downloads/Download_phone /home/lwh/phone/Download
 L 1000 1000 /home/lwh/Downloads/clipping /home/lwh/Documents/001_lwh/50_inbox/clipping
