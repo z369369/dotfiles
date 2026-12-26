@@ -198,7 +198,7 @@ cscan() {
 }
 
 alias bat='batcat --style=plain'
-alias bslist='find ~/.local/bin -maxdepth 1 -type f -executable | sort -r | fzf'
+alias bslist='find -L ~/.local/bin -maxdepth 1 \( -type f -o -type l \) -executable | sort -r | fzf'
 alias c='clear'
 alias cat='batcat --style=plain'
 

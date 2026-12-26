@@ -2,6 +2,7 @@
 # @DESC: 사용법 (저장소 안에서 실행)
 #   bash git-slim.sh gc      기록은 유지하고 압축/청소만
 #   ~/git-slim.sh [reset]     모든 기록을 지우고 현재 커밋 상태 1개만 남김
+# @USAGE: gemini_restore.sh 
 # @TAGS: GIT
 # @USAGE: git_slim.sh 
 
