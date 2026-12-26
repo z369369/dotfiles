@@ -113,11 +113,11 @@ configs:
     "/home/lwh/Desktop/\uC2A4\uD06C\uB9B0\uC0F7_2026-10-02_15-16-52.png":
       row: 0
       col: 0
-    "/home/lwh/Desktop/Music":
-      row: 0
-      col: 0
     "/home/lwh/Desktop/hermes_prompt.txt":
       row: 7
+      col: 0
+    "/home/lwh/Desktop/Music":
+      row: 0
       col: 0
     "053A-AC32":
       row: 1

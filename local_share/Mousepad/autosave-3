@@ -1,0 +1,4 @@
+origin	git@github.com:z369369/dotfiles.git
+
+
+git remote set-url origin git@github.com:ppp221203/dotfiles.git
